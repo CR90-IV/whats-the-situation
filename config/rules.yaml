@@ -1,0 +1,165 @@
+# Derived-status rules. Every rule is shown in the "Why?" panel.
+#
+# Fields: id, version, indicator, level, condition, plain_text, rationale, rationale_source.
+# Increment `version` when you change a rule. The events log records the version that fired.
+#
+# Condition types:
+#   alert_active: matches active official alerts.
+#       issuer (required), types (list, optional), levels (list, optional), min_count (default 1)
+#   threshold: compares the latest value of an indicator.
+#       op (one of < <= > >=), value, geography (optional, default GB or the indicator's geography)
+#   baseline: compares the latest value with a baseline percentile for this time of year.
+#       op, percentile (p10/p50/p90), multiplier (default 1). Needs 3+ years of history.
+#       Until a baseline exists the rule is "not checked" and the panel says so.
+
+rules:
+  # ---------------- Electricity (plan section 7, first-draft table)
+  - id: elec.cmn
+    version: 1
+    indicator: elec.notices
+    level: watch
+    condition: {type: alert_active, issuer: NESO, types: [Capacity Market Notice]}
+    plain_text: Watch when a NESO Capacity Market Notice is in force.
+    rationale: A CMN means NESO forecasts that spare capacity may fall below about 500 MW above the reserve need within 4 hours.
+    rationale_source: https://gbcmn.nationalenergyso.com/faq
+  - id: elec.emn
+    version: 1
+    indicator: elec.notices
+    level: stressed
+    condition:
+      type: alert_active
+      issuer: NESO
+      types: [Electricity Margin Notice, High Risk of Demand Reduction, Negative Reserve Active Power Margin]
+    plain_text: Stressed when an Electricity Margin Notice (or a stronger margin warning) is in force.
+    rationale: NESO asks the market for more margin. NESO states that an EMN does not signal that blackouts are imminent.
+    rationale_source: https://bmrs.elexon.co.uk/system-warnings
+  - id: elec.demand_control
+    version: 1
+    indicator: elec.notices
+    level: critical
+    condition: {type: alert_active, issuer: NESO, types: [Demand Control Imminent]}
+    plain_text: Critical when NESO issues a Demand Control Imminent warning.
+    rationale: Demand control means planned disconnection of customers to keep the system in balance.
+    rationale_source: owner judgement
+
+  # ---------------- Gas
+  - id: gas.gbn
+    version: 1
+    indicator: gas.notices
+    level: stressed
+    condition: {type: alert_active, issuer: National Gas, types: [Gas Balancing Notification]}
+    plain_text: Stressed when a Gas Balancing Notification is in force.
+    rationale: The GBN replaced the Margins Notice in 2016. It asks shippers to balance because the system is forecast to be short.
+    rationale_source: https://www.nationalgas.com/balancing/gas-balancing-notification
+  - id: gas.gdw
+    version: 1
+    indicator: gas.notices
+    level: critical
+    condition: {type: alert_active, issuer: National Gas, types: [Gas Deficit Warning]}
+    plain_text: Critical when National Gas issues a Gas Deficit Warning.
+    rationale: A GDW is the step before a Network Gas Supply Emergency.
+    rationale_source: https://www.nationalgas.com/balancing/gas-deficit-warning
+
+  # ---------------- Weather (Met Office Weather Warnings)
+  - id: weather.yellow
+    version: 1
+    indicator: weather.warnings
+    level: watch
+    condition: {type: alert_active, issuer: Met Office, levels: [Yellow]}
+    plain_text: Watch when any Met Office yellow warning is in force in GB.
+    rationale: Plan section 7 first-draft table.
+    rationale_source: owner judgement
+  - id: weather.amber
+    version: 1
+    indicator: weather.warnings
+    level: stressed
+    condition: {type: alert_active, issuer: Met Office, levels: [Amber]}
+    plain_text: Stressed when any Met Office amber warning is in force in GB.
+    rationale: Plan section 7 first-draft table.
+    rationale_source: owner judgement
+  - id: weather.red
+    version: 1
+    indicator: weather.warnings
+    level: critical
+    condition: {type: alert_active, issuer: Met Office, levels: [Red]}
+    plain_text: Critical when any Met Office red warning is in force in GB.
+    rationale: Plan section 7 first-draft table.
+    rationale_source: owner judgement
+
+  # ---------------- Weather-health (UKHSA, England only). Draft: not in the plan's table.
+  - id: health.wha.yellow
+    version: 1
+    indicator: health.wha
+    level: watch
+    condition: {type: alert_active, issuer: UKHSA, levels: [Yellow]}
+    plain_text: Watch when any UKHSA yellow heat-health or cold-health alert is in force.
+    rationale: Draft rule that follows the issuer's own colour order.
+    rationale_source: owner judgement
+  - id: health.wha.amber
+    version: 1
+    indicator: health.wha
+    level: stressed
+    condition: {type: alert_active, issuer: UKHSA, levels: [Amber]}
+    plain_text: Stressed when any UKHSA amber heat-health or cold-health alert is in force.
+    rationale: Draft rule that follows the issuer's own colour order.
+    rationale_source: owner judgement
+  - id: health.wha.red
+    version: 1
+    indicator: health.wha
+    level: critical
+    condition: {type: alert_active, issuer: UKHSA, levels: [Red]}
+    plain_text: Critical when any UKHSA red heat-health or cold-health alert is in force.
+    rationale: Draft rule that follows the issuer's own colour order.
+    rationale_source: owner judgement
+
+  # ---------------- Floods (EA, England only). Draft: not in the plan's table.
+  - id: flood.warning
+    version: 1
+    indicator: flood.alerts
+    level: watch
+    condition: {type: alert_active, issuer: Environment Agency, levels: [Flood warning, Severe flood warning]}
+    plain_text: Watch when at least 1 EA flood warning is in force.
+    rationale: Flood alerts (the lowest EA level) are frequent, so they do not change the status.
+    rationale_source: owner judgement
+  - id: flood.severe
+    version: 1
+    indicator: flood.alerts
+    level: stressed
+    condition: {type: alert_active, issuer: Environment Agency, levels: [Severe flood warning]}
+    plain_text: Stressed when at least 1 EA severe flood warning is in force.
+    rationale: The EA issues a severe flood warning only when there is a danger to life.
+    rationale_source: https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do
+  - id: flood.severe_many
+    version: 1
+    indicator: flood.alerts
+    level: critical
+    condition: {type: alert_active, issuer: Environment Agency, levels: [Severe flood warning], min_count: 10}
+    plain_text: Critical when 10 or more EA severe flood warnings are in force.
+    rationale: Draft threshold for a wide-area event. Review it after the first winter of data.
+    rationale_source: owner judgement
+
+  # ---------------- Rail (plan: incidents > p75 / > p90 / network-wide suspension)
+  - id: rail.disrupted.p75
+    version: 1
+    indicator: rail.operators.disrupted
+    level: watch
+    condition: {type: baseline, op: ">", percentile: p75}
+    plain_text: Watch when the number of disrupted operators is above the 75th percentile for this week of the year.
+    rationale: Plan section 7 first-draft table (uses operator status until incident counts are available).
+    rationale_source: owner judgement
+  - id: rail.disrupted.p90
+    version: 1
+    indicator: rail.operators.disrupted
+    level: stressed
+    condition: {type: baseline, op: ">", percentile: p90}
+    plain_text: Stressed when the number of disrupted operators is above the 90th percentile for this week of the year.
+    rationale: Plan section 7 first-draft table.
+    rationale_source: owner judgement
+  - id: rail.suspension
+    version: 1
+    indicator: rail.operators.suspended_share
+    level: critical
+    condition: {type: threshold, op: ">=", value: 50}
+    plain_text: Critical when 50% or more of train operators show services suspended.
+    rationale: A proxy for a network-wide suspension.
+    rationale_source: owner judgement

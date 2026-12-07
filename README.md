@@ -1,0 +1,72 @@
+# GB Situation Monitor
+
+A personal dashboard that shows the live condition of critical systems in Great Britain (England, Scotland, Wales): electricity, gas, water (floods), weather, rail, fuel and economy.
+
+- All data is free and public. All fetching and computing runs in GitHub Actions. The site is static (GitHub Pages).
+- **Official alerts** (from NESO, National Gas, the Met Office, the Environment Agency, UKHSA) are shown as the issuer wrote them. They are never re-graded.
+- **Derived statuses** (Normal, Watch, Stressed, Critical, or Unknown) come from the rules in [`config/rules.yaml`](config/rules.yaml). Each status on the site shows which rule fired, the inputs, the source of each input, and the time.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `fetchers/<source>/` | One adapter per source. It returns `Observation[]` or `OfficialAlert[]`. It knows nothing about rules. |
+| `pipeline/` | Data model, rules engine, history writer, run loop, health check. |
+| `config/themes.yaml` | Themes and indicators (labels, units, chart length). |
+| `config/rules.yaml` | Status rules, each with a rationale and a source for the rationale. |
+| `site/` | Static frontend (Vite + TypeScript, GOV.UK Watch design system). |
+| `tests/fixtures/` | Real responses recorded from each source. |
+| `SOURCES.md` | One entry per source: URL, licence, attribution, cadence, earliest date, known issues. |
+
+## Branches
+
+| Branch | Content | How it is written |
+|---|---|---|
+| `main` | Code and config | By people |
+| `data` | Latest snapshots (`overview.json`, `themes/*.json`, `events.json`, `health.json`, `rules.json`) and pipeline state (`state/`) | Orphan branch. Each run force-pushes **one** commit, so the branch does not grow. |
+| `history` | `history/<indicator>/<YYYY>/<MM>.parquet`, `history/_events/<YYYY>/<MM>.jsonl`, raw alert payloads in `history/_raw/`, `history/_coverage.json` | Append only. One commit per run that has new data. |
+
+## Workflows
+
+| Workflow | When | What |
+|---|---|---|
+| `collect.yml` | Every 15 min | Runs each adapter whose cadence is due (15 min to 1 day), writes both data branches, then deploys the site. |
+| `deploy-site.yml` | After `collect`, and on push to `main` (site changes) | Builds `site/`, copies the latest snapshot into `dist/data`, deploys to Pages. |
+| `health.yml` | Hourly | Fails if the last collection is older than 2 hours (GitHub sends an email). Once a day it re-enables the scheduled workflows. Once a month it commits `.github/keepalive`. |
+| `ci.yml` | Push and pull request | `ruff`, `pytest`, site build. |
+
+The plan named separate fast, hourly, daily and weekly workflows. One `collect` workflow with per-adapter cadence does the same work. It also prevents two jobs from writing the data branches at the same time (concurrency group `data-writer`).
+
+## Setup (once)
+
+1. Make the repository **public**. Free Pages and unlimited Actions minutes need this. (The repository is private now.)
+2. Settings → Pages → Source: **GitHub Actions**.
+3. Settings → Actions → General → Workflow permissions: **Read and write**.
+4. Actions → `collect` → **Run workflow** with `force` on. This creates the `data` and `history` branches and the first site.
+
+No secrets are necessary for Phase 1.
+
+### Secrets for later phases
+
+Add these as Actions secrets only when you want the keyed adapters. They are not used yet. Never put keys in the repository or in the frontend.
+
+| Secret | Source | Phase |
+|---|---|---|
+| `METOFFICE_DATAHUB_KEY` | Met Office Weather DataHub | 3 |
+| `GIE_API_KEY` | GIE AGSI+ / ALSI (gas storage) | 3 |
+| `FUEL_FINDER_CLIENT_ID`, `FUEL_FINDER_CLIENT_SECRET` | Fuel Finder (forecourt prices) | 3 |
+| `NATIONAL_HIGHWAYS_KEY` | National Highways DATEX II | 3 |
+| `RDM_KEY` | Rail Data Marketplace | 3 |
+
+## Run locally
+
+```sh
+uv venv --python 3.12 && uv pip install -e '.[dev]'
+uv run pytest -q && uv run ruff check .
+uv run python -m pipeline.run --data out/data --history out/history --force   # live fetch
+cd site && npm ci && npm run data:local && npm run dev
+```
+
+## Licence and attribution
+
+Contains public sector information licensed under the Open Government Licence v3.0. Each tile on the site names its source. See `SOURCES.md` for the attribution text of each source.

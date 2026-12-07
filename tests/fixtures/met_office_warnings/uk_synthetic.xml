@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC fixture. On 7 December 2026 the live feed had no warnings (see uk_empty.xml).
+     These items copy the item layout that the Met Office RSS feed used for past warnings.
+     Replace with a real recorded payload when a warning is next in force. -->
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+    <channel>
+        <title>Met Office warnings for UK</title>
+        <link>https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings</link>
+        <description>Weather warnings of severe and extreme weather from the Met Office</description>
+        <language>en-gb</language>
+        <copyright>(c) Crown copyright</copyright>
+        <pubDate>Sat, 05 Dec 2026 10:17:22 GMT</pubDate>
+        <item>
+            <title>Yellow warning of wind affecting North West England</title>
+            <link>https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-06&amp;id=11111111-2222-3333-4444-555555555555&amp;referrer=rss&amp;region=North West England</link>
+            <description>Yellow warning of wind affecting North West England: Cumbria valid from 0600 Sun 06/12 to 2100 Sun 06/12</description>
+            <pubDate>Sat, 05 Dec 2026 10:15:00 GMT</pubDate>
+            <guid isPermaLink="false">https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-06&amp;id=11111111-2222-3333-4444-555555555555&amp;referrer=rss&amp;region=North West England</guid>
+        </item>
+        <item>
+            <title>Amber warning of rain affecting Wales</title>
+            <link>https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-06&amp;id=66666666-7777-8888-9999-000000000000&amp;referrer=rss&amp;region=Wales</link>
+            <description>Amber warning of rain affecting Wales: Powys, Rhondda Cynon Taf valid from 0300 Sun 06/12 to 1800 Sun 06/12</description>
+            <pubDate>Sat, 05 Dec 2026 10:16:00 GMT</pubDate>
+            <guid isPermaLink="false">https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-06&amp;id=66666666-7777-8888-9999-000000000000&amp;referrer=rss&amp;region=Wales</guid>
+        </item>
+        <item>
+            <title>Yellow warning of rain affecting Northern Ireland</title>
+            <link>https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-06&amp;id=aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee&amp;referrer=rss&amp;region=Northern Ireland</link>
+            <description>Yellow warning of rain affecting Northern Ireland: County Antrim valid from 0300 Sun 06/12 to 1800 Sun 06/12</description>
+            <pubDate>Sat, 05 Dec 2026 10:16:00 GMT</pubDate>
+            <guid isPermaLink="false">https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-06&amp;id=aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee&amp;referrer=rss&amp;region=Northern Ireland</guid>
+        </item>
+    </channel>
+</rss>

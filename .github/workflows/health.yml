@@ -1,0 +1,42 @@
+# Fails loudly (GitHub emails the owner) if collection stopped. Also keeps scheduled workflows alive:
+# GitHub disables schedules in a public repo after 60 days with no repository activity.
+name: health
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with: { python-version: "3.12" }
+      - run: uv venv && uv pip install -e .
+      - run: scripts/branch.sh pull data _data
+      - name: Last successful run is less than 2 hours old
+        run: uv run python -m pipeline.healthcheck --data _data --max-age-minutes 120
+      - name: Keep schedules enabled (re-enable via API, daily)
+        if: always()
+        run: |
+          # Once a day (06 UTC run) is enough.
+          if [ "$(date -u +%H)" != "06" ] && [ "${{ github.event_name }}" = "schedule" ]; then exit 0; fi
+          for wf in collect.yml health.yml; do
+            gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/${wf}/enable" && echo "enabled $wf"
+          done
+      - name: Monthly keep-alive commit to main
+        if: always() && github.event_name == 'schedule'
+        run: |
+          stamp=$(date -u +%Y-%m)
+          if [ "$(cat .github/keepalive 2>/dev/null)" != "$stamp" ]; then
+            echo "$stamp" > .github/keepalive
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Keep-alive $stamp" .github/keepalive
+            git push
+          fi

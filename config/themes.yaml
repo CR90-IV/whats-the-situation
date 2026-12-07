@@ -1,0 +1,216 @@
+# Themes and indicators shown on the dashboard.
+#
+# kind: value   -> the latest Observation for the indicator (and geography, if given).
+# kind: alerts  -> the count of active official alerts that match `alerts` (issuer and types).
+# series_hours  -> keep a rolling series of this length for charts on the data branch.
+# tooltip       -> one short sentence for a technical term.
+
+themes:
+  - id: electricity
+    title: Electricity
+    icon: power
+    scope: GB
+    page: true
+    headline: elec.demand.indo
+    indicators:
+      - id: elec.notices
+        label: NESO system notices in force
+        kind: alerts
+        alerts: {issuer: NESO, exclude_levels: [Information]}
+        tooltip: Capacity Market Notices, Electricity Margin Notices and stronger warnings from the system operator.
+      - id: elec.demand.indo
+        label: Demand
+        unit: MW
+        decimals: 0
+        series_hours: 48
+        tooltip: Initial national demand outturn (INDO). Excludes station load, pumping and exports.
+      - id: elec.gen.total
+        label: Generation in GB
+        unit: MW
+        series_hours: 48
+      - id: elec.ic.net
+        label: Net imports
+        unit: MW
+        series_hours: 48
+        tooltip: Sum of interconnector flows. Positive means GB imports.
+      - id: elec.share.wind
+        label: Wind share of generation
+        unit: "%"
+        decimals: 1
+        series_hours: 48
+      - id: elec.margin.derated.min
+        label: Lowest de-rated margin, next 24 hours
+        unit: MW
+        tooltip: Spare capacity after each plant is scaled by its expected availability (LOLPDRM). Lower is tighter.
+      - id: elec.lolp.max
+        label: Highest loss-of-load probability, next 24 hours
+        unit: probability
+        decimals: 4
+      - id: elec.freq
+        label: System frequency
+        unit: Hz
+        decimals: 3
+        tooltip: Target is 50.00 Hz. The statutory limits are 49.5 and 50.5 Hz.
+      - id: elec.price.system
+        label: System price
+        unit: "£/MWh"
+        decimals: 2
+        series_hours: 48
+        tooltip: Cash-out price for imbalances in each half-hour settlement period.
+      - id: elec.carbon
+        label: Carbon intensity
+        unit: gCO2/kWh
+        series_hours: 48
+
+  - id: gas
+    title: Gas
+    icon: fuel
+    scope: GB
+    page: true
+    headline: gas.demand.total
+    indicators:
+      - id: gas.notices
+        label: National Gas notices in force
+        kind: alerts
+        alerts: {issuer: National Gas, exclude_levels: [Information]}
+        tooltip: Gas Balancing Notifications and Gas Deficit Warnings.
+      - id: gas.demand.total
+        label: Demand now (rate)
+        unit: mcm/d
+        decimals: 1
+        series_hours: 48
+        tooltip: Instantaneous NTS demand flow, in million cubic metres per day.
+      - id: gas.supply.total
+        label: Supply now (rate)
+        unit: mcm/d
+        decimals: 1
+        series_hours: 48
+      - id: gas.linepack.actual
+        label: Linepack now
+        unit: mcm
+        decimals: 1
+        series_hours: 48
+        tooltip: Gas held in the transmission pipes. It falls when demand is above supply.
+      - id: gas.linepack.pclp1
+        label: Predicted closing linepack (today)
+        unit: mcm
+        decimals: 1
+      - id: gas.demand.forecast
+        label: Demand forecast (today)
+        unit: mcm
+        decimals: 1
+      - id: gas.lng.stock
+        label: LNG in store
+        unit: GWh
+        decimals: 0
+      - id: gas.price.sap
+        label: System Average Price
+        unit: p/kWh
+        decimals: 3
+        tooltip: Average price of gas traded on the On-the-day Commodity Market for the gas day.
+
+  - id: water
+    title: Water and floods
+    icon: flood
+    scope: England (floods)
+    page: true
+    headline: flood.count.warning
+    indicators:
+      - id: flood.alerts
+        label: EA flood warnings in force
+        kind: alerts
+        alerts: {issuer: Environment Agency}
+      - id: flood.count.severe
+        label: Severe flood warnings
+        unit: count
+        geography: England
+        series_hours: 168
+      - id: flood.count.warning
+        label: Flood warnings
+        unit: count
+        geography: England
+        series_hours: 168
+      - id: flood.count.alert
+        label: Flood alerts
+        unit: count
+        geography: England
+        series_hours: 168
+
+  - id: weather
+    title: Weather
+    icon: wind
+    scope: GB
+    page: true
+    headline: weather.warnings
+    indicators:
+      - id: weather.warnings
+        label: Met Office Weather Warnings in force
+        kind: alerts
+        alerts: {issuer: Met Office}
+      - id: health.wha
+        label: UKHSA weather-health alerts in force
+        kind: alerts
+        alerts: {issuer: UKHSA}
+        tooltip: Heat-health and cold-health alerts. England only.
+
+  - id: rail
+    title: Rail
+    icon: rail
+    scope: GB
+    page: false
+    headline: rail.operators.disrupted
+    indicators:
+      - id: rail.operators.disrupted
+        label: Operators not at good service
+        unit: operators
+        series_hours: 168
+        tooltip: Count of train operators whose status is not "Good Service". Planned engineering counts too.
+      - id: rail.operators.suspended_share
+        label: Operators with services suspended
+        unit: "%"
+        decimals: 1
+
+  - id: fuel
+    title: Road fuel
+    icon: fuel
+    scope: UK
+    page: false
+    headline: fuel.price.diesel
+    indicators:
+      - id: fuel.price.petrol
+        label: Petrol pump price (weekly average)
+        unit: p/litre
+        decimals: 2
+        series_hours: 4380
+      - id: fuel.price.diesel
+        label: Diesel pump price (weekly average)
+        unit: p/litre
+        decimals: 2
+        series_hours: 4380
+
+  - id: economy
+    title: Economy
+    icon: level
+    scope: UK
+    page: false
+    headline: econ.bank_rate
+    indicators:
+      - id: econ.bank_rate
+        label: Bank Rate
+        unit: "%"
+        decimals: 2
+      - id: econ.gilt_10y
+        label: 10-year gilt yield
+        unit: "%"
+        decimals: 3
+        series_hours: 2160
+      - id: econ.gbp_usd
+        label: Sterling in US dollars
+        unit: USD
+        decimals: 4
+        series_hours: 2160
+      - id: econ.gbp_eur
+        label: Sterling in euros
+        unit: EUR
+        decimals: 4
+        series_hours: 2160

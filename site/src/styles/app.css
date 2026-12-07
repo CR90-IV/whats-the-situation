@@ -1,0 +1,48 @@
+/* Page layout for the dashboard. Uses Watch tokens only. */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+main:focus { outline: none; }
+main a:not([class]) { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+main a:not([class]):hover { color: var(--brand-deep); text-decoration-thickness: 3px; }
+main a:not([class]):focus-visible { outline: none; background: var(--focus); color: var(--ink); box-shadow: var(--shadow-focus); text-decoration: none; }
+
+.page { max-width: 1320px; margin: 0 auto; padding: var(--space-7) var(--space-6) var(--space-8); display: flex; flex-direction: column; gap: var(--space-8); }
+.w-band__in.page-band { max-width: 1320px; margin: 0 auto; padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-6); }
+.cols { display: grid; grid-template-columns: minmax(300px, 5fr) 7fr; gap: var(--space-7); align-items: start; }
+.cols--even { grid-template-columns: 1fr 1fr; }
+@media (max-width: 960px) { .cols, .cols--even { grid-template-columns: 1fr; } }
+.stack { display: flex; flex-direction: column; gap: var(--space-7); }
+.alert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--space-4); }
+
+.hero-top { display: flex; flex-wrap: wrap; gap: var(--space-6) 64px; }
+.hero-top > div { flex: 1 1 340px; min-width: 0; }
+.hero-name { margin: 0; font-size: 40px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; }
+.hero-foot { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: space-between; border-top: 1px solid var(--deep-line); padding-top: 14px; }
+
+.issue-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.issue-fig { font-weight: 700; font-variant-numeric: tabular-nums; }
+.spark { vertical-align: middle; margin-left: 8px; }
+.w-list { margin: 6px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.why { margin-top: 6px; }
+.why summary { font-size: 16px; }
+.why .w-details__body { font-size: 16px; line-height: 22px; }
+.why__list > div { grid-template-columns: minmax(110px, 22%) 1fr; }
+.why .w-table { font-size: 16px; }
+.why .w-table tbody th { font-size: 16px; }
+
+.map-controls { display: flex; flex-wrap: wrap; gap: var(--space-4); margin: 0 0 var(--space-3); border: 0; padding: 0; }
+.map-controls legend { font-weight: 700; margin-bottom: 6px; }
+.map-controls label { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; font-size: 16px; }
+.map-controls input { width: 24px; height: 24px; accent-color: var(--brand-deep); }
+.map-key { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: var(--space-3); }
+
+.ind-tip { border-bottom: 1px dotted var(--ink-secondary); cursor: help; }
+.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4); max-width: 900px; }
+.filters label { display: block; font-weight: 700; margin-bottom: 4px; font-size: 16px; }
+.empty { color: var(--ink-secondary); padding: var(--space-3) 0; }
+.w-strip { margin: 0; }
+.w-strip b { font-variant-numeric: tabular-nums; }
+/* SkipLink: visible only on keyboard focus (the component preview shows the focus state). */
+.w-skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); padding: 0; }
+.cols--wide-left { grid-template-columns: 7fr minmax(280px, 5fr); }
+@media (max-width: 960px) { .cols--wide-left { grid-template-columns: 1fr; } }
