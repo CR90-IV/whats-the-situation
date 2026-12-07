@@ -5,15 +5,15 @@ import { ABOUT, CONTEXT } from "../content";
 import { direction } from "../lib/chart";
 import { dateTime, esc, num, power, time, withUnit } from "../lib/format";
 import { chartTabs, fillHistory, usual } from "../lib/history";
-import { fail, load, setUpdated, shell } from "../lib/layout";
+import { fail, load, setUpdated, shell, THEME_NAV } from "../lib/layout";
 import type { IndicatorView, SourceHealth, ThemePage } from "../lib/types";
 import {
   dataAge, derived, icon, ISSUER_ICON, LEVEL, levelTag, officialAlertRow, ORDER, sourceLineFor, tag, whyPanel,
 } from "../lib/ui";
 
-const NAV_NAME: Record<string, string> = { electricity: "Electricity", gas: "Gas", water: "Water", weather: "Weather" };
+const NAV_NAME: Record<string, string> = Object.fromEntries(THEME_NAV);
 const id = new URLSearchParams(location.search).get("t") ?? "electricity";
-const main = shell({ current: NAV_NAME[id] ?? "", product: id.charAt(0).toUpperCase() + id.slice(1) });
+const main = shell({ current: NAV_NAME[id] ?? "", product: NAV_NAME[id] ?? id });
 
 function valueText(i: IndicatorView): string {
   if (i.value === null || i.value === undefined) return "No data";
