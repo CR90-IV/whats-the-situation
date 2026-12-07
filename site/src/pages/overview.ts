@@ -161,7 +161,7 @@ async function start() {
     const [ov, rj] = await Promise.all([load<Overview>("overview.json"), load<{ rules: RuleView[] }>("rules.json")]);
     const rules = rj.rules;
     setUpdated(ov.generatedAt);
-    document.title = `${ov.themes.some((t) => ORDER[t.assessment.status] >= 2) ? "Needs attention: " : ""}GB Situation Monitor`;
+    document.title = `${ov.themes.some((t) => ORDER[t.assessment.status] >= 2) ? "Needs attention: " : ""}What’s the situation?`;
     const attention = ov.themes.filter((t) => ORDER[t.assessment.status] >= 2)
       .sort((a, b) => ORDER[b.assessment.status] - ORDER[a.assessment.status]);
     const others = ov.themes.filter((t) => ORDER[t.assessment.status] < 2)

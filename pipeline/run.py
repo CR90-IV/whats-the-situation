@@ -23,6 +23,8 @@ from pathlib import Path
 
 from fetchers.base import Adapter, FetchResult
 from fetchers.registry import ADAPTERS, BY_ID
+from pipeline.baselines import baseline_for
+from pipeline.baselines import compute as compute_baselines
 from pipeline.config import indicators_by_id, rules, themes
 from pipeline.history import History
 from pipeline.http import Http
@@ -64,9 +66,12 @@ class State:
         self.events: list = _load(self.dir / "events_recent.json", [])
         self.raw_index: dict = _load(self.dir / "raw_index.json", {})
         self.meta: dict = _load(self.dir / "meta.json", {})
+        # indicator -> {"method", "years", "weeks": [...]}, written by the daily baselines step
+        self.baselines: dict = _load(self.dir / "baselines.json", {})
 
     def save(self) -> None:
-        for name in ("sources", "latest", "series", "alerts", "extras", "assessments", "raw_index", "meta"):
+        for name in ("sources", "latest", "series", "alerts", "extras", "assessments", "raw_index", "meta",
+                     "baselines"):
             _save(self.dir / f"{name}.json", getattr(self, name))
         _save(self.dir / "events_recent.json", self.events)
 
@@ -196,6 +201,18 @@ def active_alerts(state: State) -> list[OfficialAlert]:
     return [OfficialAlert.model_validate(a) for lst in state.alerts.values() for a in lst]
 
 
+def refresh_baselines(state: State, history: History, data_dir: Path, now: datetime) -> None:
+    """Once a day, and after each backfill, recompute baselines and the history summaries."""
+    last = state.meta.get("baselines", {})
+    backfills = history.backfill_log()
+    newest_backfill = max((b["at"] for b in backfills), default="")
+    if last.get("day") == now.date().isoformat() and last.get("time", "") >= newest_backfill:
+        return
+    summaries = compute_baselines(history, data_dir, now)
+    state.baselines = {k: v["baseline"] for k, v in summaries.items()}
+    state.meta["baselines"] = {"day": now.date().isoformat(), "time": iso(now), "indicators": len(summaries)}
+
+
 def build_context(state: State, now: datetime, history: History | None) -> Context:
     latest = {}
     for d in state.latest.values():
@@ -210,7 +227,7 @@ def build_context(state: State, now: datetime, history: History | None) -> Conte
     return Context(
         now=now, latest=latest, alerts=active_alerts(state), stale_sources=stale,
         third_party_sources={a.id for a in ADAPTERS if not a.official},
-        baselines={},  # Phase 2: loaded from the baselines job
+        baselines={k: b for k, s in state.baselines.items() if (b := baseline_for({"baseline": s}, now))},
         history_start={k: v["first"][:10] for k, v in coverage.items()} | {
             k: v for k, v in state.meta.get("firstSeen", {}).items()},
         issuer_sources=issuer_sources,
@@ -276,6 +293,12 @@ def indicator_payload(ind, state: State, alerts: list[OfficialAlert], assessment
             d.update({"value": None, "stale": True})
         if ind.series_hours and obs_key in state.series:
             d["series"] = state.series[obs_key]
+    if ind.id in state.baselines:
+        when = _dt(d.get("time")) or utcnow()
+        b = baseline_for({"baseline": state.baselines[ind.id]}, when)
+        d["history"] = True  # series/<id>.json exists
+        if b:
+            d["baseline"] = b.dump() | {"week": when.isocalendar().week}
     if ind.id in assessments:
         d["assessment"] = assessments[ind.id].dump()
     return d
@@ -344,6 +367,11 @@ def run(data_dir: Path, history_dir: Path | None, now: datetime | None = None, o
     for o in new_obs:
         first_seen.setdefault(o.indicator, iso(o.time)[:10])
     trim_series(state, now)
+    if history:
+        merged = history.compact(now)
+        if merged:
+            state.meta["lastCompaction"] = {"time": iso(now), "days": merged}
+        refresh_baselines(state, history, data_dir, now)
     ctx = build_context(state, now, history)
     assessments = assess_all(ctx, state.assessments)
     events += status_events(state, assessments, now)
@@ -357,9 +385,6 @@ def run(data_dir: Path, history_dir: Path | None, now: datetime | None = None, o
     if history:
         history.stage(new_obs, run_id, now)
         history.append_events(events)
-        merged = history.compact(now)
-        if merged:
-            state.meta["lastCompaction"] = {"time": iso(now), "days": merged}
     write_snapshots(data_dir, state, assessments, now, run_id)
     state.save()
     summary = {"runId": run_id, "ran": [a.id for a in selected], "newObservations": len(new_obs),

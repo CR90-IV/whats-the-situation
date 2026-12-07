@@ -8,7 +8,7 @@ Each adapter has two parts:
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from datetime import datetime
+from datetime import date, datetime
 from typing import ClassVar
 
 from pipeline.http import Http
@@ -41,6 +41,15 @@ class Adapter:
     requires_secrets: ClassVar[tuple[str, ...]] = ()
     #: Issuers of the official alerts this adapter reports.
     issuers: ClassVar[tuple[str, ...]] = ()
+    #: Earliest date that the source serves, confirmed with the API (see SOURCES.md).
+    #: None means live only: history comes from this project's own collection.
+    history_from: ClassVar[str | None] = None
+    #: For sources that keep a rolling window (for example 5 years), the window in days.
+    history_window_days: ClassVar[int | None] = None
+    #: Days covered by one backfill request. One month chunk can need several requests.
+    backfill_days: ClassVar[int] = 28
+    #: Months handled in one backfill step. Use a large number for sources that serve one file.
+    backfill_months: ClassVar[int] = 1
 
     def source(self, url: str, sub: str | None = None) -> SourceRef:
         from pipeline.http import redact_url
@@ -55,4 +64,19 @@ class Adapter:
         )
 
     def fetch(self, http: Http, now: datetime) -> FetchResult:  # pragma: no cover - network
+        raise NotImplementedError
+
+    def earliest(self, today: date) -> date | None:
+        """Earliest date that a backfill can ask for today."""
+        from datetime import timedelta
+
+        dates = []
+        if self.history_from:
+            dates.append(date.fromisoformat(self.history_from))
+        if self.history_window_days:
+            dates.append(today - timedelta(days=self.history_window_days - 1))
+        return max(dates) if dates else None
+
+    def backfill(self, http: Http, start: date, end: date, now: datetime) -> list[Observation]:  # pragma: no cover
+        """Observations for the days start..end (inclusive). Only adapters with history_from implement it."""
         raise NotImplementedError

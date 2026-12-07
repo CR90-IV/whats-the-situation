@@ -1,0 +1,15 @@
+{
+ "uri": "/economy/economicoutputandproductivity/output/datasets/automotivefuelspending",
+ "datasets": [
+  {
+   "uri": "/economy/economicoutputandproductivity/output/datasets/automotivefuelspending/3december2026"
+  },
+  {
+   "uri": "/economy/economicoutputandproductivity/output/datasets/automotivefuelspending/19november2026"
+  }
+ ],
+ "description": {
+  "title": "Automotive fuel spending ",
+  "releaseDate": "2026-12-03T00:00:00.000Z"
+ }
+}

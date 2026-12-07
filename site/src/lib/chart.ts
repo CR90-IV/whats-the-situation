@@ -70,3 +70,54 @@ export function direction(series: Pt[] | undefined, unit: string, decimals: numb
   if (Math.abs(diff) < 10 ** -decimals / 2) return { icon: "level", text: `No change ${when}` };
   return { icon: diff > 0 ? "up" : "down", text: `${diff > 0 ? "Up" : "Down"} ${withUnit(Math.abs(diff), unit, decimals)} ${when}` };
 }
+
+// ------------------------------------------------------------------ history charts (Phase 2)
+// AnnotatedPlot style: brand line, wash normal band, chart-quiet for past years. Labels are HTML-safe SVG text.
+
+export interface XY { x: number; y: number }
+export interface Band { x: number; lo: number; hi: number }
+
+interface PlotOpts {
+  unit: string;
+  decimals: number;
+  aria: string;
+  xLabels: { x: number; text: string }[];
+  x0: number;
+  x1: number;
+  now?: XY;
+}
+
+export function plot(main: XY[], band: Band[], quiet: XY[][], o: PlotOpts): string {
+  const W = 600, H = 200, plotW = 548, top = 12, bottom = 168;
+  const all = [...main.map((p) => p.y), ...band.flatMap((b) => [b.lo, b.hi]), ...quiet.flat().map((p) => p.y)].filter(Number.isFinite);
+  if (!all.length) return "";
+  const ticks = niceTicks(Math.min(...all), Math.max(...all));
+  const lo = ticks[0], hi = ticks[ticks.length - 1];
+  const x = (v: number) => ((v - o.x0) / Math.max(1e-9, o.x1 - o.x0)) * plotW;
+  const y = (v: number) => bottom - ((v - lo) / (hi - lo || 1)) * (bottom - top);
+  const line = (pts: XY[]) => pts.map((p, i) => `${i ? "L" : "M"}${x(p.x).toFixed(1)} ${y(p.y).toFixed(1)}`).join(" ");
+  const bandPath = band.length > 1
+    ? `M${band.map((b) => `${x(b.x).toFixed(1)} ${y(b.hi).toFixed(1)}`).join(" L")} L${[...band].reverse().map((b) => `${x(b.x).toFixed(1)} ${y(b.lo).toFixed(1)}`).join(" L")} Z`
+    : "";
+  const grid = ticks.map((v) => `<line x1="0" y1="${y(v).toFixed(1)}" x2="${plotW}" y2="${y(v).toFixed(1)}" stroke="${v === lo ? "#b1b4b6" : "#e8f1f8"}" stroke-width="1"></line><text x="${plotW + 6}" y="${(y(v) + 4).toFixed(1)}" font-size="12" fill="#505a5f">${esc(num(v, o.decimals > 2 ? 2 : o.decimals))}</text>`).join("");
+  const xl = o.xLabels.map((l) => `<text x="${Math.min(plotW - 30, Math.max(0, x(l.x) - 12)).toFixed(1)}" y="188" font-size="12" fill="#505a5f">${esc(l.text)}</text>`).join("");
+  const nowMark = o.now ? `<circle cx="${x(o.now.x).toFixed(1)}" cy="${y(o.now.y).toFixed(1)}" r="7" fill="#00ffe0" stroke="#0b0c0c" stroke-width="2"></circle>` : "";
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria)}" style="display:block;width:100%;height:auto;font-family:'Atkinson Hyperlegible Next',Arial,sans-serif">
+${grid}${bandPath ? `<path d="${bandPath}" fill="#d2e2f1"></path>` : ""}
+${quiet.filter((q) => q.length > 1).map((q) => `<path d="${line(q)}" fill="none" stroke="#bbd4ea" stroke-width="2" stroke-linejoin="round"></path>`).join("")}
+${main.length > 1 ? `<path d="${line(main)}" fill="none" stroke="#1d70b8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"></path>` : ""}
+${nowMark}${xl}</svg>`;
+}
+
+/** RangeBar: where the value is against the usual range (p10 to p90) for this week. */
+export function rangeBar(value: number, b: { p10: number; p50: number; p90: number }, unit: string, decimals: number, aria: string): string {
+  const lo0 = Math.min(value, b.p10), hi0 = Math.max(value, b.p90);
+  const pad = (hi0 - lo0) * 0.15 || Math.abs(value) * 0.1 || 1;
+  const lo = lo0 - pad, hi = hi0 + pad;
+  const pos = (v: number) => (((v - lo) / (hi - lo)) * 100).toFixed(1);
+  const f = (v: number) => num(v, decimals > 2 ? 2 : decimals);
+  return `<div class="w-range" role="img" aria-label="${esc(aria)}">
+<span class="w-range__label" style="left:${pos(value)}%">Now ${esc(withUnit(value, unit, decimals))}</span>
+<div class="w-range__track"><span class="w-range__band" style="left:${pos(b.p10)}%;width:${(+pos(b.p90) - +pos(b.p10)).toFixed(1)}%"></span><span class="w-range__now" style="left:${pos(value)}%"></span></div>
+<span class="w-range__tick" style="left:${pos(b.p10)}%;transform:translateX(-50%)">${esc(f(b.p10))}</span><span class="w-range__tick" style="left:${pos(b.p50)}%;transform:translateX(-50%)">${esc(f(b.p50))}</span><span class="w-range__tick" style="left:${pos(b.p90)}%;transform:translateX(-50%)">${esc(f(b.p90))}</span></div>`;
+}
