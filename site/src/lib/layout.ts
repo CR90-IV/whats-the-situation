@@ -22,7 +22,7 @@ export function shell(opts: { current: string; product: string; updated?: string
   const nav = NAV.map(([name, href]) =>
     `<a href="${href}"${name === opts.current ? ' aria-current="page"' : ""}>${name}</a>`).join("");
   document.body.innerHTML = `<a class="w-skip" href="#main">Skip to main content</a>
-<header class="w-header"><div class="w-header__in"><div class="w-header__id"><a class="w-header__logo" href="./index.html">GB Situation Monitor</a><span class="w-header__product">${esc(opts.product)}</span></div><div class="w-header__meta" id="updated">${opts.updated ? `Updated ${esc(dateTime(opts.updated))}` : "Loading data"}</div></div></header>
+<header class="w-header"><div class="w-header__in"><div class="w-header__id"><a class="w-header__logo" href="./index.html">What’s the situation?</a><span class="w-header__product">${esc(opts.product)}</span></div><div class="w-header__meta" id="updated">${opts.updated ? `Updated ${esc(dateTime(opts.updated))}` : "Loading data"}</div></div></header>
 <nav class="w-servnav" aria-label="Pages"><div class="w-servnav__in">${nav}</div></nav>
 <main id="main" tabindex="-1"></main>
 <footer class="w-footer"><ul class="w-footer__links"><li><a href="./sources.html">Data sources and licences</a></li><li><a href="./log.html">Events log</a></li><li><a href="https://github.com/${REPO}/blob/main/config/rules.yaml">Status rules</a></li><li><a href="https://github.com/${REPO}">Source code</a></li></ul>

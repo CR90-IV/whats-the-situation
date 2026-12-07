@@ -38,6 +38,15 @@ ROUTES = [  # (substring of URL, fixture path)
     ("api/content/government/statistics/weekly-road-fuel-prices", "desnz_fuel/content.json"),
     ("CSV__2018", "desnz_fuel/weekly_prices.csv"),
     ("bankofengland", "boe/series.csv"),
+    ("dailyukflightsdataset", "ons_rti/flights.xlsx"),
+    ("weeklyshippingindicatorsdataset", "ons_rti/shipping.xlsx"),
+    ("automotivefuelinsightsdataset", "ons_rti/fuel.xlsx"),
+    ("dailyukflights/current/data", "ons_rti/flights_edition.json"),
+    ("weeklyshippingindicators/2026/data", "ons_rti/shipping_edition.json"),
+    ("automotivefuelspending/3december2026/data", "ons_rti/fuel_edition.json"),
+    ("dailyukflights/data", "ons_rti/flights_page.json"),
+    ("weeklyshippingindicators/data", "ons_rti/shipping_page.json"),
+    ("automotivefuelspending/data", "ons_rti/fuel_page.json"),
 ]
 
 

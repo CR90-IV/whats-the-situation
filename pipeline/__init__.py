@@ -1,1 +1,1 @@
-"""GB Situation Monitor: collection pipeline."""
+"""Collection pipeline for the What’s the situation? dashboard."""

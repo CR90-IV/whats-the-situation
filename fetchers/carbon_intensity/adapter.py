@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime, timedelta
 
 from fetchers.base import Adapter, FetchResult
 from pipeline.http import Http
@@ -49,6 +49,13 @@ class CarbonIntensityAdapter(Adapter):
     cadence_minutes = 30
     stale_after_minutes = 90
     themes = ("electricity",)
+    history_from = "2017-09-12"  # national; regional starts 2018-05-11 (not backfilled)
+    backfill_days = 28
+
+    def backfill(self, http: Http, start: date, end: date, now: datetime) -> list[Observation]:
+        u = f"{BASE}/intensity/{start.isoformat()}T00:00Z/{(end + timedelta(days=1)).isoformat()}T00:00Z"
+        obs = parse_national(http.get(u, accept_json=True).content, self.source(u, "national"), now)
+        return [o for o in obs if start <= o.time.date() <= end]
 
     def fetch(self, http: Http, now: datetime, since: datetime | None = None) -> FetchResult:
         u = f"{BASE}/intensity"

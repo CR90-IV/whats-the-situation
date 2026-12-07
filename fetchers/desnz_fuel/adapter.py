@@ -5,7 +5,7 @@ from __future__ import annotations
 import csv
 import io
 import json
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 
 from fetchers.base import Adapter, FetchResult
 from pipeline.http import Http
@@ -47,6 +47,13 @@ class DesnzFuelAdapter(Adapter):
     cadence_minutes = 24 * 60
     stale_after_minutes = 9 * 24 * 60  # weekly series, published on Tuesdays
     themes = ("fuel",)
+    history_from = "2018-01-01"  # the CSV starts 01/01/2018; an older Excel file goes back to 2003
+    backfill_months = 1200  # one CSV holds the full history
+
+    def backfill(self, http: Http, start: date, end: date, now: datetime) -> list[Observation]:
+        url = csv_url(http.get(CONTENT, accept_json=True).content)
+        obs = parse_prices(http.get(url).content, self.source(url), now)
+        return [o for o in obs if start <= o.time.date() <= end]
 
     def fetch(self, http: Http, now: datetime, since: datetime | None = None) -> FetchResult:
         url = csv_url(http.get(CONTENT, accept_json=True).content)

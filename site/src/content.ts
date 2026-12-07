@@ -11,7 +11,7 @@ export const CONTEXT: Record<string, string[]> = {
   electricity: [
     "NESO balances supply and demand second by second. Frequency stays near 50 Hz when they match.",
     "When spare capacity looks tight, NESO sends notices in order of strength: a Capacity Market Notice, then an Electricity Margin Notice, then a High Risk of Demand Reduction, then Demand Control Imminent. Most notices end with no effect on customers.",
-    "The status on this page comes only from those notices (rules in config/rules.yaml). Numbers such as demand and wind share are context: they have no thresholds until baselines exist.",
+    "The status on this page comes only from those notices (rules in config/rules.yaml). Numbers such as demand and wind share are context. Each one shows its usual range for this week of the year, but no rule uses them.",
   ],
   gas: [
     "National Gas Transmission runs the high-pressure network (the NTS). Gas comes from UK and Norwegian fields, LNG terminals, storage and interconnectors.",
@@ -30,7 +30,14 @@ export const CONTEXT: Record<string, string[]> = {
     "Operator status comes from TfL, which relays National Rail information. Planned engineering work counts as a disruption, so a weekend often shows more.",
     "Rules for this theme compare the count with this week of the year. They start to work when 3 or more years of history exist.",
   ],
-  fuel: ["Weekly average UK pump prices from DESNZ, published on Tuesdays. Live forecourt prices (Fuel Finder) arrive in Phase 3."],
+  fuel: [
+    "Weekly average UK pump prices from DESNZ, published on Tuesdays. Live forecourt prices (Fuel Finder) arrive in Phase 3.",
+    "The ONS fuel indexes compare each week with the same week a year earlier (100 means no change). During panic buying, sales rise and the fuel bought per transaction falls, because people top up more often.",
+  ],
+  transport: [
+    "Flights come from EUROCONTROL and ship visits from exactEarth, both published by ONS about once a week. They show activity, not disruption: a fall can come from weather, strikes or demand.",
+    "There are no status rules for this theme. Use the usual range to see if a week is unusual.",
+  ],
   economy: ["Daily series from the Bank of England. These are UK-wide figures. There are no status rules for this theme."],
 };
 
@@ -88,6 +95,24 @@ export const ABOUT: Record<string, About> = {
     tells: ["How widespread flooding is now"],
     notTells: ["Flooding in Scotland or Wales", "Surface-water flooding, which has no EA warnings"],
     use: "Read it with the list of warnings and the Met Office rain warnings.",
+  },
+  "gas.demand.actual": {
+    what: "Total gas taken from the national transmission system (NTS) on the last complete gas day, in million cubic metres. A gas day runs from 05:00 to 05:00 UK time. National Gas publishes it the next day.",
+    tells: ["How much gas GB used yesterday", "How this compares with the same week in earlier years"],
+    notTells: ["Today's demand (see the rate above)", "Gas used by each sector"],
+    use: "A cold week pushes demand well above the usual range. Compare it with the LNG stock and the Gas Balancing Notifications.",
+  },
+  "transport.flights.avg7": {
+    what: "The number of flights to, from and over the UK each day, as a 7-day average. EUROCONTROL counts them; ONS publishes them.",
+    tells: ["How busy UK airspace is", "A sharp fall from a large event, such as an air traffic control failure"],
+    notTells: ["Delays or cancellations at one airport", "Passenger numbers"],
+    use: "Compare the line with the usual range for this week. A fall below it with no holiday explains itself only with news of a disruption.",
+  },
+  "trade.shipping.ct_visits": {
+    what: "Visits by cargo ships and tankers to major UK ports in one week, from ship position data.",
+    tells: ["The level of freight shipping activity"],
+    notTells: ["What the ships carry", "Delays at a port"],
+    use: "A week well below the usual range can show port disruption or a storm.",
   },
   "rail.operators.disrupted": {
     what: "The number of train operators whose status is not good service.",

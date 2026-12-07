@@ -265,6 +265,22 @@ class ElexonAdapter(Adapter):
     stale_after_minutes = 45
     issuers = ("NESO",)
     themes = ("electricity",)
+    history_from = "2016-01-01"  # FUELHH starts 2016-01-01, demand 2016-02-29, system price 2015-11-06
+    backfill_days = 28  # demand/outturn accepts at most 28 days
+
+    def backfill(self, http: Http, start: date, end: date, now: datetime) -> list[Observation]:
+        """Half-hourly history: generation by fuel (FUELHH), demand, system price (one request per day)."""
+        obs: list[Observation] = []
+        u = f"{BASE}/datasets/FUELHH/stream?settlementDateFrom={start}&settlementDateTo={end}"
+        obs += parse_fuelinst(http.get(u).content, self.source(u, "fuelhh"), now)
+        u = f"{BASE}/demand/outturn?settlementDateFrom={start}&settlementDateTo={end}&format=json"
+        obs += parse_demand(http.get(u).content, self.source(u, "demand"), now)
+        d = start
+        while d <= end:
+            u = f"{BASE}/balancing/settlement/system-prices/{d.isoformat()}?format=json"
+            obs += parse_system_prices(http.get(u).content, self.source(u, "system-price"), now)
+            d += timedelta(days=1)
+        return obs
 
     def fetch(self, http: Http, now: datetime, since: datetime | None = None) -> FetchResult:
         fetched = now

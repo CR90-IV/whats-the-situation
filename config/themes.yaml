@@ -95,6 +95,11 @@ themes:
         label: Predicted closing linepack (today)
         unit: mcm
         decimals: 1
+      - id: gas.demand.actual
+        label: Demand, actual (yesterday)
+        unit: mcm
+        decimals: 1
+        tooltip: Total NTS demand for the last complete gas day, published the next day.
       - id: gas.demand.forecast
         label: Demand forecast (today)
         unit: mcm
@@ -187,6 +192,41 @@ themes:
         unit: p/litre
         decimals: 2
         series_hours: 4380
+
+      - id: fuel.sales.index
+        label: Road fuel sales (index)
+        unit: index (same week last year = 100)
+        decimals: 1
+        tooltip: Average road fuel sales against the same week a year ago. ONS experimental indicator.
+      - id: fuel.demand.per_txn
+        label: Fuel bought per transaction (index)
+        unit: index (same week last year = 100)
+        decimals: 1
+        tooltip: Estimated litres per card transaction against the same week a year ago. Panic buying makes it fall and the count of transactions rise.
+
+  - id: transport
+    title: Flights and shipping
+    icon: air
+    scope: UK
+    page: false
+    headline: transport.flights.avg7
+    indicators:
+      - id: transport.flights.avg7
+        label: Flights, 7-day average
+        unit: flights
+        decimals: 0
+        series_hours: 2160
+        tooltip: Daily flights to, from and over the UK, from EUROCONTROL via ONS.
+      - id: transport.flights.daily
+        label: Flights (latest day)
+        unit: flights
+        decimals: 0
+      - id: trade.shipping.ct_visits
+        label: Cargo ship and tanker visits (week)
+        unit: visits
+        decimals: 0
+        series_hours: 4380
+        tooltip: Visits by cargo ships and tankers to major UK ports in a week, from ONS.
 
   - id: economy
     title: Economy

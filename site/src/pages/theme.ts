@@ -2,8 +2,9 @@ import "../styles/tokens.css";
 import "../styles/bundle.css";
 import "../styles/app.css";
 import { ABOUT, CONTEXT } from "../content";
-import { direction, trendChart } from "../lib/chart";
+import { direction } from "../lib/chart";
 import { dateTime, esc, num, power, time, withUnit } from "../lib/format";
+import { chartTabs, fillHistory, usual } from "../lib/history";
 import { fail, load, setUpdated, shell } from "../lib/layout";
 import type { IndicatorView, SourceHealth, ThemePage } from "../lib/types";
 import {
@@ -74,24 +75,27 @@ function alertLog(p: ThemePage): string {
 
 function reading(i: IndicatorView): string {
   const s = i.series ?? [];
-  if (!s.length || typeof i.value !== "number") return "";
+  if (typeof i.value !== "number") return "";
   const f = (v: number) => withUnit(v, i.unit, i.decimals);
+  if (s.length < 2) return `<p class="w-reading"><span class="w-label">Latest value</span>${esc(i.label)} is <b>${esc(f(i.value))}</b> for <b>${esc(dateTime(i.time))}</b>.</p>`;
   const hi = s.reduce((a, b) => (b[1] > a[1] ? b : a));
   const lo = s.reduce((a, b) => (b[1] < a[1] ? b : a));
   const d = direction(s, i.unit, i.decimals);
-  return `<p class="w-reading"><span class="w-label">Reading at ${esc(time(i.time))}</span>${esc(i.label)} is <b>${esc(f(i.value))}</b>${d ? `, <b>${esc(d.text.toLowerCase())}</b>` : ""}. The highest in this chart is <b>${esc(f(hi[1]))}</b> at <b>${esc(dateTime(hi[0]))}</b>. The lowest is <b>${esc(f(lo[1]))}</b> at <b>${esc(dateTime(lo[0]))}</b>.</p>`;
+  return `<p class="w-reading"><span class="w-label">${/T00:00:00/.test(i.time ?? "") ? `Reading for ${esc(dateTime(i.time))}` : `Reading at ${esc(time(i.time))}`}</span>${esc(i.label)} is <b>${esc(f(i.value))}</b>${d ? `, <b>${esc(d.text.toLowerCase())}</b>` : ""}. The highest in this chart is <b>${esc(f(hi[1]))}</b> at <b>${esc(dateTime(hi[0]))}</b>. The lowest is <b>${esc(f(lo[1]))}</b> at <b>${esc(dateTime(lo[0]))}</b>.</p>`;
 }
 
 function measure(i: IndicatorView, n: number, total: number, p: ThemePage): string {
   const h = sourceFor(i, p);
-  const hours = Math.round((Date.parse(i.series!.at(-1)![0]) - Date.parse(i.series![0][0])) / 3600_000);
+  const ser = i.series ?? [];
+  const hours = ser.length > 1 ? Math.round((Date.parse(ser.at(-1)![0]) - Date.parse(ser[0][0])) / 3600_000) : 0;
   const about = ABOUT[i.id];
   const aboutHtml = about ? `<div class="w-about"><p>${esc(about.what)}</p><h3>This data tells you</h3><ul class="w-yes">${about.tells.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><h3>It does not tell you</h3><ul class="w-no">${about.notTells.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><h3>How to use it</h3><p>${esc(about.use)}</p></div>`
-    : `<div class="w-about"><p>${esc(i.tooltip ?? "")}</p><p>No baseline yet: history charts for the last 30 days and this season against past seasons arrive in Phase 2.</p></div>`;
+    : `<div class="w-about"><p>${esc(i.tooltip ?? "")}</p></div>`;
   return `<section class="w-measure" id="${esc(i.id)}"><div class="w-part" style="padding-bottom:10px"><span class="w-label">Measure ${n} of ${total}</span><h2 style="font-size:24px;line-height:30px;margin:4px 0 0">${label(i)}</h2></div>
-<div class="w-measure__row"><div class="w-measure__data"><div class="w-card w-figure"><div class="w-row" style="justify-content:space-between"><h3>${esc(i.label)}, last ${hours} hours</h3>${i.stale ? tag("Stale", "neutral") : ""}</div>
-${trendChart(i.series!, { unit: i.unit, decimals: i.decimals, label: i.label, hours })}
+<div class="w-measure__row"><div class="w-measure__data"><div class="w-card w-figure"><div class="w-row" style="justify-content:space-between"><h3>${esc(i.label)}</h3>${i.stale ? tag("Stale", "neutral") : ""}</div>
+${chartTabs(i, hours)}
 ${reading(i)}
+${usual(i)}
 ${h ? sourceLineFor(h, i.source?.url) : ""}</div></div>${aboutHtml}</div></section>`;
 }
 
@@ -162,8 +166,8 @@ async function start() {
   try {
     const p = await load<ThemePage>(`themes/${encodeURIComponent(id)}.json`);
     setUpdated(p.generatedAt);
-    document.title = `${p.title}: ${LEVEL[p.assessment.status].word} - GB Situation Monitor`;
-    const charted = p.indicators.filter((i) => (i.series?.length ?? 0) > 1);
+    document.title = `${p.title}: ${LEVEL[p.assessment.status].word} - What’s the situation?`;
+    const charted = p.indicators.filter((i) => (i.series?.length ?? 0) > 1 || i.history);
     const hasAlerts = p.indicators.some((i) => i.kind === "alerts");
     main.innerHTML = `${hero(p)}<div class="page">
 ${strip(p)}
@@ -174,6 +178,7 @@ ${indicatorTable(p)}
 ${rulesTable(p)}
 ${sources(p)}
 </div>`;
+    await fillHistory(main, p.indicators);
   } catch (e) {
     fail(main, e);
   }

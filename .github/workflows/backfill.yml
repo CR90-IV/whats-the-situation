@@ -1,0 +1,50 @@
+# Load history for one source (or all) into the `history` branch. Run it by hand.
+# Each month is idempotent: a re-run merges the same rows again. If a run stops at the time budget,
+# start it again with `from` set to the month in the log.
+name: backfill
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Source to backfill"
+        type: choice
+        options: [all, elexon, carbon_intensity, national_gas, boe, desnz_fuel, ons_rti]
+        default: all
+      from:
+        description: "First day, YYYY-MM-DD (empty = earliest the source serves)"
+        required: false
+        default: ""
+      to:
+        description: "Last day, YYYY-MM-DD (empty = yesterday)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: data-writer
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with: { python-version: "3.12", enable-cache: true }
+      - run: uv venv && uv pip install -e .
+      - run: scripts/branch.sh pull history _history
+      - name: Backfill
+        env:
+          SOURCE: ${{ inputs.source }}
+          FROM: ${{ inputs.from }}
+          TO: ${{ inputs.to }}
+        run: |
+          args=(--history _history --source "$SOURCE" --budget-minutes 300)
+          if [ -n "$FROM" ]; then args+=(--from "$FROM"); fi
+          if [ -n "$TO" ]; then args+=(--to "$TO"); fi
+          uv run python -m pipeline.backfill "${args[@]}" || echo "::warning::Some months failed. See the log and run again for them."
+      - name: Push history (append)
+        if: always()
+        run: scripts/branch.sh append _history history "Backfill ${{ inputs.source }} ${{ inputs.from }}..${{ inputs.to }} (run ${{ github.run_id }})"

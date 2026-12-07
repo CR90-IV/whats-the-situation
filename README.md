@@ -1,4 +1,6 @@
-# GB Situation Monitor
+# What’s the situation?
+
+A dashboard for Great Britain.
 
 A personal dashboard that shows the live condition of critical systems in Great Britain (England, Scotland, Wales): electricity, gas, water (floods), weather, rail, fuel and economy.
 
@@ -23,8 +25,8 @@ A personal dashboard that shows the live condition of critical systems in Great 
 | Branch | Content | How it is written |
 |---|---|---|
 | `main` | Code and config | By people |
-| `data` | Latest snapshots (`overview.json`, `themes/*.json`, `events.json`, `health.json`, `rules.json`) and pipeline state (`state/`) | Orphan branch. Each run force-pushes **one** commit, so the branch does not grow. |
-| `history` | `history/<indicator>/<YYYY>/<MM>.parquet`, `history/_events/<YYYY>/<MM>.jsonl`, raw alert payloads in `history/_raw/`, `history/_coverage.json` | Append only. One commit per run that has new data. |
+| `data` | Latest snapshots (`overview.json`, `themes/*.json`, `events.json`, `health.json`, `rules.json`), history summaries (`series/<indicator>.json`) and pipeline state (`state/`) | Orphan branch. Each run force-pushes **one** commit, so the branch does not grow. |
+| `history` | `history/<indicator>/<YYYY>/<MM>.parquet`, `history/_events/<YYYY>/<MM>.jsonl`, raw alert payloads in `history/_raw/`, `history/_coverage.json`, `history/_backfill.json` | Append only. One commit per run that has new data. Rows are at most half-hourly. |
 
 ## Workflows
 
@@ -33,9 +35,16 @@ A personal dashboard that shows the live condition of critical systems in Great 
 | `collect.yml` | Every 15 min | Runs each adapter whose cadence is due (15 min to 1 day), writes both data branches, then deploys the site. |
 | `deploy-site.yml` | After `collect`, and on push to `main` (site changes) | Builds `site/`, copies the latest snapshot into `dist/data`, deploys to Pages. |
 | `health.yml` | Hourly | Fails if the last collection is older than 2 hours (GitHub sends an email). Once a day it re-enables the scheduled workflows. Once a month it commits `.github/keepalive`. |
+| `backfill.yml` | By hand | Loads history for one source, or all, into the `history` branch (see below). |
 | `ci.yml` | Push and pull request | `ruff`, `pytest`, site build. |
 
 The plan named separate fast, hourly, daily and weekly workflows. One `collect` workflow with per-adapter cadence does the same work. It also prevents two jobs from writing the data branches at the same time (concurrency group `data-writer`).
+
+## History and baselines
+
+- **Backfill.** Actions → `backfill` → Run workflow. Choose a source (or `all`), and optionally a date range. Each month is idempotent, so a re-run is safe. A run stops starting new months after 5 hours; run it again from the month in the log. Sources and earliest dates are in `SOURCES.md`. A full run of `all` takes about 1 hour, most of it Elexon (2016 to now).
+- **Baselines.** Once a day, and after each backfill, `collect` computes for each indicator and ISO week the 10th, 25th, 50th, 75th and 90th percentiles over the last 5 complete years (`pipeline/baselines.py`). For a series with one value a day or less, the window is the week plus the week before and after. A baseline with fewer than 3 years is provisional: rules can use it for Watch, never for Stressed or Critical.
+- **Site.** Each theme page shows "Is this normal?" (the value against the usual range for this week), a recent-days chart and a "this year against past years" chart. The site reads `series/<indicator>.json`; there is no Parquet in the browser.
 
 ## Setup (once)
 
@@ -43,6 +52,7 @@ The plan named separate fast, hourly, daily and weekly workflows. One `collect` 
 2. Settings → Pages → Source: **GitHub Actions**.
 3. Settings → Actions → General → Workflow permissions: **Read and write**.
 4. Actions → `collect` → **Run workflow** with `force` on. This creates the `data` and `history` branches and the first site.
+5. Actions → `backfill` → **Run workflow** with `all`. The next `collect` run computes the baselines.
 
 No secrets are necessary for Phase 1.
 

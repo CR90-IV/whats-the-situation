@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import csv
 import io
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 
 from fetchers.base import Adapter, FetchResult
 from pipeline.http import Http
@@ -19,8 +19,9 @@ SERIES = {
 BASE = "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp"
 
 
-def url_for(start: datetime) -> str:
-    return (f"{BASE}?csv.x=yes&Datefrom={start:%d/%b/%Y}&Dateto=now&SeriesCodes={','.join(SERIES)}"
+def url_for(start: datetime | date, end: datetime | date | None = None) -> str:
+    to = f"{end:%d/%b/%Y}" if end else "now"
+    return (f"{BASE}?csv.x=yes&Datefrom={start:%d/%b/%Y}&Dateto={to}&SeriesCodes={','.join(SERIES)}"
             "&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N")
 
 
@@ -43,6 +44,12 @@ class BoeAdapter(Adapter):
     cadence_minutes = 6 * 60
     stale_after_minutes = 4 * 24 * 60  # business-day series
     themes = ("economy",)
+    history_from = "1975-01-02"  # Bank Rate and GBP/USD; 10-year gilt from 1993-11-01, GBP/EUR from 1999-01-04
+    backfill_months = 1200  # one CSV request covers the full range
+
+    def backfill(self, http: Http, start: date, end: date, now: datetime) -> list[Observation]:
+        u = url_for(start, end)
+        return parse_csv(http.get(u).content, self.source(u), now)
 
     def fetch(self, http: Http, now: datetime, since: datetime | None = None) -> FetchResult:
         start = min(since or now - timedelta(days=90), now - timedelta(days=10))

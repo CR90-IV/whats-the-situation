@@ -12,7 +12,7 @@ from __future__ import annotations
 import csv
 import io
 import json
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 from fetchers.base import Adapter, FetchResult
 from pipeline.http import Http
@@ -29,6 +29,7 @@ DATA_ITEMS = {
     "PUBOB693": ("gas.linepack.opening", "mcm"),  # Opening linepack, actual
     "PUBOB603": ("gas.price.sap", "p/kWh"),  # SAP, Actual Day
     "PUBOB1859": ("gas.lng.stock", "GWh"),  # LNG Stock Level (aggregate LNG in store)
+    "PUBOB637": ("gas.demand.actual", "mcm"),  # Demand Actual, NTS, D+1 (published the next day)
 }
 DATA_ITEM_NAMES = {
     "Demand Forecast, NTS, hourly update": "PUBOB28",
@@ -36,6 +37,7 @@ DATA_ITEM_NAMES = {
     "Opening linepack, actual": "PUBOB693",
     "SAP, Actual Day": "PUBOB603",
     "LNG Stock Level": "PUBOB1859",
+    "Demand Actual, NTS, D+1": "PUBOB637",
 }
 
 # Entry points grouped by supply type. Pipeline terminals carry both UK Continental Shelf and
@@ -178,6 +180,18 @@ class NationalGasAdapter(Adapter):
     stale_after_minutes = 45
     issuers = ("National Gas",)
     themes = ("gas",)
+    # The data portal serves about 5 years of data items (earliest 2021-12-06 when checked on 2026-12-07).
+    history_window_days = 1820
+    backfill_days = 31
+
+    @staticmethod
+    def items_url(d0: str, d1: str) -> str:
+        return (f"{BASE}/api/find-gas-data-download?applicableFor=Y&dateFrom={d0}&dateTo={d1}&dateType=GASDAY"
+                f"&latestFlag=Y&ids={','.join(DATA_ITEMS)}&type=CSV")
+
+    def backfill(self, http: Http, start: date, end: date, now: datetime) -> list[Observation]:
+        u = self.items_url(start.isoformat(), end.isoformat())
+        return parse_data_items(http.get(u).content, self.source(u, "items"), now)
 
     def fetch(self, http: Http, now: datetime, since: datetime | None = None) -> FetchResult:
         res = FetchResult(alerts=[])
@@ -187,8 +201,7 @@ class NationalGasAdapter(Adapter):
         res.extras.update(extras)
         d0 = (now - timedelta(days=3)).strftime("%Y-%m-%d")
         d1 = (now + timedelta(days=1)).strftime("%Y-%m-%d")
-        u = (f"{BASE}/api/find-gas-data-download?applicableFor=Y&dateFrom={d0}&dateTo={d1}&dateType=GASDAY"
-             f"&latestFlag=Y&ids={','.join(DATA_ITEMS)}&type=CSV")
+        u = self.items_url(d0, d1)
         res.observations += parse_data_items(http.get(u).content, self.source(u, "items"), now)
         u = f"{BASE}/api/notifications"
         res.alerts, res.raw_alerts = parse_notifications(http.get(u, accept_json=True).content, now)

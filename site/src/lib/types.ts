@@ -22,11 +22,31 @@ export interface Input {
 
 export interface Baseline {
   p10: number;
+  p25?: number;
   p50: number;
+  p75?: number;
   p90: number;
   method: string;
   years: string;
   provisional?: boolean;
+  week?: number;
+}
+
+/** series/<indicator>.json, written once a day by pipeline/baselines.py. */
+export interface BaselineWeek { w: number; p10: number; p25: number; p50: number; p75: number; p90: number; n: number; years: string; nYears: number; provisional: boolean }
+export interface SeriesFile {
+  indicator: string;
+  label: string;
+  unit: string;
+  geography: string;
+  first: string;
+  last: string;
+  computedAt: string;
+  baseline: { method: string; years: string; weeks: BaselineWeek[] };
+  /** [day, mean, min, max, count] */
+  daily: [string, number, number, number, number][];
+  /** ISO year -> [[week, mean], ...] */
+  seasons: Record<string, [number, number][]>;
 }
 
 export interface Assessment {
@@ -78,6 +98,9 @@ export interface IndicatorView {
   sourceIds?: string[];
   stale?: boolean;
   series?: [string, number][];
+  /** True when series/<id>.json exists (history and baselines). */
+  history?: boolean;
+  baseline?: Baseline;
   alertIds?: string[];
   assessment?: Assessment;
 }

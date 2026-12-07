@@ -1,0 +1,12 @@
+{
+ "uri": "/economy/economicoutputandproductivity/output/datasets/dailyukflights/current",
+ "downloads": [
+  {
+   "file": "dailyukflightsdataset031226.xlsx"
+  }
+ ],
+ "description": {
+  "title": null,
+  "releaseDate": "2021-07-07T23:00:00.000Z"
+ }
+}

@@ -114,16 +114,21 @@ def evaluate(rule: Rule, ind: Indicator, ctx: Context) -> Outcome:
                     fetched_at=obs.fetched_at)
         pct = c["percentile"]
         ref = getattr(base, pct, None) if base else None
-        if base is None or ref is None or base.provisional:
+        if base is None or ref is None:
             started = ctx.history_start.get(ind.id)
             since = f" Collection started {started}." if started else ""
             return Outcome(rule, False, False, [inp], note=(
                 f"Rule {rule.ref} not checked: no baseline yet. A baseline needs 3 or more years of history.{since}"))
+        if base.provisional and rule.level in ("stressed", "critical"):
+            return Outcome(rule, False, False, [inp], baseline=base, note=(
+                f"Rule {rule.ref} not checked: the baseline is provisional ({base.years}). "
+                "Stressed and Critical rules need 3 or more years."))
+        note = f"Baseline for rule {rule.ref} is provisional ({base.years})." if base.provisional else None
         mult = float(c.get("multiplier", 1))
         limit = ref * mult
         thr = f"{c['op']} {'' if mult == 1 else f'{mult:g} × '}{pct} ({_fmt(limit, obs.unit)})"
         return Outcome(rule, True, OPS[c["op"]](float(obs.value), limit), [inp], threshold=thr, baseline=base,
-                       summary=f"{ind.label} is {_fmt(obs.value, obs.unit)}")
+                       note=note, summary=f"{ind.label} is {_fmt(obs.value, obs.unit)}")
     raise ValueError(f"Unknown condition type: {kind}")
 
 

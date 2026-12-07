@@ -1,0 +1,15 @@
+{
+ "uri": "/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators",
+ "datasets": [
+  {
+   "uri": "/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026"
+  },
+  {
+   "uri": "/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2025"
+  }
+ ],
+ "description": {
+  "title": "Weekly shipping indicators",
+  "releaseDate": "2026-12-03T00:00:00.000Z"
+ }
+}
