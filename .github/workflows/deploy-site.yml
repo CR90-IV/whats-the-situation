@@ -23,8 +23,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with: { node-version: 22, cache: npm, cache-dependency-path: site/package-lock.json }
       - run: npm ci && npm run build
         working-directory: site
@@ -32,7 +32,7 @@ jobs:
           VITE_REPO: ${{ github.repository }}
       - name: Data from this run
         if: inputs.data_artifact != ''
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with: { name: "${{ inputs.data_artifact }}", path: site/dist/data }
       - name: Data from the data branch
         if: inputs.data_artifact == ''
@@ -40,7 +40,7 @@ jobs:
           git fetch --depth 1 origin data && git archive FETCH_HEAD | tar -x -C site/dist --one-top-level=data \
             || echo "No data branch yet. The site will show a load error until the first collection."
       - run: rm -rf site/dist/data/state
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with: { path: site/dist }
   deploy:
     needs: build
@@ -48,4 +48,4 @@ jobs:
     environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
     steps:
       - id: d
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
