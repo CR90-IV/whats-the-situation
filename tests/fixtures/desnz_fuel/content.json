@@ -1,0 +1,100 @@
+{
+ "title": "Weekly road fuel prices",
+ "public_updated_at": "2026-12-01T09:30:02+00:00",
+ "details": {
+  "attachments": [
+   {
+    "accessible": false,
+    "alternative_format_contact_email": "alt.formats@energysecurity.gov.uk",
+    "assets": [
+     {
+      "asset_manager_id": "6b0d8b7344b16eb36a9dc159",
+      "filename": "Weekly_Fuel_Prices_30-11-26.xlsx"
+     }
+    ],
+    "attachment_type": "file",
+    "command_paper_number": "",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "file_size": 262317,
+    "filename": "Weekly_Fuel_Prices_30-11-26.xlsx",
+    "hoc_paper_number": "",
+    "id": "9645721",
+    "isbn": "",
+    "title": "Weekly road fuel prices (Excel)",
+    "unique_reference": "",
+    "unnumbered_command_paper": false,
+    "unnumbered_hoc_paper": false,
+    "url": "https://assets.publishing.service.gov.uk/media/6b0d8b7344b16eb36a9dc159/Weekly_Fuel_Prices_30-11-26.xlsx"
+   },
+   {
+    "accessible": false,
+    "alternative_format_contact_email": "alt.formats@energysecurity.gov.uk",
+    "assets": [
+     {
+      "asset_manager_id": "6b0d8b80c29db7468056c277",
+      "filename": "CSV__2018_-__.csv"
+     }
+    ],
+    "attachment_type": "file",
+    "command_paper_number": "",
+    "content_type": "text/csv",
+    "file_size": 20766,
+    "filename": "CSV__2018_-__.csv",
+    "hoc_paper_number": "",
+    "id": "9645722",
+    "isbn": "",
+    "title": "Weekly road fuel prices (CSV) 2018 to 2026",
+    "unique_reference": "",
+    "unnumbered_command_paper": false,
+    "unnumbered_hoc_paper": false,
+    "url": "https://assets.publishing.service.gov.uk/media/6b0d8b80c29db7468056c277/CSV__2018_-__.csv"
+   },
+   {
+    "accessible": true,
+    "alternative_format_contact_email": "alt.formats@energysecurity.gov.uk",
+    "assets": [
+     {
+      "asset_manager_id": "68a3326b32d2c63f869343a3",
+      "filename": "weekly_road_fuel_prices_2003_to_2017.csv"
+     }
+    ],
+    "attachment_type": "file",
+    "command_paper_number": "",
+    "content_type": "text/csv",
+    "file_size": 34088,
+    "filename": "weekly_road_fuel_prices_2003_to_2017.csv",
+    "hoc_paper_number": "",
+    "id": "9645723",
+    "isbn": "",
+    "title": "Weekly road fuel prices (CSV) 2003 to 2017",
+    "unique_reference": "",
+    "unnumbered_command_paper": false,
+    "unnumbered_hoc_paper": false,
+    "url": "https://assets.publishing.service.gov.uk/media/68a3326b32d2c63f869343a3/weekly_road_fuel_prices_2003_to_2017.csv"
+   },
+   {
+    "accessible": false,
+    "alternative_format_contact_email": "alt.formats@energysecurity.gov.uk",
+    "assets": [
+     {
+      "asset_manager_id": "6b0d8b8ddd1c746a6c9dc13c",
+      "filename": "XML.xml"
+     }
+    ],
+    "attachment_type": "file",
+    "command_paper_number": "",
+    "content_type": "application/xml",
+    "file_size": 543097,
+    "filename": "XML.xml",
+    "hoc_paper_number": "",
+    "id": "9645724",
+    "isbn": "",
+    "title": "Weekly road fuel prices (XML)",
+    "unique_reference": "",
+    "unnumbered_command_paper": false,
+    "unnumbered_hoc_paper": false,
+    "url": "https://assets.publishing.service.gov.uk/media/6b0d8b8ddd1c746a6c9dc13c/XML.xml"
+   }
+  ]
+ }
+}
