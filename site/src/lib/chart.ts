@@ -30,7 +30,7 @@ export function trendChart(series: Pt[], opts: { unit: string; decimals: number;
   const min = pts.reduce((a, b) => (b[1] < a[1] ? b : a));
   const max = pts.reduce((a, b) => (b[1] > a[1] ? b : a));
   const f = (v: number) => withUnit(v, opts.unit, opts.decimals);
-  const aria = `${opts.label} over the last ${opts.hours} hours. It was ${f(pts[0][1])} at ${time(pts[0][0])} and is ${f(last[1])} at ${time(last[0])}. Highest ${f(max[1])} at ${time(max[0])}. Lowest ${f(min[1])} at ${time(min[0])}.`;
+  const aria = `${opts.label} over the last ${opts.hours <= 72 ? `${opts.hours} hours` : `${Math.round(opts.hours / 24)} days`}. It was ${f(pts[0][1])} at ${time(pts[0][0])} and is ${f(last[1])} at ${time(last[0])}. Highest ${f(max[1])} at ${time(max[0])}. Lowest ${f(min[1])} at ${time(min[0])}.`;
   const grid = ticks.map((v) => `<line x1="0" y1="${y(v).toFixed(1)}" x2="${plotW}" y2="${y(v).toFixed(1)}" stroke="${v === lo ? "#b1b4b6" : "#e8f1f8"}" stroke-width="1"></line><text x="${plotW + 6}" y="${(y(v) + 4).toFixed(1)}" font-size="12" fill="#505a5f">${esc(num(v, opts.decimals > 2 ? 2 : opts.decimals))}</text>`).join("");
   const xl = [pts[0][0], pts[Math.floor(pts.length / 2)][0]].map((t, i) =>
     `<text x="${i ? x(t) - 20 : 0}" y="180" font-size="12" fill="#505a5f">${esc(time(t))}</text>`).join("");

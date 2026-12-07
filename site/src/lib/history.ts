@@ -1,6 +1,6 @@
 // History and baselines on a MeasureSection: "Is this normal?", the 30-day chart and the season chart.
 import { plot, rangeBar, trendChart, type Band, type XY } from "./chart";
-import { esc, longDate, num, withUnit } from "./format";
+import { esc, longDate, withUnit } from "./format";
 import { load } from "./layout";
 import type { BaselineWeek, IndicatorView, SeriesFile } from "./types";
 
@@ -40,12 +40,17 @@ function tabs(id: string, items: { key: string; label: string; body: string }[],
   return `<div class="w-tabs" data-tabs><div class="w-tabs__list" role="tablist" aria-label="Time range">${btn}</div>${panels}</div>`;
 }
 
+/** "Last 48 hours" up to 3 days, then "Last 81 days". */
+export function spanText(hours: number): string {
+  return hours <= 72 ? `Last ${hours} hours` : `Last ${Math.round(hours / 24)} days`;
+}
+
 /** Chart area of a MeasureSection. The history panels fill in after load (fillHistory). */
 export function chartTabs(i: IndicatorView, hours: number): string {
   const id = `m-${i.id.replace(/[^a-z0-9]/gi, "-")}`;
   const items: { key: string; label: string; body: string }[] = [];
   if ((i.series?.length ?? 0) > 1) {
-    items.push({ key: "live", label: `Last ${hours} hours`, body: trendChart(i.series!, { unit: i.unit, decimals: i.decimals, label: i.label, hours }) });
+    items.push({ key: "live", label: spanText(hours), body: trendChart(i.series!, { unit: i.unit, decimals: i.decimals, label: i.label, hours }) });
   }
   if (i.history) {
     items.push({ key: "days", label: "Recent days", body: `<div data-hist="${esc(i.id)}" data-view="days"><p class="w-muted">Loading history.</p></div>` });
@@ -93,7 +98,7 @@ function seasonView(s: SeriesFile, i: IndicatorView): string {
   const months: [number, string][] = [[1, "Jan"], [14, "Apr"], [27, "Jul"], [40, "Oct"], [52, "Dec"]];
   const svg = plot(main, b, quiet, { unit: s.unit, decimals: i.decimals, aria, x0: 1, x1: 53, xLabels: months.map(([x, text]) => ({ x, text })), now: lastPt });
   return `${svg}<p class="w-s w-muted">Dark line: ${esc(cur)}, weekly average. Pale lines: ${past.length ? `${esc(past[0])} to ${esc(past[past.length - 1])}` : "none yet"}. Shaded: usual range (middle 80% of values in ${esc(s.baseline.years)}). ${esc(s.baseline.method)}</p>
-<p class="w-s w-muted">History from ${esc(longDate(s.first))}. ${num(s.daily.length)} days in the last 400 have data.</p>`;
+<p class="w-s w-muted">History from ${esc(longDate(s.first))}.</p>`;
 }
 
 /** Load series/<id>.json for each history panel on the page, and turn on the tabs. */

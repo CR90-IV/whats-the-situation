@@ -81,7 +81,7 @@ function reading(i: IndicatorView): string {
   const hi = s.reduce((a, b) => (b[1] > a[1] ? b : a));
   const lo = s.reduce((a, b) => (b[1] < a[1] ? b : a));
   const d = direction(s, i.unit, i.decimals);
-  return `<p class="w-reading"><span class="w-label">Reading at ${esc(time(i.time))}</span>${esc(i.label)} is <b>${esc(f(i.value))}</b>${d ? `, <b>${esc(d.text.toLowerCase())}</b>` : ""}. The highest in this chart is <b>${esc(f(hi[1]))}</b> at <b>${esc(dateTime(hi[0]))}</b>. The lowest is <b>${esc(f(lo[1]))}</b> at <b>${esc(dateTime(lo[0]))}</b>.</p>`;
+  return `<p class="w-reading"><span class="w-label">${/T00:00:00/.test(i.time ?? "") ? `Reading for ${esc(dateTime(i.time))}` : `Reading at ${esc(time(i.time))}`}</span>${esc(i.label)} is <b>${esc(f(i.value))}</b>${d ? `, <b>${esc(d.text.toLowerCase())}</b>` : ""}. The highest in this chart is <b>${esc(f(hi[1]))}</b> at <b>${esc(dateTime(hi[0]))}</b>. The lowest is <b>${esc(f(lo[1]))}</b> at <b>${esc(dateTime(lo[0]))}</b>.</p>`;
 }
 
 function measure(i: IndicatorView, n: number, total: number, p: ThemePage): string {

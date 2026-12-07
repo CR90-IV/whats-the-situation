@@ -108,5 +108,5 @@ Sources that are not in this list yet: SEPA, NRW, drought status, DNO outages, G
 - Gives: daily UK flights and the 7-day average; weekly visits of cargo ships and tankers to major UK ports; road fuel sales index and fuel bought per transaction index (100 = same week of the previous year).
 - Earliest date: flights 2019-01-02; shipping 2019-01-06; fuel 2021-01-31.
 - Backfill: yes, one request (each workbook holds the full history).
-- Known issues: these are "official statistics in development". The fuel indexes compare with the same week a year earlier, so a baseline of the index measures change in the yearly change. Some fuel weeks are "[x]" (not available); those rows are skipped. UK card spending was stopped by ONS in 2024 and is not used.
+- Known issues: these are "official statistics in development". The fuel indexes compare with the same week a year earlier, so a baseline of the index measures change in the yearly change. Some fuel weeks are "[x]" (not available); those rows are skipped. UK card spending was stopped by ONS in 2024 and is not used. The baseline window (last 5 complete years) includes 2021, when COVID-19 kept flights low, so the low end of the usual flights range is too low until 2027.
 
