@@ -15,10 +15,10 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v5
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
         with: { python-version: "3.12" }
-      - run: uv pip install -e .
+      - run: uv venv && uv pip install -e .
       - run: scripts/branch.sh pull data _data
       - name: Last successful run is less than 2 hours old
         run: uv run python -m pipeline.healthcheck --data _data --max-age-minutes 120
