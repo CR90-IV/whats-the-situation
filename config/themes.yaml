@@ -162,7 +162,7 @@ themes:
     title: Rail
     icon: rail
     scope: GB
-    page: false
+    page: true
     headline: rail.operators.disrupted
     indicators:
       - id: rail.operators.disrupted
@@ -179,7 +179,7 @@ themes:
     title: Road fuel
     icon: fuel
     scope: UK
-    page: false
+    page: true
     headline: fuel.price.diesel
     indicators:
       - id: fuel.price.petrol
@@ -208,7 +208,7 @@ themes:
     title: Flights and shipping
     icon: air
     scope: UK
-    page: false
+    page: true
     headline: transport.flights.avg7
     indicators:
       - id: transport.flights.avg7
@@ -232,7 +232,7 @@ themes:
     title: Economy
     icon: level
     scope: UK
-    page: false
+    page: true
     headline: econ.bank_rate
     indicators:
       - id: econ.bank_rate

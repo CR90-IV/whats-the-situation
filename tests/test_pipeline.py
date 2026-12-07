@@ -212,3 +212,12 @@ def test_every_theme_has_status_reason_and_sources(tmp_path: Path, theme: str):
         if ind["kind"] == "value":
             assert ind.get("value") is not None, ind["id"]
             assert ind["source"]["url"].startswith("https://"), ind["id"]
+
+
+def test_site_navigation_links_every_theme():
+    import re
+    src = (Path(__file__).parents[1] / "site/src/lib/layout.ts").read_text()
+    nav = re.search(r"THEME_NAV[^=]*=\s*\[(.*?)\];", src, re.S).group(1)
+    ids = re.findall(r'\["([a-z_]+)",', nav)
+    assert ids == [t.id for t in themes()]
+

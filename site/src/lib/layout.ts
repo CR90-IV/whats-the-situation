@@ -2,12 +2,21 @@
 import { dateTime, esc } from "./format";
 import { REPO } from "./ui";
 
+/** Every theme in config/themes.yaml, in the same order. tests/test_pipeline.py checks that none is missing. */
+export const THEME_NAV: [string, string][] = [
+  ["electricity", "Electricity"],
+  ["gas", "Gas"],
+  ["water", "Water"],
+  ["weather", "Weather"],
+  ["rail", "Rail"],
+  ["fuel", "Road fuel"],
+  ["transport", "Flights and shipping"],
+  ["economy", "Economy"],
+];
+
 const NAV: [string, string][] = [
   ["Overview", "./index.html"],
-  ["Electricity", "./theme.html?t=electricity"],
-  ["Gas", "./theme.html?t=gas"],
-  ["Water", "./theme.html?t=water"],
-  ["Weather", "./theme.html?t=weather"],
+  ...THEME_NAV.map(([id, name]): [string, string] => [name, `./theme.html?t=${id}`]),
 ];
 
 export const DATA_BASE: string = import.meta.env.VITE_DATA_BASE ?? "./data";
