@@ -32,13 +32,15 @@ A personal dashboard that shows the live condition of critical systems in Great 
 
 | Workflow | When | What |
 |---|---|---|
-| `collect.yml` | Every 15 min | Runs each adapter whose cadence is due (15 min to 1 day), writes both data branches, then deploys the site. |
-| `deploy-site.yml` | After `collect`, and on push to `main` (site changes) | Builds `site/`, copies the latest snapshot into `dist/data`, deploys to Pages. |
-| `health.yml` | Hourly | Fails if the last collection is older than 2 hours (GitHub sends an email). Once a day it re-enables the scheduled workflows. Once a month it commits `.github/keepalive`. |
-| `backfill.yml` | By hand | Loads history for one source, or all, into the `history` branch (see below). |
+| `collect.yml` | Every 15 min (one long run) | One run loops for about 5 h 40 min. At :04, :19, :34 and :49 it runs each adapter whose cadence is due (15 min to 1 day), writes both data branches and starts `deploy-site`. Then it starts the next run. To stop collection, disable this workflow. |
+| `deploy-site.yml` | After each `collect` slot, and on push to `main` (site changes) | Builds `site/`, copies the latest snapshot into `dist/data`, deploys to Pages. |
+| `health.yml` | Hourly | Starts `collect` if no collect or backfill run is active. Fails if the last collection is older than 2 hours (GitHub sends an email). Once a day it re-enables its own schedule. Once a month it commits `.github/keepalive`. |
+| `backfill.yml` | By hand | Loads history for one source, or all, into the `history` branch (see below). The collect loop stops at its next slot to let it run; backfill starts `collect` again when it ends. |
 | `ci.yml` | Push and pull request | `ruff`, `pytest`, site build. |
 
 The plan named separate fast, hourly, daily and weekly workflows. One `collect` workflow with per-adapter cadence does the same work. It also prevents two jobs from writing the data branches at the same time (concurrency group `data-writer`).
+
+Why one long run: GitHub starts scheduled runs late or drops them when it is busy. On 8 December 2026 the 15-minute schedule ran twice in about 12 hours. A run that sleeps between slots keeps the 15-minute timing. GitHub's terms allow Actions use for the "production, testing, deployment, or publication" of the project; this collection makes the data that the site publishes. Public repositories have free standard runners, and a job can run for up to 6 hours.
 
 ## History and baselines
 

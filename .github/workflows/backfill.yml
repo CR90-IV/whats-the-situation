@@ -1,6 +1,7 @@
 # Load history for one source (or all) into the `history` branch. Run it by hand.
 # Each month is idempotent: a re-run merges the same rows again. If a run stops at the time budget,
 # start it again with `from` set to the month in the log.
+# A waiting backfill stops the collect loop at its next slot; backfill starts collect again when it ends.
 name: backfill
 on:
   workflow_dispatch:
@@ -20,6 +21,7 @@ on:
         default: ""
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: data-writer
   cancel-in-progress: false
@@ -29,6 +31,7 @@ jobs:
     timeout-minutes: 340
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
@@ -48,3 +51,6 @@ jobs:
       - name: Push history (append)
         if: always()
         run: scripts/branch.sh append _history history "Backfill ${{ inputs.source }} ${{ inputs.from }}..${{ inputs.to }} (run ${{ github.run_id }})"
+      - name: Start collect again
+        if: always()
+        run: gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/collect.yml/dispatches" -f ref="${{ github.ref_name }}"

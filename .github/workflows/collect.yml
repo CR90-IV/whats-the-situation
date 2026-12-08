@@ -1,36 +1,40 @@
-# Every 15 minutes: run the adapters that are due, write snapshots to the `data` branch
-# (one commit, force-pushed), append observations/events/raw payloads to the `history` branch,
-# then deploy the site with the new data.
+# Collects data every 15 minutes (at :04, :19, :34 and :49). Each slot runs the adapters that are due,
+# writes the snapshot to the `data` branch (one commit, force-pushed), appends observations, events and
+# raw payloads to the `history` branch, then starts deploy-site.
 #
-# One workflow writes both branches, so writes never overlap. Each adapter has its own cadence
-# (fetchers/*/adapter.py), so hourly and daily sources run inside this same schedule.
+# GitHub starts scheduled runs late or not at all, so this workflow has no schedule. One run loops for
+# about 5 hours 40 minutes (scripts/collect_loop.sh), then starts the next run with workflow_dispatch.
+# If the chain breaks, the hourly health workflow starts it again. To stop collection, disable this
+# workflow in the Actions tab.
+#
+# One workflow writes both branches (concurrency group `data-writer`, shared with backfill), so writes
+# never overlap. Each adapter has its own cadence (fetchers/*/adapter.py).
 name: collect
 on:
-  schedule:
-    - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
     inputs:
       only:
-        description: "Adapter ids to run now, space separated (empty = those that are due)"
+        description: "Adapter ids to run in the first slot, space separated (empty = those that are due)"
         required: false
         default: ""
       force:
-        description: "Run every adapter now"
+        description: "Run every adapter in the first slot"
         type: boolean
         default: false
 permissions:
   contents: write
-  pages: write
-  id-token: write
+  actions: write
 concurrency:
   group: data-writer
   cancel-in-progress: false
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 355
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REF: ${{ github.ref_name }}
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
@@ -40,19 +44,12 @@ jobs:
         run: |
           scripts/branch.sh pull data _data
           scripts/branch.sh pull history _history
-      - name: Run pipeline
+      - name: Collect every 15 minutes, then start the next run
+        env:
+          ONLY: ${{ inputs.only }}
+          FORCE: ${{ inputs.force }}
         run: |
           args=()
-          if [ -n "${{ inputs.only }}" ]; then args+=(--only ${{ inputs.only }}); fi
-          if [ "${{ inputs.force }}" = "true" ]; then args+=(--force); fi
-          uv run python -m pipeline.run --data _data --history _history "${args[@]}"
-      - name: Push history (append)
-        run: scripts/branch.sh append _history history "Collect ${{ github.run_id }}"
-      - name: Push data (single commit)
-        run: scripts/branch.sh snapshot _data data "Snapshot ${{ github.run_id }}"
-      - uses: actions/upload-artifact@v7
-        with: { name: data, path: _data, include-hidden-files: false, retention-days: 1 }
-  deploy:
-    needs: collect
-    uses: ./.github/workflows/deploy-site.yml
-    with: { data_artifact: data }
+          if [ -n "$ONLY" ]; then args+=(--only $ONLY); fi
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          scripts/collect_loop.sh 340 "${args[@]}"
