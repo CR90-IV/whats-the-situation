@@ -36,7 +36,8 @@ jobs:
           stamp=$(date -u +%Y-%m)
           if [ "$(cat .github/keepalive 2>/dev/null)" != "$stamp" ]; then
             echo "$stamp" > .github/keepalive
+            git add .github/keepalive
             git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -m "Keep-alive $stamp" .github/keepalive
+              commit -m "Keep-alive $stamp"
             git push
           fi
