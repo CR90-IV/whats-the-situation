@@ -1,0 +1,12 @@
+{
+ "status": "Yellow",
+ "risk_score": 7,
+ "text": "<p>Forecast weather is likely to have minor impacts on health and social care services, including:</p><ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+ "likelihood": "Medium",
+ "impact": "Low",
+ "period_start": "2026-12-10T21:00:00Z",
+ "period_end": "2026-12-13T09:00:00Z",
+ "refresh_date": "2026-12-09T11:59:11Z",
+ "geography_name": "North West",
+ "geography_code": "E12000002"
+}
