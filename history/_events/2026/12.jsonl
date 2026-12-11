@@ -30,3 +30,4 @@
 {"detail": {"error": "FetchError: HTTP 503 from https://environment.data.gov.uk/flood-monitoring/id/floods"}, "kind": "source.failure", "subject": "ea_flood", "time": "2026-12-10T21:49:00Z", "title": "Environment Agency feed failed. Last good data is kept and marked stale."}
 {"detail": {"failures": 1}, "kind": "source.recovery", "subject": "ea_flood", "time": "2026-12-10T22:04:00Z", "title": "Environment Agency feed is working again."}
 {"detail": {"error": "FetchError: HTTP 503 from https://environment.data.gov.uk/flood-monitoring/id/floods"}, "kind": "source.failure", "subject": "ea_flood", "time": "2026-12-11T00:34:00Z", "title": "Environment Agency feed failed. Last good data is kept and marked stale."}
+{"detail": {"failures": 1}, "kind": "source.recovery", "subject": "ea_flood", "time": "2026-12-11T00:49:00Z", "title": "Environment Agency feed is working again."}
