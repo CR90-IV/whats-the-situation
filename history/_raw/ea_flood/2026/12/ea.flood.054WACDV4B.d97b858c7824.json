@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054WACDV4B",
+ "description": "The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries",
+ "eaAreaName": "East Anglia",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/054WACDV4B",
+  "county": "Essex, Suffolk",
+  "notation": "054WACDV4B",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/054WACDV4B/polygon",
+  "riverOrSea": "North Sea, River Orwell, River Deben"
+ },
+ "floodAreaID": "054WACDV4B",
+ "isTidal": true,
+ "message": "High tides and forecast weather conditions this afternoon may lead to flooding.\u00a0\nFlooding is possible from 12pm to 2pm on Friday 11th December.\u00a0\nThe flood gates at Felixstowe seafront will be closed. The waterfront at Pin Mill, and The Strand at Wherstead under the Orwell Bridge may be flooded. Water may be on the quay at Mistley. The detailed forecast is for a peak level at\u00a0Harwich of 2.70mAODN at 1pm today, Friday 11th December, which is 0.90m above tide tables, Wind Force 5, north westerly. No further high tides are expected over the coming days.\u00a0\nWe are closely monitoring the situation .\u00a0\nAvoid beaches and coastal promenades, which may be flooded.  \u00a0\nThis message will be updated by 6:00PM on Friday 11 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-11T09:43:00",
+ "timeRaised": "2026-12-11T09:43:12",
+ "timeSeverityChanged": "2026-12-11T09:43:00"
+}
