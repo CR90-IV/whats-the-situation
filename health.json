@@ -1,0 +1,245 @@
+{
+ "generatedAt": "2026-12-12T15:34:00Z",
+ "sources": [
+  {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "elexon",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "requests": [
+    "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z",
+    "https://data.elexon.co.uk/bmrs/api/v1/demand/outturn?settlementDateFrom=2026-12-11&settlementDateTo=2026-12-12&format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/system/frequency?from=2026-12-12T15:19:00Z&to=2026-12-12T15:34:00Z&format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2026-12-11?format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2026-12-12?format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/forecast/system/loss-of-load?from=2026-12-12T15:34:00Z&to=2026-12-13T15:34:00Z&format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/datasets/SYSWARN?publishDateTimeFrom=2026-12-05&publishDateTimeTo=2026-12-13&format=json"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "electricity"
+   ]
+  },
+  {
+   "attribution": "Capacity Market Notices from the National Energy System Operator (NESO)",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "neso_cmn",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "NESO open data (terms on gbcmn.nationalenergyso.com)",
+   "official": true,
+   "publisher": "NESO Capacity Market Notices",
+   "requests": [
+    "https://gbcmn.nationalenergyso.com/api/notifications?from=0&number=20&order=desc&start=&end=&types[]=1&types[]=4"
+   ],
+   "staleAfterMinutes": 60,
+   "state": "fresh",
+   "themes": [
+    "electricity"
+   ]
+  },
+  {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "cadenceMinutes": 30,
+   "consecutiveFailures": 0,
+   "id": "carbon_intensity",
+   "lastAttempt": "2026-12-12T15:19:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:19:01Z",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "requests": [
+    "https://api.carbonintensity.org.uk/intensity",
+    "https://api.carbonintensity.org.uk/regional"
+   ],
+   "staleAfterMinutes": 90,
+   "state": "fresh",
+   "themes": [
+    "electricity"
+   ]
+  },
+  {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "national_gas",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "requests": [
+    "https://data.nationalgas.com/api/latest-gas-flows-download",
+    "https://data.nationalgas.com/api/find-gas-data-download?applicableFor=Y&dateFrom=2026-12-09&dateTo=2026-12-13&dateType=GASDAY&latestFlag=Y&ids=PUBOB28,PUBOB30,PUBOB693,PUBOB603,PUBOB1859,PUBOB637&type=CSV",
+    "https://data.nationalgas.com/api/notifications"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "gas"
+   ]
+  },
+  {
+   "attribution": "This uses Environment Agency flood and river level data from the real-time data API (Beta)",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "ea_flood",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Environment Agency",
+   "requests": [
+    "https://environment.data.gov.uk/flood-monitoring/id/floods"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "water"
+   ]
+  },
+  {
+   "attribution": "Met Office Weather Warnings. Contains public sector information licensed under the Open Government Licence",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "met_office_warnings",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Met Office",
+   "requests": [
+    "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "weather"
+   ]
+  },
+  {
+   "attribution": "UKHSA data dashboard, Open Government Licence v3.0",
+   "cadenceMinutes": 60,
+   "consecutiveFailures": 0,
+   "id": "ukhsa_weather_health",
+   "lastAttempt": "2026-12-12T15:19:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:19:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "UK Health Security Agency",
+   "requests": [
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold",
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000001",
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000002",
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000003",
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/heat"
+   ],
+   "staleAfterMinutes": 1560,
+   "state": "fresh",
+   "themes": [
+    "weather"
+   ]
+  },
+  {
+   "attribution": "Powered by TfL Open Data. Contains OS data \u00a9 Crown copyright and database rights",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "tfl_rail",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "TfL Open Data licence",
+   "official": false,
+   "publisher": "Transport for London (relaying National Rail)",
+   "requests": [
+    "https://api.tfl.gov.uk/line/mode/national-rail/status"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "rail"
+   ]
+  },
+  {
+   "attribution": "DESNZ Weekly road fuel prices, Open Government Licence v3.0",
+   "cadenceMinutes": 1440,
+   "consecutiveFailures": 0,
+   "id": "desnz_fuel",
+   "lastAttempt": "2026-12-11T20:34:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-11T20:34:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Department for Energy Security and Net Zero",
+   "requests": [
+    "https://www.gov.uk/api/content/government/statistics/weekly-road-fuel-prices",
+    "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv"
+   ],
+   "staleAfterMinutes": 12960,
+   "state": "fresh",
+   "themes": [
+    "fuel"
+   ]
+  },
+  {
+   "attribution": "Bank of England Database, Open Government Licence v3.0",
+   "cadenceMinutes": 360,
+   "consecutiveFailures": 0,
+   "id": "boe",
+   "lastAttempt": "2026-12-12T13:04:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T13:04:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Bank of England",
+   "requests": [
+    "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=02/Dec/2026&Dateto=now&SeriesCodes=IUDBEDR,IUDMNPY,XUDLUSS,XUDLERS&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N"
+   ],
+   "staleAfterMinutes": 5760,
+   "state": "fresh",
+   "themes": [
+    "economy"
+   ]
+  },
+  {
+   "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+   "cadenceMinutes": 1440,
+   "consecutiveFailures": 0,
+   "id": "ons_rti",
+   "lastAttempt": "2026-12-11T22:34:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-11T22:34:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Office for National Statistics",
+   "requests": [
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/data",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/data",
+    "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/data",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/data",
+    "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/weeklyshippingindicatorsdataset101226.xlsx"
+   ],
+   "staleAfterMinutes": 21600,
+   "state": "fresh",
+   "themes": [
+    "transport",
+    "fuel"
+   ]
+  }
+ ]
+}

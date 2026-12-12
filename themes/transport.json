@@ -1,0 +1,580 @@
+{
+ "alerts": [],
+ "assessment": {
+  "confidenceNotes": [],
+  "indicator": "theme:transport",
+  "inputs": [],
+  "reason": "Not assessed: no rules for this theme yet.",
+  "ruleId": "none",
+  "ruleText": "No rules for this theme yet.",
+  "rulesChecked": [],
+  "since": "2026-12-07T22:28:00Z",
+  "stale": false,
+  "status": "unknown",
+  "triggeredByAlerts": []
+ },
+ "extras": {},
+ "generatedAt": "2026-12-12T15:34:00Z",
+ "icon": "air",
+ "id": "transport",
+ "indicators": [
+  {
+   "baseline": {
+    "method": "Same ISO week \u00b11 week in the last 5 complete years (2021\u20132025): percentiles of all values.",
+    "p10": 3223.8,
+    "p25": 4174.0,
+    "p50": 4579.0,
+    "p75": 4700.0,
+    "p90": 4768.8,
+    "provisional": false,
+    "week": 48,
+    "years": "2021\u20132025"
+   },
+   "decimals": 0,
+   "fetchedAt": "2026-12-11T22:34:01Z",
+   "geography": "UK",
+   "history": true,
+   "id": "transport.flights.avg7",
+   "kind": "value",
+   "label": "Flights, 7-day average",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "series": [
+    [
+     "2026-09-14T00:00:00Z",
+     6250.0
+    ],
+    [
+     "2026-09-15T00:00:00Z",
+     6490.0
+    ],
+    [
+     "2026-09-16T00:00:00Z",
+     6465.0
+    ],
+    [
+     "2026-09-17T00:00:00Z",
+     6465.0
+    ],
+    [
+     "2026-09-18T00:00:00Z",
+     6465.0
+    ],
+    [
+     "2026-09-19T00:00:00Z",
+     6454.0
+    ],
+    [
+     "2026-09-20T00:00:00Z",
+     6451.0
+    ],
+    [
+     "2026-09-21T00:00:00Z",
+     6434.0
+    ],
+    [
+     "2026-09-22T00:00:00Z",
+     6431.0
+    ],
+    [
+     "2026-09-23T00:00:00Z",
+     6407.0
+    ],
+    [
+     "2026-09-24T00:00:00Z",
+     6390.0
+    ],
+    [
+     "2026-09-25T00:00:00Z",
+     6372.0
+    ],
+    [
+     "2026-09-26T00:00:00Z",
+     6372.0
+    ],
+    [
+     "2026-09-27T00:00:00Z",
+     6365.0
+    ],
+    [
+     "2026-09-28T00:00:00Z",
+     6369.0
+    ],
+    [
+     "2026-09-29T00:00:00Z",
+     6335.0
+    ],
+    [
+     "2026-09-30T00:00:00Z",
+     6326.0
+    ],
+    [
+     "2026-10-01T00:00:00Z",
+     6301.0
+    ],
+    [
+     "2026-10-02T00:00:00Z",
+     6281.0
+    ],
+    [
+     "2026-10-03T00:00:00Z",
+     6247.0
+    ],
+    [
+     "2026-10-04T00:00:00Z",
+     6218.0
+    ],
+    [
+     "2026-10-05T00:00:00Z",
+     6177.0
+    ],
+    [
+     "2026-10-06T00:00:00Z",
+     6146.0
+    ],
+    [
+     "2026-10-07T00:00:00Z",
+     6116.0
+    ],
+    [
+     "2026-10-08T00:00:00Z",
+     6101.0
+    ],
+    [
+     "2026-10-09T00:00:00Z",
+     6083.0
+    ],
+    [
+     "2026-10-10T00:00:00Z",
+     6075.0
+    ],
+    [
+     "2026-10-11T00:00:00Z",
+     6067.0
+    ],
+    [
+     "2026-10-12T00:00:00Z",
+     6054.0
+    ],
+    [
+     "2026-10-13T00:00:00Z",
+     6056.0
+    ],
+    [
+     "2026-10-14T00:00:00Z",
+     6038.0
+    ],
+    [
+     "2026-10-15T00:00:00Z",
+     6030.0
+    ],
+    [
+     "2026-10-16T00:00:00Z",
+     6040.0
+    ],
+    [
+     "2026-10-17T00:00:00Z",
+     6051.0
+    ],
+    [
+     "2026-10-18T00:00:00Z",
+     6031.0
+    ],
+    [
+     "2026-10-19T00:00:00Z",
+     6030.0
+    ],
+    [
+     "2026-10-20T00:00:00Z",
+     6030.0
+    ],
+    [
+     "2026-10-21T00:00:00Z",
+     6021.0
+    ],
+    [
+     "2026-10-22T00:00:00Z",
+     6020.0
+    ],
+    [
+     "2026-10-23T00:00:00Z",
+     5969.0
+    ],
+    [
+     "2026-10-24T00:00:00Z",
+     5936.0
+    ],
+    [
+     "2026-10-25T00:00:00Z",
+     5860.0
+    ],
+    [
+     "2026-10-26T00:00:00Z",
+     5826.0
+    ],
+    [
+     "2026-10-27T00:00:00Z",
+     5750.0
+    ],
+    [
+     "2026-10-28T00:00:00Z",
+     5692.0
+    ],
+    [
+     "2026-10-29T00:00:00Z",
+     5638.0
+    ],
+    [
+     "2026-10-30T00:00:00Z",
+     5641.0
+    ],
+    [
+     "2026-10-31T00:00:00Z",
+     5614.0
+    ],
+    [
+     "2026-11-01T00:00:00Z",
+     5666.0
+    ],
+    [
+     "2026-11-02T00:00:00Z",
+     5622.0
+    ],
+    [
+     "2026-11-03T00:00:00Z",
+     5508.0
+    ],
+    [
+     "2026-11-04T00:00:00Z",
+     5391.0
+    ],
+    [
+     "2026-11-05T00:00:00Z",
+     5280.0
+    ],
+    [
+     "2026-11-06T00:00:00Z",
+     5201.0
+    ],
+    [
+     "2026-11-07T00:00:00Z",
+     5061.0
+    ],
+    [
+     "2026-11-08T00:00:00Z",
+     4958.0
+    ],
+    [
+     "2026-11-09T00:00:00Z",
+     4880.0
+    ],
+    [
+     "2026-11-10T00:00:00Z",
+     4812.0
+    ],
+    [
+     "2026-11-11T00:00:00Z",
+     4729.0
+    ],
+    [
+     "2026-11-12T00:00:00Z",
+     4698.0
+    ],
+    [
+     "2026-11-13T00:00:00Z",
+     4669.0
+    ],
+    [
+     "2026-11-14T00:00:00Z",
+     4647.0
+    ],
+    [
+     "2026-11-15T00:00:00Z",
+     4634.0
+    ],
+    [
+     "2026-11-16T00:00:00Z",
+     4635.0
+    ],
+    [
+     "2026-11-17T00:00:00Z",
+     4614.0
+    ],
+    [
+     "2026-11-18T00:00:00Z",
+     4611.0
+    ],
+    [
+     "2026-11-19T00:00:00Z",
+     4606.0
+    ],
+    [
+     "2026-11-20T00:00:00Z",
+     4604.0
+    ],
+    [
+     "2026-11-21T00:00:00Z",
+     4608.0
+    ],
+    [
+     "2026-11-22T00:00:00Z",
+     4608.0
+    ],
+    [
+     "2026-11-23T00:00:00Z",
+     4610.0
+    ],
+    [
+     "2026-11-24T00:00:00Z",
+     4618.0
+    ],
+    [
+     "2026-11-25T00:00:00Z",
+     4625.0
+    ],
+    [
+     "2026-11-26T00:00:00Z",
+     4619.0
+    ],
+    [
+     "2026-11-27T00:00:00Z",
+     4620.0
+    ],
+    [
+     "2026-11-28T00:00:00Z",
+     4611.0
+    ],
+    [
+     "2026-11-29T00:00:00Z",
+     4627.0
+    ]
+   ],
+   "source": {
+    "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+    "id": "ons_rti.flights",
+    "licence": "Open Government Licence v3.0",
+    "official": true,
+    "publisher": "Office for National Statistics",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx"
+   },
+   "sourceIds": [
+    "ons_rti"
+   ],
+   "stale": false,
+   "time": "2026-11-29T00:00:00Z",
+   "tooltip": "Daily flights to, from and over the UK, from EUROCONTROL via ONS.",
+   "unit": "flights",
+   "value": 4627.0
+  },
+  {
+   "baseline": {
+    "method": "Same ISO week \u00b11 week in the last 5 complete years (2021\u20132025): percentiles of all values.",
+    "p10": 3313.8,
+    "p25": 3872.0,
+    "p50": 4358.0,
+    "p75": 4847.0,
+    "p90": 5167.4,
+    "provisional": false,
+    "week": 48,
+    "years": "2021\u20132025"
+   },
+   "decimals": 0,
+   "fetchedAt": "2026-12-11T22:34:01Z",
+   "geography": "UK",
+   "history": true,
+   "id": "transport.flights.daily",
+   "kind": "value",
+   "label": "Flights (latest day)",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "source": {
+    "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+    "id": "ons_rti.flights",
+    "licence": "Open Government Licence v3.0",
+    "official": true,
+    "publisher": "Office for National Statistics",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx"
+   },
+   "sourceIds": [
+    "ons_rti"
+   ],
+   "stale": false,
+   "time": "2026-11-29T00:00:00Z",
+   "unit": "flights",
+   "value": 5095.0
+  },
+  {
+   "baseline": {
+    "method": "Same ISO week \u00b11 week in the last 5 complete years (2021\u20132025): percentiles of all values.",
+    "p10": 443.4,
+    "p25": 596.5,
+    "p50": 645.0,
+    "p75": 667.5,
+    "p90": 687.8,
+    "provisional": false,
+    "week": 49,
+    "years": "2021\u20132025"
+   },
+   "decimals": 0,
+   "fetchedAt": "2026-12-11T22:34:01Z",
+   "geography": "UK",
+   "history": true,
+   "id": "trade.shipping.ct_visits",
+   "kind": "value",
+   "label": "Cargo ship and tanker visits (week)",
+   "publishedAt": "2026-12-10T00:00:00Z",
+   "series": [
+    [
+     "2026-06-14T00:00:00Z",
+     660.0
+    ],
+    [
+     "2026-06-21T00:00:00Z",
+     647.0
+    ],
+    [
+     "2026-06-28T00:00:00Z",
+     647.0
+    ],
+    [
+     "2026-07-05T00:00:00Z",
+     613.0
+    ],
+    [
+     "2026-07-12T00:00:00Z",
+     622.0
+    ],
+    [
+     "2026-07-19T00:00:00Z",
+     591.0
+    ],
+    [
+     "2026-07-26T00:00:00Z",
+     601.0
+    ],
+    [
+     "2026-08-02T00:00:00Z",
+     616.0
+    ],
+    [
+     "2026-08-09T00:00:00Z",
+     594.0
+    ],
+    [
+     "2026-08-16T00:00:00Z",
+     582.0
+    ],
+    [
+     "2026-08-23T00:00:00Z",
+     606.0
+    ],
+    [
+     "2026-08-30T00:00:00Z",
+     618.0
+    ],
+    [
+     "2026-09-06T00:00:00Z",
+     582.0
+    ],
+    [
+     "2026-09-13T00:00:00Z",
+     579.0
+    ],
+    [
+     "2026-09-20T00:00:00Z",
+     579.0
+    ],
+    [
+     "2026-09-27T00:00:00Z",
+     604.0
+    ],
+    [
+     "2026-10-04T00:00:00Z",
+     602.0
+    ],
+    [
+     "2026-10-11T00:00:00Z",
+     592.0
+    ],
+    [
+     "2026-10-18T00:00:00Z",
+     608.0
+    ],
+    [
+     "2026-10-25T00:00:00Z",
+     491.0
+    ],
+    [
+     "2026-11-01T00:00:00Z",
+     618.0
+    ],
+    [
+     "2026-11-08T00:00:00Z",
+     569.0
+    ],
+    [
+     "2026-11-15T00:00:00Z",
+     611.0
+    ],
+    [
+     "2026-11-22T00:00:00Z",
+     565.0
+    ],
+    [
+     "2026-11-29T00:00:00Z",
+     615.0
+    ],
+    [
+     "2026-12-06T00:00:00Z",
+     601.0
+    ]
+   ],
+   "source": {
+    "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+    "id": "ons_rti.shipping",
+    "licence": "Open Government Licence v3.0",
+    "official": true,
+    "publisher": "Office for National Statistics",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/weeklyshippingindicatorsdataset101226.xlsx"
+   },
+   "sourceIds": [
+    "ons_rti"
+   ],
+   "stale": false,
+   "time": "2026-12-06T00:00:00Z",
+   "tooltip": "Visits by cargo ships and tankers to major UK ports in a week, from ONS.",
+   "unit": "visits",
+   "value": 601.0
+  }
+ ],
+ "rules": [],
+ "schema": 1,
+ "scope": "UK",
+ "sources": [
+  {
+   "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+   "cadenceMinutes": 1440,
+   "consecutiveFailures": 0,
+   "id": "ons_rti",
+   "lastAttempt": "2026-12-11T22:34:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-11T22:34:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Office for National Statistics",
+   "requests": [
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/data",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/data",
+    "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/data",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/data",
+    "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/weeklyshippingindicatorsdataset101226.xlsx"
+   ],
+   "staleAfterMinutes": 21600,
+   "state": "fresh",
+   "themes": [
+    "transport",
+    "fuel"
+   ]
+  }
+ ],
+ "title": "Flights and shipping"
+}

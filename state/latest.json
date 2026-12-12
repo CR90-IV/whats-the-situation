@@ -1,0 +1,1380 @@
+{
+ "econ.bank_rate|UK": {
+  "fetchedAt": "2026-12-12T13:04:01Z",
+  "geography": "UK",
+  "indicator": "econ.bank_rate",
+  "source": {
+   "attribution": "Bank of England Database, Open Government Licence v3.0",
+   "id": "boe",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=02/Dec/2026&Dateto=now&SeriesCodes=IUDBEDR,IUDMNPY,XUDLUSS,XUDLERS&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N"
+  },
+  "time": "2026-12-10T00:00:00Z",
+  "unit": "%",
+  "value": 4.0
+ },
+ "econ.gbp_eur|UK": {
+  "fetchedAt": "2026-12-12T13:04:01Z",
+  "geography": "UK",
+  "indicator": "econ.gbp_eur",
+  "source": {
+   "attribution": "Bank of England Database, Open Government Licence v3.0",
+   "id": "boe",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=02/Dec/2026&Dateto=now&SeriesCodes=IUDBEDR,IUDMNPY,XUDLUSS,XUDLERS&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N"
+  },
+  "time": "2026-12-10T00:00:00Z",
+  "unit": "EUR per GBP",
+  "value": 1.1994
+ },
+ "econ.gbp_usd|UK": {
+  "fetchedAt": "2026-12-12T13:04:01Z",
+  "geography": "UK",
+  "indicator": "econ.gbp_usd",
+  "source": {
+   "attribution": "Bank of England Database, Open Government Licence v3.0",
+   "id": "boe",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=02/Dec/2026&Dateto=now&SeriesCodes=IUDBEDR,IUDMNPY,XUDLUSS,XUDLERS&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N"
+  },
+  "time": "2026-12-10T00:00:00Z",
+  "unit": "USD per GBP",
+  "value": 1.2932
+ },
+ "econ.gilt_10y|UK": {
+  "fetchedAt": "2026-12-12T13:04:01Z",
+  "geography": "UK",
+  "indicator": "econ.gilt_10y",
+  "source": {
+   "attribution": "Bank of England Database, Open Government Licence v3.0",
+   "id": "boe",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=02/Dec/2026&Dateto=now&SeriesCodes=IUDBEDR,IUDMNPY,XUDLUSS,XUDLERS&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N"
+  },
+  "time": "2026-12-09T00:00:00Z",
+  "unit": "%",
+  "value": 5.092
+ },
+ "elec.carbon.region|East England": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "East England",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 197.0
+ },
+ "elec.carbon.region|East Midlands": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "East Midlands",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 238.0
+ },
+ "elec.carbon.region|London": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "London",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 228.0
+ },
+ "elec.carbon.region|North East England": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "North East England",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 3.0
+ },
+ "elec.carbon.region|North Scotland": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "North Scotland",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 0.0
+ },
+ "elec.carbon.region|North Wales & Merseyside": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "North Wales & Merseyside",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 46.0
+ },
+ "elec.carbon.region|North West England": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "North West England",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 38.0
+ },
+ "elec.carbon.region|South East England": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "South East England",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 251.0
+ },
+ "elec.carbon.region|South England": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "South England",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 242.0
+ },
+ "elec.carbon.region|South Scotland": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "South Scotland",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 6.0
+ },
+ "elec.carbon.region|South Wales": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "South Wales",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 343.0
+ },
+ "elec.carbon.region|South West England": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "South West England",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 361.0
+ },
+ "elec.carbon.region|West Midlands": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "West Midlands",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 109.0
+ },
+ "elec.carbon.region|Yorkshire": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "Yorkshire",
+  "indicator": "elec.carbon.region",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.regional",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/regional"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 144.0
+ },
+ "elec.carbon|GB": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "GB",
+  "indicator": "elec.carbon",
+  "source": {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "id": "carbon_intensity.national",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "url": "https://api.carbonintensity.org.uk/intensity"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "gCO2/kWh",
+  "value": 168.0
+ },
+ "elec.demand.indo|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.demand.indo",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.demand",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/demand/outturn?settlementDateFrom=2026-12-11&settlementDateTo=2026-12-12&format=json"
+  },
+  "time": "2026-12-12T15:00:00Z",
+  "unit": "MW",
+  "value": 34476.0
+ },
+ "elec.demand.itsdo|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.demand.itsdo",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.demand",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/demand/outturn?settlementDateFrom=2026-12-11&settlementDateTo=2026-12-12&format=json"
+  },
+  "time": "2026-12-12T15:00:00Z",
+  "unit": "MW",
+  "value": 36008.0
+ },
+ "elec.freq.max|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.freq.max",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.freq",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/system/frequency?from=2026-12-12T15:19:00Z&to=2026-12-12T15:34:00Z&format=json"
+  },
+  "time": "2026-12-12T15:31:45Z",
+  "unit": "Hz",
+  "value": 50.139
+ },
+ "elec.freq.min|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.freq.min",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.freq",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/system/frequency?from=2026-12-12T15:19:00Z&to=2026-12-12T15:34:00Z&format=json"
+  },
+  "time": "2026-12-12T15:31:45Z",
+  "unit": "Hz",
+  "value": 50.081
+ },
+ "elec.freq|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.freq",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.freq",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/system/frequency?from=2026-12-12T15:19:00Z&to=2026-12-12T15:34:00Z&format=json"
+  },
+  "time": "2026-12-12T15:31:45Z",
+  "unit": "Hz",
+  "value": 50.139
+ },
+ "elec.gen.biomass|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.biomass",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 3034.0
+ },
+ "elec.gen.ccgt|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.ccgt",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 15538.0
+ },
+ "elec.gen.coal|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.coal",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 0.0
+ },
+ "elec.gen.npshyd|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.npshyd",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 727.0
+ },
+ "elec.gen.nuclear|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.nuclear",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 4064.0
+ },
+ "elec.gen.ocgt|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.ocgt",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 0.0
+ },
+ "elec.gen.oil|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.oil",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 0.0
+ },
+ "elec.gen.other|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.other",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 835.0
+ },
+ "elec.gen.ps|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.ps",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": -16.0
+ },
+ "elec.gen.total|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.total",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 35698.0
+ },
+ "elec.gen.wind|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.gen.wind",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 11516.0
+ },
+ "elec.ic.intelec|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intelec",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 40.0
+ },
+ "elec.ic.intew|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intew",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 0.0
+ },
+ "elec.ic.intfr|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intfr",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 581.0
+ },
+ "elec.ic.intgrnl|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intgrnl",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": -514.0
+ },
+ "elec.ic.intifa2|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intifa2",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 335.0
+ },
+ "elec.ic.intirl|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intirl",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": -71.0
+ },
+ "elec.ic.intned|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intned",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 160.0
+ },
+ "elec.ic.intnem|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intnem",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 245.0
+ },
+ "elec.ic.intnsl|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intnsl",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": -4.0
+ },
+ "elec.ic.intvkl|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.intvkl",
+  "publishedAt": "2026-12-12T15:30:00Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": -388.0
+ },
+ "elec.ic.net|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.ic.net",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "MW",
+  "value": 384.0
+ },
+ "elec.lolp.max|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.lolp.max",
+  "publishedAt": "2026-12-12T15:06:34Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.lolpdrm",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/forecast/system/loss-of-load?from=2026-12-12T15:34:00Z&to=2026-12-13T15:34:00Z&format=json"
+  },
+  "time": "2026-12-12T16:00:00Z",
+  "unit": "probability",
+  "value": 0.0
+ },
+ "elec.margin.derated.min|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.margin.derated.min",
+  "publishedAt": "2026-12-12T15:06:34Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.lolpdrm",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/forecast/system/loss-of-load?from=2026-12-12T15:34:00Z&to=2026-12-13T15:34:00Z&format=json"
+  },
+  "time": "2026-12-12T16:30:00Z",
+  "unit": "MW",
+  "value": 17374.0
+ },
+ "elec.price.system|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.price.system",
+  "publishedAt": "2026-12-12T15:18:33Z",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.system-price",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2026-12-12?format=json"
+  },
+  "time": "2026-12-12T14:30:00Z",
+  "unit": "\u00a3/MWh",
+  "value": 219.0
+ },
+ "elec.share.wind|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "elec.share.wind",
+  "source": {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "id": "elexon.fuelinst",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "url": "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z"
+  },
+  "time": "2026-12-12T15:25:00Z",
+  "unit": "%",
+  "value": 32.3
+ },
+ "flood.count.alert|England": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "England",
+  "indicator": "flood.count.alert",
+  "source": {
+   "attribution": "This uses Environment Agency flood and river level data from the real-time data API (Beta)",
+   "id": "ea_flood",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Environment Agency",
+   "url": "https://environment.data.gov.uk/flood-monitoring/id/floods"
+  },
+  "time": "2026-12-12T15:34:00Z",
+  "unit": "count",
+  "value": 2.0
+ },
+ "flood.count.severe|England": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "England",
+  "indicator": "flood.count.severe",
+  "source": {
+   "attribution": "This uses Environment Agency flood and river level data from the real-time data API (Beta)",
+   "id": "ea_flood",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Environment Agency",
+   "url": "https://environment.data.gov.uk/flood-monitoring/id/floods"
+  },
+  "time": "2026-12-12T15:34:00Z",
+  "unit": "count",
+  "value": 0.0
+ },
+ "flood.count.warning|England": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "England",
+  "indicator": "flood.count.warning",
+  "source": {
+   "attribution": "This uses Environment Agency flood and river level data from the real-time data API (Beta)",
+   "id": "ea_flood",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Environment Agency",
+   "url": "https://environment.data.gov.uk/flood-monitoring/id/floods"
+  },
+  "time": "2026-12-12T15:34:00Z",
+  "unit": "count",
+  "value": 0.0
+ },
+ "fuel.price.diesel|UK": {
+  "fetchedAt": "2026-12-11T20:34:01Z",
+  "geography": "UK",
+  "indicator": "fuel.price.diesel",
+  "source": {
+   "attribution": "DESNZ Weekly road fuel prices, Open Government Licence v3.0",
+   "id": "desnz_fuel",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Department for Energy Security and Net Zero",
+   "url": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv"
+  },
+  "time": "2026-12-07T00:00:00Z",
+  "unit": "p/litre",
+  "value": 187.44
+ },
+ "fuel.price.petrol|UK": {
+  "fetchedAt": "2026-12-11T20:34:01Z",
+  "geography": "UK",
+  "indicator": "fuel.price.petrol",
+  "source": {
+   "attribution": "DESNZ Weekly road fuel prices, Open Government Licence v3.0",
+   "id": "desnz_fuel",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Department for Energy Security and Net Zero",
+   "url": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv"
+  },
+  "time": "2026-12-07T00:00:00Z",
+  "unit": "p/litre",
+  "value": 153.62
+ },
+ "gas.demand.actual|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.demand.actual",
+  "publishedAt": "2026-12-12T12:20:01Z",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.items",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/find-gas-data-download?applicableFor=Y&dateFrom=2026-12-09&dateTo=2026-12-13&dateType=GASDAY&latestFlag=Y&ids=PUBOB28,PUBOB30,PUBOB693,PUBOB603,PUBOB1859,PUBOB637&type=CSV"
+  },
+  "time": "2026-12-11T05:00:00Z",
+  "unit": "mcm",
+  "value": 291.85
+ },
+ "gas.demand.export|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.demand.export",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 16.8
+ },
+ "gas.demand.forecast|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.demand.forecast",
+  "publishedAt": "2026-12-12T13:01:00Z",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.items",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/find-gas-data-download?applicableFor=Y&dateFrom=2026-12-09&dateTo=2026-12-13&dateType=GASDAY&latestFlag=Y&ids=PUBOB28,PUBOB30,PUBOB693,PUBOB603,PUBOB1859,PUBOB637&type=CSV"
+  },
+  "time": "2026-12-13T05:00:00Z",
+  "unit": "mcm",
+  "value": 258.0
+ },
+ "gas.demand.industrial|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.demand.industrial",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 4.06
+ },
+ "gas.demand.ldz|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.demand.ldz",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 221.13
+ },
+ "gas.demand.power|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.demand.power",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 69.32
+ },
+ "gas.demand.storage|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.demand.storage",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 2.37
+ },
+ "gas.demand.total|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.demand.total",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 314.14
+ },
+ "gas.linepack.actual|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.linepack.actual",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm",
+  "value": 341.57
+ },
+ "gas.linepack.opening|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.linepack.opening",
+  "publishedAt": "2026-12-12T11:40:00Z",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.items",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/find-gas-data-download?applicableFor=Y&dateFrom=2026-12-09&dateTo=2026-12-13&dateType=GASDAY&latestFlag=Y&ids=PUBOB28,PUBOB30,PUBOB693,PUBOB603,PUBOB1859,PUBOB637&type=CSV"
+  },
+  "time": "2026-12-12T05:00:00Z",
+  "unit": "mcm",
+  "value": 357.9268
+ },
+ "gas.linepack.pclp1|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.linepack.pclp1",
+  "publishedAt": "2026-12-12T15:01:09Z",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.items",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/find-gas-data-download?applicableFor=Y&dateFrom=2026-12-09&dateTo=2026-12-13&dateType=GASDAY&latestFlag=Y&ids=PUBOB28,PUBOB30,PUBOB693,PUBOB603,PUBOB1859,PUBOB637&type=CSV"
+  },
+  "time": "2026-12-12T05:00:00Z",
+  "unit": "mcm",
+  "value": 355.5963
+ },
+ "gas.lng.stock|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.lng.stock",
+  "publishedAt": "2026-12-11T15:00:00Z",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.items",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/find-gas-data-download?applicableFor=Y&dateFrom=2026-12-09&dateTo=2026-12-13&dateType=GASDAY&latestFlag=Y&ids=PUBOB28,PUBOB30,PUBOB693,PUBOB603,PUBOB1859,PUBOB637&type=CSV"
+  },
+  "time": "2026-12-11T05:00:00Z",
+  "unit": "GWh",
+  "value": 10296.6088
+ },
+ "gas.price.sap|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.price.sap",
+  "publishedAt": "2026-12-12T11:40:00Z",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.items",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/find-gas-data-download?applicableFor=Y&dateFrom=2026-12-09&dateTo=2026-12-13&dateType=GASDAY&latestFlag=Y&ids=PUBOB28,PUBOB30,PUBOB693,PUBOB603,PUBOB1859,PUBOB637&type=CSV"
+  },
+  "time": "2026-12-11T05:00:00Z",
+  "unit": "p/kWh",
+  "value": 6.1726
+ },
+ "gas.supply.group|Interconnectors": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "Interconnectors",
+  "indicator": "gas.supply.group",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 0.0
+ },
+ "gas.supply.group|LNG": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "LNG",
+  "indicator": "gas.supply.group",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 95.04
+ },
+ "gas.supply.group|Storage": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "Storage",
+  "indicator": "gas.supply.group",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 3.08
+ },
+ "gas.supply.group|UKCS and Norway pipelines": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "UKCS and Norway pipelines",
+  "indicator": "gas.supply.group",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 158.77
+ },
+ "gas.supply.total|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "gas.supply.total",
+  "source": {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "id": "national_gas.flows",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+  },
+  "time": "2026-12-12T15:22:00Z",
+  "unit": "mcm/d",
+  "value": 260.73
+ },
+ "health.wha.cold.regions|England": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "England",
+  "indicator": "health.wha.cold.regions",
+  "source": {
+   "attribution": "UKHSA data dashboard, Open Government Licence v3.0",
+   "id": "ukhsa_weather_health.cold",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "UK Health Security Agency",
+   "url": "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold"
+  },
+  "time": "2026-12-09T11:59:11Z",
+  "unit": "regions",
+  "value": 3.0
+ },
+ "health.wha.heat.regions|England": {
+  "fetchedAt": "2026-12-12T15:19:01Z",
+  "geography": "England",
+  "indicator": "health.wha.heat.regions",
+  "source": {
+   "attribution": "UKHSA data dashboard, Open Government Licence v3.0",
+   "id": "ukhsa_weather_health.heat",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "UK Health Security Agency",
+   "url": "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/heat"
+  },
+  "time": "2026-08-18T08:00:00Z",
+  "unit": "regions",
+  "value": 0.0
+ },
+ "rail.operators.disrupted|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "rail.operators.disrupted",
+  "source": {
+   "attribution": "Powered by TfL Open Data. Contains OS data \u00a9 Crown copyright and database rights",
+   "id": "tfl_rail",
+   "licence": "TfL Open Data licence",
+   "official": false,
+   "publisher": "Transport for London (relaying National Rail)",
+   "url": "https://api.tfl.gov.uk/line/mode/national-rail/status"
+  },
+  "time": "2026-12-12T15:34:00Z",
+  "unit": "operators",
+  "value": 6.0
+ },
+ "rail.operators.suspended_share|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "rail.operators.suspended_share",
+  "source": {
+   "attribution": "Powered by TfL Open Data. Contains OS data \u00a9 Crown copyright and database rights",
+   "id": "tfl_rail",
+   "licence": "TfL Open Data licence",
+   "official": false,
+   "publisher": "Transport for London (relaying National Rail)",
+   "url": "https://api.tfl.gov.uk/line/mode/national-rail/status"
+  },
+  "time": "2026-12-12T15:34:00Z",
+  "unit": "%",
+  "value": 0.0
+ },
+ "rail.operators.total|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "rail.operators.total",
+  "source": {
+   "attribution": "Powered by TfL Open Data. Contains OS data \u00a9 Crown copyright and database rights",
+   "id": "tfl_rail",
+   "licence": "TfL Open Data licence",
+   "official": false,
+   "publisher": "Transport for London (relaying National Rail)",
+   "url": "https://api.tfl.gov.uk/line/mode/national-rail/status"
+  },
+  "time": "2026-12-12T15:34:00Z",
+  "unit": "operators",
+  "value": 25.0
+ },
+ "trade.shipping.ct_visits|UK": {
+  "fetchedAt": "2026-12-11T22:34:01Z",
+  "geography": "UK",
+  "indicator": "trade.shipping.ct_visits",
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "source": {
+   "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+   "id": "ons_rti.shipping",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/weeklyshippingindicatorsdataset101226.xlsx"
+  },
+  "time": "2026-12-06T00:00:00Z",
+  "unit": "visits",
+  "value": 601.0
+ },
+ "transport.flights.avg7|UK": {
+  "fetchedAt": "2026-12-11T22:34:01Z",
+  "geography": "UK",
+  "indicator": "transport.flights.avg7",
+  "publishedAt": "2026-12-03T00:00:00Z",
+  "source": {
+   "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+   "id": "ons_rti.flights",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx"
+  },
+  "time": "2026-11-29T00:00:00Z",
+  "unit": "flights",
+  "value": 4627.0
+ },
+ "transport.flights.daily|UK": {
+  "fetchedAt": "2026-12-11T22:34:01Z",
+  "geography": "UK",
+  "indicator": "transport.flights.daily",
+  "publishedAt": "2026-12-03T00:00:00Z",
+  "source": {
+   "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+   "id": "ons_rti.flights",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx"
+  },
+  "time": "2026-11-29T00:00:00Z",
+  "unit": "flights",
+  "value": 5095.0
+ },
+ "weather.warnings.amber|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "weather.warnings.amber",
+  "source": {
+   "attribution": "Met Office Weather Warnings. Contains public sector information licensed under the Open Government Licence",
+   "id": "met_office_warnings",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Met Office",
+   "url": "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK"
+  },
+  "time": "2026-12-12T15:34:00Z",
+  "unit": "count",
+  "value": 0.0
+ },
+ "weather.warnings.red|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "weather.warnings.red",
+  "source": {
+   "attribution": "Met Office Weather Warnings. Contains public sector information licensed under the Open Government Licence",
+   "id": "met_office_warnings",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Met Office",
+   "url": "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK"
+  },
+  "time": "2026-12-12T15:34:00Z",
+  "unit": "count",
+  "value": 0.0
+ },
+ "weather.warnings.yellow|GB": {
+  "fetchedAt": "2026-12-12T15:34:00Z",
+  "geography": "GB",
+  "indicator": "weather.warnings.yellow",
+  "source": {
+   "attribution": "Met Office Weather Warnings. Contains public sector information licensed under the Open Government Licence",
+   "id": "met_office_warnings",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Met Office",
+   "url": "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK"
+  },
+  "time": "2026-12-12T15:34:00Z",
+  "unit": "count",
+  "value": 0.0
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "elec.notices": {
+  "previousStatus": "stressed",
+  "since": "2026-12-08T21:04:01Z",
+  "status": "normal"
+ },
+ "flood.alerts": {
+  "previousStatus": null,
+  "since": "2026-12-07T20:31:00Z",
+  "status": "normal"
+ },
+ "gas.notices": {
+  "previousStatus": null,
+  "since": "2026-12-07T20:31:00Z",
+  "status": "normal"
+ },
+ "health.wha": {
+  "previousStatus": "normal",
+  "since": "2026-12-09T12:19:00Z",
+  "status": "watch"
+ },
+ "rail.operators.disrupted": {
+  "previousStatus": null,
+  "since": "2026-12-07T20:31:00Z",
+  "status": "unknown"
+ },
+ "rail.operators.suspended_share": {
+  "previousStatus": null,
+  "since": "2026-12-07T20:31:00Z",
+  "status": "normal"
+ },
+ "theme:economy": {
+  "previousStatus": null,
+  "since": "2026-12-07T20:31:00Z",
+  "status": "unknown"
+ },
+ "theme:electricity": {
+  "previousStatus": "stressed",
+  "since": "2026-12-08T21:04:01Z",
+  "status": "normal"
+ },
+ "theme:fuel": {
+  "previousStatus": null,
+  "since": "2026-12-07T20:31:00Z",
+  "status": "unknown"
+ },
+ "theme:gas": {
+  "previousStatus": null,
+  "since": "2026-12-07T20:31:00Z",
+  "status": "normal"
+ },
+ "theme:rail": {
+  "previousStatus": null,
+  "since": "2026-12-07T20:31:00Z",
+  "status": "normal"
+ },
+ "theme:transport": {
+  "previousStatus": null,
+  "since": "2026-12-07T22:28:00Z",
+  "status": "unknown"
+ },
+ "theme:water": {
+  "previousStatus": null,
+  "since": "2026-12-07T20:31:00Z",
+  "status": "normal"
+ },
+ "theme:weather": {
+  "previousStatus": "normal",
+  "since": "2026-12-09T12:19:00Z",
+  "status": "watch"
+ },
+ "weather.warnings": {
+  "previousStatus": "watch",
+  "since": "2026-12-12T10:04:00Z",
+  "status": "normal"
+ }
+}

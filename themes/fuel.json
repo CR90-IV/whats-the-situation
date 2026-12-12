@@ -1,0 +1,377 @@
+{
+ "alerts": [],
+ "assessment": {
+  "confidenceNotes": [],
+  "indicator": "theme:fuel",
+  "inputs": [],
+  "reason": "Not assessed: no rules for this theme yet.",
+  "ruleId": "none",
+  "ruleText": "No rules for this theme yet.",
+  "rulesChecked": [],
+  "since": "2026-12-07T20:31:00Z",
+  "stale": false,
+  "status": "unknown",
+  "triggeredByAlerts": []
+ },
+ "extras": {},
+ "generatedAt": "2026-12-12T15:34:00Z",
+ "icon": "fuel",
+ "id": "fuel",
+ "indicators": [
+  {
+   "baseline": {
+    "method": "Same ISO week \u00b11 week in the last 5 complete years (2021\u20132025): percentiles of all values.",
+    "p10": 136.294,
+    "p25": 136.645,
+    "p50": 143.8,
+    "p75": 146.555,
+    "p90": 155.21,
+    "provisional": false,
+    "week": 50,
+    "years": "2021\u20132025"
+   },
+   "decimals": 2,
+   "fetchedAt": "2026-12-11T20:34:01Z",
+   "geography": "UK",
+   "history": true,
+   "id": "fuel.price.petrol",
+   "kind": "value",
+   "label": "Petrol pump price (weekly average)",
+   "series": [
+    [
+     "2026-06-15T00:00:00Z",
+     155.54
+    ],
+    [
+     "2026-06-22T00:00:00Z",
+     153.26
+    ],
+    [
+     "2026-06-29T00:00:00Z",
+     151.02
+    ],
+    [
+     "2026-07-06T00:00:00Z",
+     149.8
+    ],
+    [
+     "2026-07-13T00:00:00Z",
+     150.53
+    ],
+    [
+     "2026-07-20T00:00:00Z",
+     152.29
+    ],
+    [
+     "2026-07-27T00:00:00Z",
+     156.13
+    ],
+    [
+     "2026-08-03T00:00:00Z",
+     159.89
+    ],
+    [
+     "2026-08-10T00:00:00Z",
+     162.15
+    ],
+    [
+     "2026-08-17T00:00:00Z",
+     161.8
+    ],
+    [
+     "2026-08-24T00:00:00Z",
+     161.63
+    ],
+    [
+     "2026-08-31T00:00:00Z",
+     161.61
+    ],
+    [
+     "2026-09-07T00:00:00Z",
+     164.4
+    ],
+    [
+     "2026-09-14T00:00:00Z",
+     168.14
+    ],
+    [
+     "2026-09-21T00:00:00Z",
+     172.01
+    ],
+    [
+     "2026-09-28T00:00:00Z",
+     173.46
+    ],
+    [
+     "2026-10-05T00:00:00Z",
+     174.88
+    ],
+    [
+     "2026-10-12T00:00:00Z",
+     175.28
+    ],
+    [
+     "2026-10-19T00:00:00Z",
+     174.57
+    ],
+    [
+     "2026-10-26T00:00:00Z",
+     174.07
+    ],
+    [
+     "2026-11-02T00:00:00Z",
+     172.78
+    ],
+    [
+     "2026-11-09T00:00:00Z",
+     170.71
+    ],
+    [
+     "2026-11-16T00:00:00Z",
+     167.07
+    ],
+    [
+     "2026-11-23T00:00:00Z",
+     161.96
+    ],
+    [
+     "2026-11-30T00:00:00Z",
+     157.47
+    ],
+    [
+     "2026-12-07T00:00:00Z",
+     153.62
+    ]
+   ],
+   "source": {
+    "attribution": "DESNZ Weekly road fuel prices, Open Government Licence v3.0",
+    "id": "desnz_fuel",
+    "licence": "Open Government Licence v3.0",
+    "official": true,
+    "publisher": "Department for Energy Security and Net Zero",
+    "url": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv"
+   },
+   "sourceIds": [
+    "desnz_fuel"
+   ],
+   "stale": false,
+   "time": "2026-12-07T00:00:00Z",
+   "unit": "p/litre",
+   "value": 153.62
+  },
+  {
+   "baseline": {
+    "method": "Same ISO week \u00b11 week in the last 5 complete years (2021\u20132025): percentiles of all values.",
+    "p10": 142.578,
+    "p25": 146.17,
+    "p50": 149.88,
+    "p75": 153.055,
+    "p90": 178.994,
+    "provisional": false,
+    "week": 50,
+    "years": "2021\u20132025"
+   },
+   "decimals": 2,
+   "fetchedAt": "2026-12-11T20:34:01Z",
+   "geography": "UK",
+   "history": true,
+   "id": "fuel.price.diesel",
+   "kind": "value",
+   "label": "Diesel pump price (weekly average)",
+   "series": [
+    [
+     "2026-06-15T00:00:00Z",
+     176.71
+    ],
+    [
+     "2026-06-22T00:00:00Z",
+     172.47
+    ],
+    [
+     "2026-06-29T00:00:00Z",
+     167.12
+    ],
+    [
+     "2026-07-06T00:00:00Z",
+     164.77
+    ],
+    [
+     "2026-07-13T00:00:00Z",
+     164.52
+    ],
+    [
+     "2026-07-20T00:00:00Z",
+     167.08
+    ],
+    [
+     "2026-07-27T00:00:00Z",
+     173.97
+    ],
+    [
+     "2026-08-03T00:00:00Z",
+     179.19
+    ],
+    [
+     "2026-08-10T00:00:00Z",
+     181.97
+    ],
+    [
+     "2026-08-17T00:00:00Z",
+     182.45
+    ],
+    [
+     "2026-08-24T00:00:00Z",
+     182.82
+    ],
+    [
+     "2026-08-31T00:00:00Z",
+     183.49
+    ],
+    [
+     "2026-09-07T00:00:00Z",
+     186.36
+    ],
+    [
+     "2026-09-14T00:00:00Z",
+     190.72
+    ],
+    [
+     "2026-09-21T00:00:00Z",
+     195.53
+    ],
+    [
+     "2026-09-28T00:00:00Z",
+     197.58
+    ],
+    [
+     "2026-10-05T00:00:00Z",
+     199.52
+    ],
+    [
+     "2026-10-12T00:00:00Z",
+     200.04
+    ],
+    [
+     "2026-10-19T00:00:00Z",
+     199.33
+    ],
+    [
+     "2026-10-26T00:00:00Z",
+     199.22
+    ],
+    [
+     "2026-11-02T00:00:00Z",
+     198.58
+    ],
+    [
+     "2026-11-09T00:00:00Z",
+     198.19
+    ],
+    [
+     "2026-11-16T00:00:00Z",
+     196.77
+    ],
+    [
+     "2026-11-23T00:00:00Z",
+     193.29
+    ],
+    [
+     "2026-11-30T00:00:00Z",
+     190.02
+    ],
+    [
+     "2026-12-07T00:00:00Z",
+     187.44
+    ]
+   ],
+   "source": {
+    "attribution": "DESNZ Weekly road fuel prices, Open Government Licence v3.0",
+    "id": "desnz_fuel",
+    "licence": "Open Government Licence v3.0",
+    "official": true,
+    "publisher": "Department for Energy Security and Net Zero",
+    "url": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv"
+   },
+   "sourceIds": [
+    "desnz_fuel"
+   ],
+   "stale": false,
+   "time": "2026-12-07T00:00:00Z",
+   "unit": "p/litre",
+   "value": 187.44
+  },
+  {
+   "decimals": 1,
+   "id": "fuel.sales.index",
+   "kind": "value",
+   "label": "Road fuel sales (index)",
+   "stale": true,
+   "tooltip": "Average road fuel sales against the same week a year ago. ONS experimental indicator.",
+   "unit": "index (same week last year = 100)",
+   "value": null
+  },
+  {
+   "decimals": 1,
+   "id": "fuel.demand.per_txn",
+   "kind": "value",
+   "label": "Fuel bought per transaction (index)",
+   "stale": true,
+   "tooltip": "Estimated litres per card transaction against the same week a year ago. Panic buying makes it fall and the count of transactions rise.",
+   "unit": "index (same week last year = 100)",
+   "value": null
+  }
+ ],
+ "rules": [],
+ "schema": 1,
+ "scope": "UK",
+ "sources": [
+  {
+   "attribution": "DESNZ Weekly road fuel prices, Open Government Licence v3.0",
+   "cadenceMinutes": 1440,
+   "consecutiveFailures": 0,
+   "id": "desnz_fuel",
+   "lastAttempt": "2026-12-11T20:34:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-11T20:34:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Department for Energy Security and Net Zero",
+   "requests": [
+    "https://www.gov.uk/api/content/government/statistics/weekly-road-fuel-prices",
+    "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv"
+   ],
+   "staleAfterMinutes": 12960,
+   "state": "fresh",
+   "themes": [
+    "fuel"
+   ]
+  },
+  {
+   "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+   "cadenceMinutes": 1440,
+   "consecutiveFailures": 0,
+   "id": "ons_rti",
+   "lastAttempt": "2026-12-11T22:34:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-11T22:34:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Office for National Statistics",
+   "requests": [
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/data",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/data",
+    "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/data",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/data",
+    "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/weeklyshippingindicatorsdataset101226.xlsx"
+   ],
+   "staleAfterMinutes": 21600,
+   "state": "fresh",
+   "themes": [
+    "transport",
+    "fuel"
+   ]
+  }
+ ],
+ "title": "Road fuel"
+}

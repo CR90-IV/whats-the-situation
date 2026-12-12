@@ -1,0 +1,275 @@
+{
+ "generatedAt": "2026-12-12T15:34:00Z",
+ "rules": [
+  {
+   "condition": {
+    "issuer": "NESO",
+    "type": "alert_active",
+    "types": [
+     "Capacity Market Notice"
+    ]
+   },
+   "id": "elec.cmn",
+   "indicator": "elec.notices",
+   "level": "watch",
+   "plainText": "Watch when a NESO Capacity Market Notice is in force.",
+   "rationale": "A CMN means NESO forecasts that spare capacity may fall below about 500 MW above the reserve need within 4 hours.",
+   "rationaleSource": "https://gbcmn.nationalenergyso.com/faq",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "NESO",
+    "type": "alert_active",
+    "types": [
+     "Electricity Margin Notice",
+     "High Risk of Demand Reduction",
+     "Negative Reserve Active Power Margin"
+    ]
+   },
+   "id": "elec.emn",
+   "indicator": "elec.notices",
+   "level": "stressed",
+   "plainText": "Stressed when an Electricity Margin Notice (or a stronger margin warning) is in force.",
+   "rationale": "NESO asks the market for more margin. NESO states that an EMN does not signal that blackouts are imminent.",
+   "rationaleSource": "https://bmrs.elexon.co.uk/system-warnings",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "NESO",
+    "type": "alert_active",
+    "types": [
+     "Demand Control Imminent"
+    ]
+   },
+   "id": "elec.demand_control",
+   "indicator": "elec.notices",
+   "level": "critical",
+   "plainText": "Critical when NESO issues a Demand Control Imminent warning.",
+   "rationale": "Demand control means planned disconnection of customers to keep the system in balance.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "National Gas",
+    "type": "alert_active",
+    "types": [
+     "Gas Balancing Notification"
+    ]
+   },
+   "id": "gas.gbn",
+   "indicator": "gas.notices",
+   "level": "stressed",
+   "plainText": "Stressed when a Gas Balancing Notification is in force.",
+   "rationale": "The GBN replaced the Margins Notice in 2016. It asks shippers to balance because the system is forecast to be short.",
+   "rationaleSource": "https://www.nationalgas.com/balancing/gas-balancing-notification",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "National Gas",
+    "type": "alert_active",
+    "types": [
+     "Gas Deficit Warning"
+    ]
+   },
+   "id": "gas.gdw",
+   "indicator": "gas.notices",
+   "level": "critical",
+   "plainText": "Critical when National Gas issues a Gas Deficit Warning.",
+   "rationale": "A GDW is the step before a Network Gas Supply Emergency.",
+   "rationaleSource": "https://www.nationalgas.com/balancing/gas-deficit-warning",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "Met Office",
+    "levels": [
+     "Yellow"
+    ],
+    "type": "alert_active"
+   },
+   "id": "weather.yellow",
+   "indicator": "weather.warnings",
+   "level": "watch",
+   "plainText": "Watch when any Met Office yellow warning is in force in GB.",
+   "rationale": "Plan section 7 first-draft table.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "Met Office",
+    "levels": [
+     "Amber"
+    ],
+    "type": "alert_active"
+   },
+   "id": "weather.amber",
+   "indicator": "weather.warnings",
+   "level": "stressed",
+   "plainText": "Stressed when any Met Office amber warning is in force in GB.",
+   "rationale": "Plan section 7 first-draft table.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "Met Office",
+    "levels": [
+     "Red"
+    ],
+    "type": "alert_active"
+   },
+   "id": "weather.red",
+   "indicator": "weather.warnings",
+   "level": "critical",
+   "plainText": "Critical when any Met Office red warning is in force in GB.",
+   "rationale": "Plan section 7 first-draft table.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "UKHSA",
+    "levels": [
+     "Yellow"
+    ],
+    "type": "alert_active"
+   },
+   "id": "health.wha.yellow",
+   "indicator": "health.wha",
+   "level": "watch",
+   "plainText": "Watch when any UKHSA yellow heat-health or cold-health alert is in force.",
+   "rationale": "Draft rule that follows the issuer's own colour order.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "UKHSA",
+    "levels": [
+     "Amber"
+    ],
+    "type": "alert_active"
+   },
+   "id": "health.wha.amber",
+   "indicator": "health.wha",
+   "level": "stressed",
+   "plainText": "Stressed when any UKHSA amber heat-health or cold-health alert is in force.",
+   "rationale": "Draft rule that follows the issuer's own colour order.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "UKHSA",
+    "levels": [
+     "Red"
+    ],
+    "type": "alert_active"
+   },
+   "id": "health.wha.red",
+   "indicator": "health.wha",
+   "level": "critical",
+   "plainText": "Critical when any UKHSA red heat-health or cold-health alert is in force.",
+   "rationale": "Draft rule that follows the issuer's own colour order.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "Environment Agency",
+    "levels": [
+     "Flood warning",
+     "Severe flood warning"
+    ],
+    "type": "alert_active"
+   },
+   "id": "flood.warning",
+   "indicator": "flood.alerts",
+   "level": "watch",
+   "plainText": "Watch when at least 1 EA flood warning is in force.",
+   "rationale": "Flood alerts (the lowest EA level) are frequent, so they do not change the status.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "Environment Agency",
+    "levels": [
+     "Severe flood warning"
+    ],
+    "type": "alert_active"
+   },
+   "id": "flood.severe",
+   "indicator": "flood.alerts",
+   "level": "stressed",
+   "plainText": "Stressed when at least 1 EA severe flood warning is in force.",
+   "rationale": "The EA issues a severe flood warning only when there is a danger to life.",
+   "rationaleSource": "https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "Environment Agency",
+    "levels": [
+     "Severe flood warning"
+    ],
+    "min_count": 10,
+    "type": "alert_active"
+   },
+   "id": "flood.severe_many",
+   "indicator": "flood.alerts",
+   "level": "critical",
+   "plainText": "Critical when 10 or more EA severe flood warnings are in force.",
+   "rationale": "Draft threshold for a wide-area event. Review it after the first winter of data.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "op": ">",
+    "percentile": "p75",
+    "type": "baseline"
+   },
+   "id": "rail.disrupted.p75",
+   "indicator": "rail.operators.disrupted",
+   "level": "watch",
+   "plainText": "Watch when the number of disrupted operators is above the 75th percentile for this week of the year.",
+   "rationale": "Plan section 7 first-draft table (uses operator status until incident counts are available).",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "op": ">",
+    "percentile": "p90",
+    "type": "baseline"
+   },
+   "id": "rail.disrupted.p90",
+   "indicator": "rail.operators.disrupted",
+   "level": "stressed",
+   "plainText": "Stressed when the number of disrupted operators is above the 90th percentile for this week of the year.",
+   "rationale": "Plan section 7 first-draft table.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "op": ">=",
+    "type": "threshold",
+    "value": 50
+   },
+   "id": "rail.suspension",
+   "indicator": "rail.operators.suspended_share",
+   "level": "critical",
+   "plainText": "Critical when 50% or more of train operators show services suspended.",
+   "rationale": "A proxy for a network-wide suspension.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  }
+ ]
+}

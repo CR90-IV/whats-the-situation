@@ -1,0 +1,188 @@
+{
+ "elec.demand.indo": {
+  "unit": "MW",
+  "first": "2020-01-01T00:00:00Z",
+  "last": "2026-12-11T23:00:00Z",
+  "weeks": 52
+ },
+ "elec.gen.total": {
+  "unit": "MW",
+  "first": "2020-01-01T00:00:00Z",
+  "last": "2026-12-11T23:30:00Z",
+  "weeks": 52
+ },
+ "elec.ic.net": {
+  "unit": "MW",
+  "first": "2020-01-01T00:00:00Z",
+  "last": "2026-12-11T23:30:00Z",
+  "weeks": 52
+ },
+ "elec.share.wind": {
+  "unit": "%",
+  "first": "2020-01-01T00:00:00Z",
+  "last": "2026-12-11T23:30:00Z",
+  "weeks": 52
+ },
+ "elec.margin.derated.min": {
+  "unit": "MW",
+  "first": "2026-12-08T09:30:00Z",
+  "last": "2026-12-12T10:30:00Z",
+  "weeks": 0
+ },
+ "elec.lolp.max": {
+  "unit": "probability",
+  "first": "2026-12-08T16:30:00Z",
+  "last": "2026-12-12T00:00:00Z",
+  "weeks": 0
+ },
+ "elec.freq": {
+  "unit": "Hz",
+  "first": "2026-12-07T20:29:45Z",
+  "last": "2026-12-11T23:47:45Z",
+  "weeks": 0
+ },
+ "elec.price.system": {
+  "unit": "\u00a3/MWh",
+  "first": "2020-01-01T00:00:00Z",
+  "last": "2026-12-11T22:30:00Z",
+  "weeks": 52
+ },
+ "elec.carbon": {
+  "unit": "gCO2/kWh",
+  "first": "2020-01-01T00:00:00Z",
+  "last": "2026-12-11T23:00:00Z",
+  "weeks": 52
+ },
+ "gas.demand.total": {
+  "unit": "mcm/d",
+  "first": "2026-12-07T20:22:00Z",
+  "last": "2026-12-11T23:46:00Z",
+  "weeks": 0
+ },
+ "gas.supply.total": {
+  "unit": "mcm/d",
+  "first": "2026-12-07T20:22:00Z",
+  "last": "2026-12-11T23:46:00Z",
+  "weeks": 0
+ },
+ "gas.linepack.actual": {
+  "unit": "mcm",
+  "first": "2026-12-07T20:22:00Z",
+  "last": "2026-12-11T23:46:00Z",
+  "weeks": 0
+ },
+ "gas.linepack.pclp1": {
+  "unit": "mcm",
+  "first": "2021-12-14T05:00:00Z",
+  "last": "2026-12-11T05:00:00Z",
+  "weeks": 53
+ },
+ "gas.demand.actual": {
+  "unit": "mcm",
+  "first": "2021-12-14T05:00:00Z",
+  "last": "2026-12-10T05:00:00Z",
+  "weeks": 53
+ },
+ "gas.demand.forecast": {
+  "unit": "mcm",
+  "first": "2021-12-14T05:00:00Z",
+  "last": "2026-12-12T05:00:00Z",
+  "weeks": 53
+ },
+ "gas.lng.stock": {
+  "unit": "GWh",
+  "first": "2021-12-14T05:00:00Z",
+  "last": "2026-12-11T05:00:00Z",
+  "weeks": 53
+ },
+ "gas.price.sap": {
+  "unit": "p/kWh",
+  "first": "2021-12-14T05:00:00Z",
+  "last": "2026-12-10T05:00:00Z",
+  "weeks": 53
+ },
+ "flood.count.severe": {
+  "unit": "count",
+  "first": "2026-12-07T20:31:00Z",
+  "last": "2026-12-11T23:49:00Z",
+  "weeks": 0
+ },
+ "flood.count.warning": {
+  "unit": "count",
+  "first": "2026-12-07T20:31:00Z",
+  "last": "2026-12-11T23:49:00Z",
+  "weeks": 0
+ },
+ "flood.count.alert": {
+  "unit": "count",
+  "first": "2026-12-07T20:31:00Z",
+  "last": "2026-12-11T23:49:00Z",
+  "weeks": 0
+ },
+ "rail.operators.disrupted": {
+  "unit": "operators",
+  "first": "2026-12-07T20:31:00Z",
+  "last": "2026-12-11T23:49:00Z",
+  "weeks": 0
+ },
+ "rail.operators.suspended_share": {
+  "unit": "%",
+  "first": "2026-12-07T20:31:00Z",
+  "last": "2026-12-11T23:49:00Z",
+  "weeks": 0
+ },
+ "fuel.price.petrol": {
+  "unit": "p/litre",
+  "first": "2020-01-06T00:00:00Z",
+  "last": "2026-12-07T00:00:00Z",
+  "weeks": 53
+ },
+ "fuel.price.diesel": {
+  "unit": "p/litre",
+  "first": "2020-01-06T00:00:00Z",
+  "last": "2026-12-07T00:00:00Z",
+  "weeks": 53
+ },
+ "transport.flights.avg7": {
+  "unit": "flights",
+  "first": "2020-01-01T00:00:00Z",
+  "last": "2026-11-29T00:00:00Z",
+  "weeks": 53
+ },
+ "transport.flights.daily": {
+  "unit": "flights",
+  "first": "2020-01-01T00:00:00Z",
+  "last": "2026-11-29T00:00:00Z",
+  "weeks": 53
+ },
+ "trade.shipping.ct_visits": {
+  "unit": "visits",
+  "first": "2020-01-05T00:00:00Z",
+  "last": "2026-12-06T00:00:00Z",
+  "weeks": 53
+ },
+ "econ.bank_rate": {
+  "unit": "%",
+  "first": "2020-01-02T00:00:00Z",
+  "last": "2026-12-10T00:00:00Z",
+  "weeks": 53
+ },
+ "econ.gilt_10y": {
+  "unit": "%",
+  "first": "2020-01-02T00:00:00Z",
+  "last": "2026-12-09T00:00:00Z",
+  "weeks": 53
+ },
+ "econ.gbp_usd": {
+  "unit": "USD per GBP",
+  "first": "2020-01-02T00:00:00Z",
+  "last": "2026-12-10T00:00:00Z",
+  "weeks": 53
+ },
+ "econ.gbp_eur": {
+  "unit": "EUR per GBP",
+  "first": "2020-01-02T00:00:00Z",
+  "last": "2026-12-10T00:00:00Z",
+  "weeks": 53
+ }
+}

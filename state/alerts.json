@@ -1,0 +1,95 @@
+{
+ "ea_flood": [
+  {
+   "areas": [
+    "Tyne and Wear coast",
+    "County Durham, Hartlepool, North Tyneside, South Tyneside, Sunderland",
+    "North East"
+   ],
+   "fetchedAt": "2026-12-12T15:34:00Z",
+   "id": "ea.flood.121WAC922",
+   "issuedAt": "2026-12-12T09:08:26Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Tyne and Wear coast",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.121WAC922.8de715ad5dfe.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/121WAC922",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Hunstanton coast in Norfolk",
+    "Norfolk",
+    "East Anglia"
+   ],
+   "fetchedAt": "2026-12-12T15:34:00Z",
+   "id": "ea.flood.052WATCSTHUN",
+   "issuedAt": "2026-12-12T12:03:38Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Hunstanton coast in Norfolk",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.052WATCSTHUN.f966d565fe9a.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/052WATCSTHUN",
+   "type": "Flood warning service"
+  }
+ ],
+ "elexon": [],
+ "met_office_warnings": [],
+ "national_gas": [],
+ "neso_cmn": [],
+ "ukhsa_weather_health": [
+  {
+   "areas": [
+    "North East"
+   ],
+   "fetchedAt": "2026-12-12T15:19:01Z",
+   "id": "ukhsa.cold.E12000001",
+   "issuedAt": "2026-12-09T11:59:11Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for North East. Forecast weather is likely to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000001.a8f983fb9314.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-10T21:00:00Z",
+   "validTo": "2026-12-13T09:00:00Z"
+  },
+  {
+   "areas": [
+    "North West"
+   ],
+   "fetchedAt": "2026-12-12T15:19:01Z",
+   "id": "ukhsa.cold.E12000002",
+   "issuedAt": "2026-12-09T11:59:11Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for North West. Forecast weather is likely to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000002.9b677308789b.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-10T21:00:00Z",
+   "validTo": "2026-12-13T09:00:00Z"
+  },
+  {
+   "areas": [
+    "Yorkshire and The Humber"
+   ],
+   "fetchedAt": "2026-12-12T15:19:01Z",
+   "id": "ukhsa.cold.E12000003",
+   "issuedAt": "2026-12-09T11:59:11Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for Yorkshire and The Humber. Forecast weather is likely to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000003.a0169dd2b5ee.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-10T21:00:00Z",
+   "validTo": "2026-12-13T09:00:00Z"
+  }
+ ]
+}

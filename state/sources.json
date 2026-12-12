@@ -1,0 +1,236 @@
+{
+ "boe": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-12T13:04:01Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-12T13:04:01Z",
+  "observations": 27,
+  "requests": [
+   "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=02/Dec/2026&Dateto=now&SeriesCodes=IUDBEDR,IUDMNPY,XUDLUSS,XUDLERS&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N"
+  ],
+  "storedUpTo": {
+   "econ.bank_rate|UK": "2026-12-10T00:00:00Z",
+   "econ.gbp_eur|UK": "2026-12-10T00:00:00Z",
+   "econ.gbp_usd|UK": "2026-12-10T00:00:00Z",
+   "econ.gilt_10y|UK": "2026-12-09T00:00:00Z"
+  }
+ },
+ "carbon_intensity": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-12T15:19:01Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-12T15:19:01Z",
+  "observations": 15,
+  "requests": [
+   "https://api.carbonintensity.org.uk/intensity",
+   "https://api.carbonintensity.org.uk/regional"
+  ],
+  "storedUpTo": {
+   "elec.carbon.region|East England": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|East Midlands": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|London": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|North East England": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|North Scotland": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|North Wales & Merseyside": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|North West England": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|South East England": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|South England": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|South Scotland": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|South Wales": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|South West England": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|West Midlands": "2026-12-12T14:30:00Z",
+   "elec.carbon.region|Yorkshire": "2026-12-12T14:30:00Z",
+   "elec.carbon|GB": "2026-12-12T14:30:00Z"
+  }
+ },
+ "desnz_fuel": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-11T20:34:01Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-11T20:34:01Z",
+  "observations": 934,
+  "requests": [
+   "https://www.gov.uk/api/content/government/statistics/weekly-road-fuel-prices",
+   "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv"
+  ],
+  "storedUpTo": {
+   "fuel.price.diesel|UK": "2026-12-07T00:00:00Z",
+   "fuel.price.petrol|UK": "2026-12-07T00:00:00Z"
+  }
+ },
+ "ea_flood": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-12T15:34:00Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-12T15:34:00Z",
+  "observations": 3,
+  "requests": [
+   "https://environment.data.gov.uk/flood-monitoring/id/floods"
+  ],
+  "storedUpTo": {
+   "flood.count.alert|England": "2026-12-12T15:34:00Z",
+   "flood.count.severe|England": "2026-12-12T15:34:00Z",
+   "flood.count.warning|England": "2026-12-12T15:34:00Z"
+  }
+ },
+ "elexon": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-12T15:34:00Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-12T15:34:00Z",
+  "observations": 586,
+  "requests": [
+   "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z",
+   "https://data.elexon.co.uk/bmrs/api/v1/demand/outturn?settlementDateFrom=2026-12-11&settlementDateTo=2026-12-12&format=json",
+   "https://data.elexon.co.uk/bmrs/api/v1/system/frequency?from=2026-12-12T15:19:00Z&to=2026-12-12T15:34:00Z&format=json",
+   "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2026-12-11?format=json",
+   "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2026-12-12?format=json",
+   "https://data.elexon.co.uk/bmrs/api/v1/forecast/system/loss-of-load?from=2026-12-12T15:34:00Z&to=2026-12-13T15:34:00Z&format=json",
+   "https://data.elexon.co.uk/bmrs/api/v1/datasets/SYSWARN?publishDateTimeFrom=2026-12-05&publishDateTimeTo=2026-12-13&format=json"
+  ],
+  "storedUpTo": {
+   "elec.demand.indo|GB": "2026-12-12T15:00:00Z",
+   "elec.demand.itsdo|GB": "2026-12-12T15:00:00Z",
+   "elec.freq.max|GB": "2026-12-12T15:31:45Z",
+   "elec.freq.min|GB": "2026-12-12T15:31:45Z",
+   "elec.freq|GB": "2026-12-12T15:31:45Z",
+   "elec.gen.biomass|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.ccgt|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.coal|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.npshyd|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.nuclear|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.ocgt|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.oil|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.other|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.ps|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.total|GB": "2026-12-12T15:25:00Z",
+   "elec.gen.wind|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intelec|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intew|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intfr|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intgrnl|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intifa2|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intirl|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intned|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intnem|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intnsl|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.intvkl|GB": "2026-12-12T15:25:00Z",
+   "elec.ic.net|GB": "2026-12-12T15:25:00Z",
+   "elec.lolp.max|GB": "2026-12-12T16:00:00Z",
+   "elec.margin.derated.min|GB": "2026-12-12T16:30:00Z",
+   "elec.price.system|GB": "2026-12-12T14:30:00Z",
+   "elec.share.wind|GB": "2026-12-12T15:25:00Z"
+  }
+ },
+ "met_office_warnings": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-12T15:34:00Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-12T15:34:00Z",
+  "observations": 3,
+  "requests": [
+   "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK"
+  ],
+  "storedUpTo": {
+   "weather.warnings.amber|GB": "2026-12-12T15:34:00Z",
+   "weather.warnings.red|GB": "2026-12-12T15:34:00Z",
+   "weather.warnings.yellow|GB": "2026-12-12T15:34:00Z"
+  }
+ },
+ "national_gas": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-12T15:34:00Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-12T15:34:00Z",
+  "observations": 34,
+  "requests": [
+   "https://data.nationalgas.com/api/latest-gas-flows-download",
+   "https://data.nationalgas.com/api/find-gas-data-download?applicableFor=Y&dateFrom=2026-12-09&dateTo=2026-12-13&dateType=GASDAY&latestFlag=Y&ids=PUBOB28,PUBOB30,PUBOB693,PUBOB603,PUBOB1859,PUBOB637&type=CSV",
+   "https://data.nationalgas.com/api/notifications"
+  ],
+  "storedUpTo": {
+   "gas.demand.actual|GB": "2026-12-11T05:00:00Z",
+   "gas.demand.export|GB": "2026-12-12T15:22:00Z",
+   "gas.demand.forecast|GB": "2026-12-13T05:00:00Z",
+   "gas.demand.industrial|GB": "2026-12-12T15:22:00Z",
+   "gas.demand.ldz|GB": "2026-12-12T15:22:00Z",
+   "gas.demand.power|GB": "2026-12-12T15:22:00Z",
+   "gas.demand.storage|GB": "2026-12-12T15:22:00Z",
+   "gas.demand.total|GB": "2026-12-12T15:22:00Z",
+   "gas.linepack.actual|GB": "2026-12-12T15:22:00Z",
+   "gas.linepack.opening|GB": "2026-12-12T05:00:00Z",
+   "gas.linepack.pclp1|GB": "2026-12-12T05:00:00Z",
+   "gas.lng.stock|GB": "2026-12-11T05:00:00Z",
+   "gas.price.sap|GB": "2026-12-11T05:00:00Z",
+   "gas.supply.group|Interconnectors": "2026-12-12T15:22:00Z",
+   "gas.supply.group|LNG": "2026-12-12T15:22:00Z",
+   "gas.supply.group|Storage": "2026-12-12T15:22:00Z",
+   "gas.supply.group|UKCS and Norway pipelines": "2026-12-12T15:22:00Z",
+   "gas.supply.total|GB": "2026-12-12T15:22:00Z"
+  }
+ },
+ "neso_cmn": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-12T15:34:00Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-12T15:34:00Z",
+  "observations": 0,
+  "requests": [
+   "https://gbcmn.nationalenergyso.com/api/notifications?from=0&number=20&order=desc&start=&end=&types[]=1&types[]=4"
+  ],
+  "storedUpTo": {}
+ },
+ "ons_rti": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-11T22:34:01Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-11T22:34:01Z",
+  "observations": 6186,
+  "requests": [
+   "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/data",
+   "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/data",
+   "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx",
+   "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/data",
+   "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/data",
+   "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/weeklyshippingindicatorsdataset101226.xlsx"
+  ],
+  "storedUpTo": {
+   "trade.shipping.ct_visits|UK": "2026-12-06T00:00:00Z",
+   "transport.flights.avg7|UK": "2026-11-29T00:00:00Z",
+   "transport.flights.daily|UK": "2026-11-29T00:00:00Z"
+  }
+ },
+ "tfl_rail": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-12T15:34:00Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-12T15:34:00Z",
+  "observations": 3,
+  "requests": [
+   "https://api.tfl.gov.uk/line/mode/national-rail/status"
+  ],
+  "storedUpTo": {
+   "rail.operators.disrupted|GB": "2026-12-12T15:34:00Z",
+   "rail.operators.suspended_share|GB": "2026-12-12T15:34:00Z",
+   "rail.operators.total|GB": "2026-12-12T15:34:00Z"
+  }
+ },
+ "ukhsa_weather_health": {
+  "consecutiveFailures": 0,
+  "lastAttempt": "2026-12-12T15:19:01Z",
+  "lastError": null,
+  "lastSuccess": "2026-12-12T15:19:01Z",
+  "observations": 2,
+  "requests": [
+   "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold",
+   "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000001",
+   "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000002",
+   "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000003",
+   "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/heat"
+  ],
+  "storedUpTo": {
+   "health.wha.cold.regions|England": "2026-12-09T11:59:11Z",
+   "health.wha.heat.regions|England": "2026-08-18T08:00:00Z"
+  }
+ }
+}

@@ -1,0 +1,6183 @@
+{
+ "alerts": [
+  {
+   "areas": [
+    "Tyne and Wear coast",
+    "County Durham, Hartlepool, North Tyneside, South Tyneside, Sunderland",
+    "North East"
+   ],
+   "fetchedAt": "2026-12-12T15:34:00Z",
+   "id": "ea.flood.121WAC922",
+   "issuedAt": "2026-12-12T09:08:26Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Tyne and Wear coast",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.121WAC922.8de715ad5dfe.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/121WAC922",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Hunstanton coast in Norfolk",
+    "Norfolk",
+    "East Anglia"
+   ],
+   "fetchedAt": "2026-12-12T15:34:00Z",
+   "id": "ea.flood.052WATCSTHUN",
+   "issuedAt": "2026-12-12T12:03:38Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Hunstanton coast in Norfolk",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.052WATCSTHUN.f966d565fe9a.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/052WATCSTHUN",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "North East"
+   ],
+   "fetchedAt": "2026-12-12T15:19:01Z",
+   "id": "ukhsa.cold.E12000001",
+   "issuedAt": "2026-12-09T11:59:11Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for North East. Forecast weather is likely to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000001.a8f983fb9314.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-10T21:00:00Z",
+   "validTo": "2026-12-13T09:00:00Z"
+  },
+  {
+   "areas": [
+    "North West"
+   ],
+   "fetchedAt": "2026-12-12T15:19:01Z",
+   "id": "ukhsa.cold.E12000002",
+   "issuedAt": "2026-12-09T11:59:11Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for North West. Forecast weather is likely to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000002.9b677308789b.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-10T21:00:00Z",
+   "validTo": "2026-12-13T09:00:00Z"
+  },
+  {
+   "areas": [
+    "Yorkshire and The Humber"
+   ],
+   "fetchedAt": "2026-12-12T15:19:01Z",
+   "id": "ukhsa.cold.E12000003",
+   "issuedAt": "2026-12-09T11:59:11Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for Yorkshire and The Humber. Forecast weather is likely to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000003.a0169dd2b5ee.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-10T21:00:00Z",
+   "validTo": "2026-12-13T09:00:00Z"
+  }
+ ],
+ "changes": [
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT1",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WATBT1",
+   "time": "2026-12-12T12:49:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The tidal Rivers Bure, Ant and Thurne"
+  },
+  {
+   "detail": {
+    "areas": [
+     "Hunstanton coast in Norfolk",
+     "Norfolk",
+     "East Anglia"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.052WATCSTHUN.f966d565fe9a.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/052WATCSTHUN",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.052WATCSTHUN",
+   "time": "2026-12-12T12:34:01Z",
+   "title": "Environment Agency: Flood alert. Hunstanton coast in Norfolk"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT3",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WATBT3",
+   "time": "2026-12-12T12:34:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The tidal River Waveney from Ellingham to Breydon Water"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT2",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WATBT2",
+   "time": "2026-12-12T12:34:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The tidal River Yare from Thorpe St Andrew to Breydon Water"
+  },
+  {
+   "detail": {
+    "level": "Yellow",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.end",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.grampian",
+   "time": "2026-12-12T10:04:00Z",
+   "title": "Met Office: Yellow ended or was removed. Yellow warning of ice affecting Grampian"
+  },
+  {
+   "detail": {
+    "level": "Yellow",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.end",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.highlands-eilean-siar",
+   "time": "2026-12-12T10:04:00Z",
+   "title": "Met Office: Yellow ended or was removed. Yellow warning of ice affecting Highlands & Eilean Siar"
+  },
+  {
+   "detail": {
+    "level": "Yellow",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.end",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.central-tayside-fife",
+   "time": "2026-12-12T10:04:00Z",
+   "title": "Met Office: Yellow ended or was removed. Yellow warning of ice affecting Central, Tayside & Fife"
+  },
+  {
+   "detail": {
+    "direction": "down",
+    "from": "watch",
+    "reason": "Normal: no rule fired. 3 of 3 rules checked.",
+    "ruleId": "none",
+    "to": "normal"
+   },
+   "kind": "status.change",
+   "subject": "weather.warnings",
+   "time": "2026-12-12T10:04:00Z",
+   "title": "Met Office Weather Warnings in force: watch to normal. Normal: no rule fired. 3 of 3 rules checked."
+  },
+  {
+   "detail": {
+    "areas": [
+     "Grampian",
+     "Aberdeen",
+     "Aberdeenshire",
+     "Moray"
+    ],
+    "level": "Yellow",
+    "rawRef": "history/_raw/met_office_warnings/2026/12/metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.grampian.725b3a896852.xml",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.new",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.grampian",
+   "time": "2026-12-12T08:04:01Z",
+   "title": "Met Office: Yellow. Yellow warning of ice affecting Grampian"
+  },
+  {
+   "detail": {
+    "areas": [
+     "Highlands & Eilean Siar",
+     "Highland"
+    ],
+    "level": "Yellow",
+    "rawRef": "history/_raw/met_office_warnings/2026/12/metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.highlands-eilean-siar.0a8b3232e616.xml",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.new",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.highlands-eilean-siar",
+   "time": "2026-12-12T08:04:01Z",
+   "title": "Met Office: Yellow. Yellow warning of ice affecting Highlands & Eilean Siar"
+  },
+  {
+   "detail": {
+    "areas": [
+     "Central, Tayside & Fife",
+     "Angus",
+     "Perth and Kinross"
+    ],
+    "level": "Yellow",
+    "rawRef": "history/_raw/met_office_warnings/2026/12/metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.central-tayside-fife.709becaf3114.xml",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.new",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.central-tayside-fife",
+   "time": "2026-12-12T08:04:01Z",
+   "title": "Met Office: Yellow. Yellow warning of ice affecting Central, Tayside & Fife"
+  },
+  {
+   "detail": {
+    "direction": "up",
+    "from": "normal",
+    "reason": "Watch: 3 Met Office alerts matching (Yellow) in force (rule weather.yellow v1).",
+    "ruleId": "weather.yellow.v1",
+    "to": "watch"
+   },
+   "kind": "status.change",
+   "subject": "weather.warnings",
+   "time": "2026-12-12T08:04:01Z",
+   "title": "Met Office Weather Warnings in force: normal to watch. Watch: 3 Met Office alerts matching (Yellow) in force (rule weather.yellow v1)."
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/052WATCSTHUN",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.052WATCSTHUN",
+   "time": "2026-12-11T22:04:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. Hunstanton coast in Norfolk"
+  },
+  {
+   "detail": {
+    "failures": 1
+   },
+   "kind": "source.recovery",
+   "subject": "ea_flood",
+   "time": "2026-12-11T19:19:01Z",
+   "title": "Environment Agency feed is working again."
+  },
+  {
+   "detail": {
+    "error": "FetchError: HTTP 503 from https://environment.data.gov.uk/flood-monitoring/id/floods"
+   },
+   "kind": "source.failure",
+   "subject": "ea_flood",
+   "time": "2026-12-11T19:04:01Z",
+   "title": "Environment Agency feed failed. Last good data is kept and marked stale."
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WACDV4A",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WACDV4A",
+   "time": "2026-12-11T17:49:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The tidal Deben estuary"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WACDV4B",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WACDV4B",
+   "time": "2026-12-11T17:49:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/051WACDV4C",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.051WACDV4C",
+   "time": "2026-12-11T17:49:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/063WAT23West",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.063WAT23West",
+   "time": "2026-12-11T17:34:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. Tidal Thames riverside from Putney Bridge to Teddington Weir"
+  }
+ ],
+ "generatedAt": "2026-12-12T15:34:00Z",
+ "health": [
+  {
+   "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "elexon",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "Elexon BMRS data licence (open, attribution required)",
+   "official": true,
+   "publisher": "Elexon",
+   "requests": [
+    "https://data.elexon.co.uk/bmrs/api/v1/datasets/FUELINST/stream?publishDateTimeFrom=2026-12-12T14:19:01Z&publishDateTimeTo=2026-12-12T15:34:00Z",
+    "https://data.elexon.co.uk/bmrs/api/v1/demand/outturn?settlementDateFrom=2026-12-11&settlementDateTo=2026-12-12&format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/system/frequency?from=2026-12-12T15:19:00Z&to=2026-12-12T15:34:00Z&format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2026-12-11?format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/2026-12-12?format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/forecast/system/loss-of-load?from=2026-12-12T15:34:00Z&to=2026-12-13T15:34:00Z&format=json",
+    "https://data.elexon.co.uk/bmrs/api/v1/datasets/SYSWARN?publishDateTimeFrom=2026-12-05&publishDateTimeTo=2026-12-13&format=json"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "electricity"
+   ]
+  },
+  {
+   "attribution": "Capacity Market Notices from the National Energy System Operator (NESO)",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "neso_cmn",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "NESO open data (terms on gbcmn.nationalenergyso.com)",
+   "official": true,
+   "publisher": "NESO Capacity Market Notices",
+   "requests": [
+    "https://gbcmn.nationalenergyso.com/api/notifications?from=0&number=20&order=desc&start=&end=&types[]=1&types[]=4"
+   ],
+   "staleAfterMinutes": 60,
+   "state": "fresh",
+   "themes": [
+    "electricity"
+   ]
+  },
+  {
+   "attribution": "Carbon Intensity API, NESO, CC BY 4.0",
+   "cadenceMinutes": 30,
+   "consecutiveFailures": 0,
+   "id": "carbon_intensity",
+   "lastAttempt": "2026-12-12T15:19:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:19:01Z",
+   "licence": "CC BY 4.0",
+   "official": true,
+   "publisher": "NESO Carbon Intensity API",
+   "requests": [
+    "https://api.carbonintensity.org.uk/intensity",
+    "https://api.carbonintensity.org.uk/regional"
+   ],
+   "staleAfterMinutes": 90,
+   "state": "fresh",
+   "themes": [
+    "electricity"
+   ]
+  },
+  {
+   "attribution": "Contains data from National Gas Transmission Data Portal",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "national_gas",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "National Gas Transmission data portal terms (open, attribution)",
+   "official": true,
+   "publisher": "National Gas Transmission",
+   "requests": [
+    "https://data.nationalgas.com/api/latest-gas-flows-download",
+    "https://data.nationalgas.com/api/find-gas-data-download?applicableFor=Y&dateFrom=2026-12-09&dateTo=2026-12-13&dateType=GASDAY&latestFlag=Y&ids=PUBOB28,PUBOB30,PUBOB693,PUBOB603,PUBOB1859,PUBOB637&type=CSV",
+    "https://data.nationalgas.com/api/notifications"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "gas"
+   ]
+  },
+  {
+   "attribution": "This uses Environment Agency flood and river level data from the real-time data API (Beta)",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "ea_flood",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Environment Agency",
+   "requests": [
+    "https://environment.data.gov.uk/flood-monitoring/id/floods"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "water"
+   ]
+  },
+  {
+   "attribution": "Met Office Weather Warnings. Contains public sector information licensed under the Open Government Licence",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "met_office_warnings",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Met Office",
+   "requests": [
+    "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "weather"
+   ]
+  },
+  {
+   "attribution": "UKHSA data dashboard, Open Government Licence v3.0",
+   "cadenceMinutes": 60,
+   "consecutiveFailures": 0,
+   "id": "ukhsa_weather_health",
+   "lastAttempt": "2026-12-12T15:19:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:19:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "UK Health Security Agency",
+   "requests": [
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold",
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000001",
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000002",
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000003",
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/heat"
+   ],
+   "staleAfterMinutes": 1560,
+   "state": "fresh",
+   "themes": [
+    "weather"
+   ]
+  },
+  {
+   "attribution": "Powered by TfL Open Data. Contains OS data \u00a9 Crown copyright and database rights",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "tfl_rail",
+   "lastAttempt": "2026-12-12T15:34:00Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T15:34:00Z",
+   "licence": "TfL Open Data licence",
+   "official": false,
+   "publisher": "Transport for London (relaying National Rail)",
+   "requests": [
+    "https://api.tfl.gov.uk/line/mode/national-rail/status"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "rail"
+   ]
+  },
+  {
+   "attribution": "DESNZ Weekly road fuel prices, Open Government Licence v3.0",
+   "cadenceMinutes": 1440,
+   "consecutiveFailures": 0,
+   "id": "desnz_fuel",
+   "lastAttempt": "2026-12-11T20:34:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-11T20:34:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Department for Energy Security and Net Zero",
+   "requests": [
+    "https://www.gov.uk/api/content/government/statistics/weekly-road-fuel-prices",
+    "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv"
+   ],
+   "staleAfterMinutes": 12960,
+   "state": "fresh",
+   "themes": [
+    "fuel"
+   ]
+  },
+  {
+   "attribution": "Bank of England Database, Open Government Licence v3.0",
+   "cadenceMinutes": 360,
+   "consecutiveFailures": 0,
+   "id": "boe",
+   "lastAttempt": "2026-12-12T13:04:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-12T13:04:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Bank of England",
+   "requests": [
+    "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=02/Dec/2026&Dateto=now&SeriesCodes=IUDBEDR,IUDMNPY,XUDLUSS,XUDLERS&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N"
+   ],
+   "staleAfterMinutes": 5760,
+   "state": "fresh",
+   "themes": [
+    "economy"
+   ]
+  },
+  {
+   "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+   "cadenceMinutes": 1440,
+   "consecutiveFailures": 0,
+   "id": "ons_rti",
+   "lastAttempt": "2026-12-11T22:34:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-11T22:34:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Office for National Statistics",
+   "requests": [
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/data",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/data",
+    "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/data",
+    "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/data",
+    "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/weeklyshippingindicators/2026/weeklyshippingindicatorsdataset101226.xlsx"
+   ],
+   "staleAfterMinutes": 21600,
+   "state": "fresh",
+   "themes": [
+    "transport",
+    "fuel"
+   ]
+  }
+ ],
+ "map": {
+  "health": {
+   "cold": [
+    {
+     "code": "E12000001",
+     "name": "North East",
+     "refreshed": "2026-12-09T11:59:11Z",
+     "status": "Yellow"
+    },
+    {
+     "code": "E12000002",
+     "name": "North West",
+     "refreshed": "2026-12-09T11:59:11Z",
+     "status": "Yellow"
+    },
+    {
+     "code": "E12000003",
+     "name": "Yorkshire and The Humber",
+     "refreshed": "2026-12-09T11:59:11Z",
+     "status": "Yellow"
+    },
+    {
+     "code": "E12000004",
+     "name": "East Midlands",
+     "refreshed": "2026-12-09T11:59:11Z",
+     "status": "Green"
+    },
+    {
+     "code": "E12000005",
+     "name": "West Midlands",
+     "refreshed": "2026-12-09T11:59:11Z",
+     "status": "Green"
+    },
+    {
+     "code": "E12000006",
+     "name": "East of England",
+     "refreshed": "2026-12-09T11:59:11Z",
+     "status": "Green"
+    },
+    {
+     "code": "E12000007",
+     "name": "London",
+     "refreshed": "2026-12-09T11:59:11Z",
+     "status": "Green"
+    },
+    {
+     "code": "E12000008",
+     "name": "South East",
+     "refreshed": "2026-12-09T11:59:10Z",
+     "status": "Green"
+    },
+    {
+     "code": "E12000009",
+     "name": "South West",
+     "refreshed": "2026-12-09T11:59:11Z",
+     "status": "Green"
+    }
+   ],
+   "heat": [
+    {
+     "code": "E12000001",
+     "name": "North East",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000002",
+     "name": "North West",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000003",
+     "name": "Yorkshire and The Humber",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000004",
+     "name": "East Midlands",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000005",
+     "name": "West Midlands",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000006",
+     "name": "East of England",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000007",
+     "name": "London",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000008",
+     "name": "South East",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000009",
+     "name": "South West",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    }
+   ]
+  },
+  "weather": {}
+ },
+ "runId": "20261212T153400Z",
+ "schema": 1,
+ "statusCounts": {
+  "normal": 4,
+  "unknown": 3,
+  "watch": 1
+ },
+ "themes": [
+  {
+   "assessment": {
+    "confidenceNotes": [],
+    "indicator": "theme:electricity",
+    "inputs": [
+     {
+      "name": "Active NESO alerts matching (Capacity Market Notice)",
+      "observedAt": "2026-12-12T15:34:00Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     },
+     {
+      "name": "Active NESO alerts matching (Electricity Margin Notice, High Risk of Demand Reduction, Negative Reserve Active Power Margin)",
+      "observedAt": "2026-12-12T15:34:00Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     },
+     {
+      "name": "Active NESO alerts matching (Demand Control Imminent)",
+      "observedAt": "2026-12-12T15:34:00Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     }
+    ],
+    "previousStatus": "stressed",
+    "reason": "Set by NESO system notices in force. Normal: no rule fired. 3 of 3 rules checked.",
+    "ruleId": "none",
+    "ruleText": "Theme status is the highest status of its indicators. Set by: NESO system notices in force.",
+    "rulesChecked": [
+     "elec.cmn.v1",
+     "elec.emn.v1",
+     "elec.demand_control.v1"
+    ],
+    "since": "2026-12-08T21:04:01Z",
+    "stale": false,
+    "status": "normal",
+    "triggeredByAlerts": []
+   },
+   "headline": {
+    "baseline": {
+     "method": "Same ISO week in the last 5 complete years (2021\u20132025): percentiles of all values.",
+     "p10": 23207.0,
+     "p25": 26430.75,
+     "p50": 32969.5,
+     "p75": 37790.0,
+     "p90": 40733.3,
+     "provisional": false,
+     "week": 50,
+     "years": "2021\u20132025"
+    },
+    "decimals": 0,
+    "fetchedAt": "2026-12-12T15:34:00Z",
+    "geography": "GB",
+    "history": true,
+    "id": "elec.demand.indo",
+    "kind": "value",
+    "label": "Demand",
+    "publishedAt": "2026-12-12T15:30:00Z",
+    "series": [
+     [
+      "2026-12-10T16:00:00Z",
+      38269.0
+     ],
+     [
+      "2026-12-10T16:30:00Z",
+      39064.0
+     ],
+     [
+      "2026-12-10T17:00:00Z",
+      39346.0
+     ],
+     [
+      "2026-12-10T17:30:00Z",
+      38736.0
+     ],
+     [
+      "2026-12-10T18:00:00Z",
+      38627.0
+     ],
+     [
+      "2026-12-10T18:30:00Z",
+      37965.0
+     ],
+     [
+      "2026-12-10T19:00:00Z",
+      37968.0
+     ],
+     [
+      "2026-12-10T19:30:00Z",
+      37062.0
+     ],
+     [
+      "2026-12-10T20:00:00Z",
+      35926.0
+     ],
+     [
+      "2026-12-10T20:30:00Z",
+      34990.0
+     ],
+     [
+      "2026-12-10T21:00:00Z",
+      33586.0
+     ],
+     [
+      "2026-12-10T21:30:00Z",
+      32267.0
+     ],
+     [
+      "2026-12-10T22:00:00Z",
+      31257.0
+     ],
+     [
+      "2026-12-10T22:30:00Z",
+      29609.0
+     ],
+     [
+      "2026-12-10T23:00:00Z",
+      28276.0
+     ],
+     [
+      "2026-12-10T23:30:00Z",
+      27353.0
+     ],
+     [
+      "2026-12-11T00:00:00Z",
+      28199.0
+     ],
+     [
+      "2026-12-11T00:30:00Z",
+      28547.0
+     ],
+     [
+      "2026-12-11T01:00:00Z",
+      27723.0
+     ],
+     [
+      "2026-12-11T01:30:00Z",
+      26906.0
+     ],
+     [
+      "2026-12-11T02:00:00Z",
+      26282.0
+     ],
+     [
+      "2026-12-11T02:30:00Z",
+      25801.0
+     ],
+     [
+      "2026-12-11T03:00:00Z",
+      25489.0
+     ],
+     [
+      "2026-12-11T03:30:00Z",
+      25170.0
+     ],
+     [
+      "2026-12-11T04:00:00Z",
+      24646.0
+     ],
+     [
+      "2026-12-11T04:30:00Z",
+      25037.0
+     ],
+     [
+      "2026-12-11T05:00:00Z",
+      25446.0
+     ],
+     [
+      "2026-12-11T05:30:00Z",
+      26179.0
+     ],
+     [
+      "2026-12-11T06:00:00Z",
+      28274.0
+     ],
+     [
+      "2026-12-11T06:30:00Z",
+      30486.0
+     ],
+     [
+      "2026-12-11T07:00:00Z",
+      33749.0
+     ],
+     [
+      "2026-12-11T07:30:00Z",
+      35410.0
+     ],
+     [
+      "2026-12-11T08:00:00Z",
+      37270.0
+     ],
+     [
+      "2026-12-11T08:30:00Z",
+      37391.0
+     ],
+     [
+      "2026-12-11T09:00:00Z",
+      38178.0
+     ],
+     [
+      "2026-12-11T09:30:00Z",
+      37682.0
+     ],
+     [
+      "2026-12-11T10:00:00Z",
+      36792.0
+     ],
+     [
+      "2026-12-11T10:30:00Z",
+      36465.0
+     ],
+     [
+      "2026-12-11T11:00:00Z",
+      36439.0
+     ],
+     [
+      "2026-12-11T11:30:00Z",
+      35852.0
+     ],
+     [
+      "2026-12-11T12:00:00Z",
+      35831.0
+     ],
+     [
+      "2026-12-11T12:30:00Z",
+      35696.0
+     ],
+     [
+      "2026-12-11T13:00:00Z",
+      36181.0
+     ],
+     [
+      "2026-12-11T13:30:00Z",
+      36326.0
+     ],
+     [
+      "2026-12-11T14:00:00Z",
+      36595.0
+     ],
+     [
+      "2026-12-11T14:30:00Z",
+      36860.0
+     ],
+     [
+      "2026-12-11T15:00:00Z",
+      38068.0
+     ],
+     [
+      "2026-12-11T15:30:00Z",
+      39167.0
+     ],
+     [
+      "2026-12-11T16:00:00Z",
+      40399.0
+     ],
+     [
+      "2026-12-11T16:30:00Z",
+      41237.0
+     ],
+     [
+      "2026-12-11T17:00:00Z",
+      41548.0
+     ],
+     [
+      "2026-12-11T17:30:00Z",
+      41159.0
+     ],
+     [
+      "2026-12-11T18:00:00Z",
+      41022.0
+     ],
+     [
+      "2026-12-11T18:30:00Z",
+      40164.0
+     ],
+     [
+      "2026-12-11T19:00:00Z",
+      39916.0
+     ],
+     [
+      "2026-12-11T19:30:00Z",
+      38756.0
+     ],
+     [
+      "2026-12-11T20:00:00Z",
+      37568.0
+     ],
+     [
+      "2026-12-11T20:30:00Z",
+      36266.0
+     ],
+     [
+      "2026-12-11T21:00:00Z",
+      35188.0
+     ],
+     [
+      "2026-12-11T21:30:00Z",
+      34411.0
+     ],
+     [
+      "2026-12-11T22:00:00Z",
+      32654.0
+     ],
+     [
+      "2026-12-11T22:30:00Z",
+      31473.0
+     ],
+     [
+      "2026-12-11T23:00:00Z",
+      29819.0
+     ],
+     [
+      "2026-12-11T23:30:00Z",
+      29311.0
+     ],
+     [
+      "2026-12-12T00:00:00Z",
+      30412.0
+     ],
+     [
+      "2026-12-12T00:30:00Z",
+      30732.0
+     ],
+     [
+      "2026-12-12T01:00:00Z",
+      30427.0
+     ],
+     [
+      "2026-12-12T01:30:00Z",
+      29969.0
+     ],
+     [
+      "2026-12-12T02:00:00Z",
+      29192.0
+     ],
+     [
+      "2026-12-12T02:30:00Z",
+      28724.0
+     ],
+     [
+      "2026-12-12T03:00:00Z",
+      28471.0
+     ],
+     [
+      "2026-12-12T03:30:00Z",
+      27230.0
+     ],
+     [
+      "2026-12-12T04:00:00Z",
+      26797.0
+     ],
+     [
+      "2026-12-12T04:30:00Z",
+      26683.0
+     ],
+     [
+      "2026-12-12T05:00:00Z",
+      25771.0
+     ],
+     [
+      "2026-12-12T05:30:00Z",
+      25455.0
+     ],
+     [
+      "2026-12-12T06:00:00Z",
+      26255.0
+     ],
+     [
+      "2026-12-12T06:30:00Z",
+      27068.0
+     ],
+     [
+      "2026-12-12T07:00:00Z",
+      28376.0
+     ],
+     [
+      "2026-12-12T07:30:00Z",
+      29534.0
+     ],
+     [
+      "2026-12-12T08:00:00Z",
+      31103.0
+     ],
+     [
+      "2026-12-12T08:30:00Z",
+      32002.0
+     ],
+     [
+      "2026-12-12T09:00:00Z",
+      33132.0
+     ],
+     [
+      "2026-12-12T09:30:00Z",
+      33442.0
+     ],
+     [
+      "2026-12-12T10:00:00Z",
+      33470.0
+     ],
+     [
+      "2026-12-12T10:30:00Z",
+      33023.0
+     ],
+     [
+      "2026-12-12T11:00:00Z",
+      33043.0
+     ],
+     [
+      "2026-12-12T11:30:00Z",
+      32985.0
+     ],
+     [
+      "2026-12-12T12:00:00Z",
+      33102.0
+     ],
+     [
+      "2026-12-12T12:30:00Z",
+      33090.0
+     ],
+     [
+      "2026-12-12T13:00:00Z",
+      32927.0
+     ],
+     [
+      "2026-12-12T13:30:00Z",
+      33424.0
+     ],
+     [
+      "2026-12-12T14:00:00Z",
+      33692.0
+     ],
+     [
+      "2026-12-12T14:30:00Z",
+      33740.0
+     ],
+     [
+      "2026-12-12T15:00:00Z",
+      34476.0
+     ]
+    ],
+    "source": {
+     "attribution": "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+     "id": "elexon.demand",
+     "licence": "Elexon BMRS data licence (open, attribution required)",
+     "official": true,
+     "publisher": "Elexon",
+     "url": "https://data.elexon.co.uk/bmrs/api/v1/demand/outturn?settlementDateFrom=2026-12-11&settlementDateTo=2026-12-12&format=json"
+    },
+    "sourceIds": [
+     "elexon"
+    ],
+    "stale": false,
+    "time": "2026-12-12T15:00:00Z",
+    "tooltip": "Initial national demand outturn (INDO). Excludes station load, pumping and exports.",
+    "unit": "MW",
+    "value": 34476.0
+   },
+   "icon": "power",
+   "id": "electricity",
+   "page": true,
+   "scope": "GB",
+   "sourceIds": [
+    "elexon",
+    "neso_cmn",
+    "carbon_intensity"
+   ],
+   "title": "Electricity"
+  },
+  {
+   "assessment": {
+    "confidenceNotes": [],
+    "indicator": "theme:gas",
+    "inputs": [
+     {
+      "name": "Active National Gas alerts matching (Gas Balancing Notification)",
+      "observedAt": "2026-12-12T15:34:00Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     },
+     {
+      "name": "Active National Gas alerts matching (Gas Deficit Warning)",
+      "observedAt": "2026-12-12T15:34:00Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     }
+    ],
+    "reason": "Set by National Gas notices in force. Normal: no rule fired. 2 of 2 rules checked.",
+    "ruleId": "none",
+    "ruleText": "Theme status is the highest status of its indicators. Set by: National Gas notices in force.",
+    "rulesChecked": [
+     "gas.gbn.v1",
+     "gas.gdw.v1"
+    ],
+    "since": "2026-12-07T20:31:00Z",
+    "stale": false,
+    "status": "normal",
+    "triggeredByAlerts": []
+   },
+   "headline": {
+    "decimals": 1,
+    "fetchedAt": "2026-12-12T15:34:00Z",
+    "geography": "GB",
+    "history": true,
+    "id": "gas.demand.total",
+    "kind": "value",
+    "label": "Demand now (rate)",
+    "series": [
+     [
+      "2026-12-10T15:46:00Z",
+      304.21
+     ],
+     [
+      "2026-12-10T15:58:00Z",
+      304.27
+     ],
+     [
+      "2026-12-10T16:10:00Z",
+      306.82
+     ],
+     [
+      "2026-12-10T16:22:00Z",
+      309.0
+     ],
+     [
+      "2026-12-10T16:46:00Z",
+      301.9
+     ],
+     [
+      "2026-12-10T16:58:00Z",
+      300.78
+     ],
+     [
+      "2026-12-10T17:10:00Z",
+      299.58
+     ],
+     [
+      "2026-12-10T17:22:00Z",
+      307.9
+     ],
+     [
+      "2026-12-10T17:46:00Z",
+      305.2
+     ],
+     [
+      "2026-12-10T17:58:00Z",
+      309.33
+     ],
+     [
+      "2026-12-10T18:10:00Z",
+      308.78
+     ],
+     [
+      "2026-12-10T18:22:00Z",
+      306.86
+     ],
+     [
+      "2026-12-10T18:46:00Z",
+      307.68
+     ],
+     [
+      "2026-12-10T18:58:00Z",
+      307.93
+     ],
+     [
+      "2026-12-10T19:10:00Z",
+      306.48
+     ],
+     [
+      "2026-12-10T19:22:00Z",
+      305.42
+     ],
+     [
+      "2026-12-10T19:46:00Z",
+      303.56
+     ],
+     [
+      "2026-12-10T19:58:00Z",
+      299.79
+     ],
+     [
+      "2026-12-10T20:10:00Z",
+      309.27
+     ],
+     [
+      "2026-12-10T20:22:00Z",
+      309.62
+     ],
+     [
+      "2026-12-10T20:46:00Z",
+      306.49
+     ],
+     [
+      "2026-12-10T20:58:00Z",
+      304.87
+     ],
+     [
+      "2026-12-10T21:10:00Z",
+      300.17
+     ],
+     [
+      "2026-12-10T21:22:00Z",
+      292.79
+     ],
+     [
+      "2026-12-10T21:46:00Z",
+      282.07
+     ],
+     [
+      "2026-12-10T21:58:00Z",
+      281.24
+     ],
+     [
+      "2026-12-10T22:10:00Z",
+      273.57
+     ],
+     [
+      "2026-12-10T22:22:00Z",
+      268.14
+     ],
+     [
+      "2026-12-10T22:46:00Z",
+      262.81
+     ],
+     [
+      "2026-12-10T22:58:00Z",
+      260.79
+     ],
+     [
+      "2026-12-10T23:10:00Z",
+      238.83
+     ],
+     [
+      "2026-12-10T23:22:00Z",
+      231.07
+     ],
+     [
+      "2026-12-10T23:46:00Z",
+      221.29
+     ],
+     [
+      "2026-12-10T23:58:00Z",
+      220.68
+     ],
+     [
+      "2026-12-11T00:10:00Z",
+      219.34
+     ],
+     [
+      "2026-12-11T00:22:00Z",
+      217.19
+     ],
+     [
+      "2026-12-11T00:46:00Z",
+      217.84
+     ],
+     [
+      "2026-12-11T00:58:00Z",
+      219.15
+     ],
+     [
+      "2026-12-11T01:10:00Z",
+      220.95
+     ],
+     [
+      "2026-12-11T01:22:00Z",
+      219.81
+     ],
+     [
+      "2026-12-11T01:46:00Z",
+      226.22
+     ],
+     [
+      "2026-12-11T01:58:00Z",
+      226.08
+     ],
+     [
+      "2026-12-11T02:10:00Z",
+      226.61
+     ],
+     [
+      "2026-12-11T02:22:00Z",
+      226.4
+     ],
+     [
+      "2026-12-11T02:46:00Z",
+      227.61
+     ],
+     [
+      "2026-12-11T02:58:00Z",
+      227.45
+     ],
+     [
+      "2026-12-11T03:10:00Z",
+      221.74
+     ],
+     [
+      "2026-12-11T03:22:00Z",
+      214.91
+     ],
+     [
+      "2026-12-11T03:46:00Z",
+      219.33
+     ],
+     [
+      "2026-12-11T03:58:00Z",
+      218.94
+     ],
+     [
+      "2026-12-11T04:10:00Z",
+      222.73
+     ],
+     [
+      "2026-12-11T04:22:00Z",
+      225.33
+     ],
+     [
+      "2026-12-11T04:46:00Z",
+      222.05
+     ],
+     [
+      "2026-12-11T04:58:00Z",
+      207.62
+     ],
+     [
+      "2026-12-11T05:10:00Z",
+      217.14
+     ],
+     [
+      "2026-12-11T05:22:00Z",
+      232.71
+     ],
+     [
+      "2026-12-11T05:46:00Z",
+      254.73
+     ],
+     [
+      "2026-12-11T05:58:00Z",
+      260.81
+     ],
+     [
+      "2026-12-11T06:10:00Z",
+      278.83
+     ],
+     [
+      "2026-12-11T06:22:00Z",
+      288.91
+     ],
+     [
+      "2026-12-11T06:46:00Z",
+      299.37
+     ],
+     [
+      "2026-12-11T06:58:00Z",
+      304.03
+     ],
+     [
+      "2026-12-11T07:10:00Z",
+      314.9
+     ],
+     [
+      "2026-12-11T07:22:00Z",
+      317.65
+     ],
+     [
+      "2026-12-11T07:46:00Z",
+      320.13
+     ],
+     [
+      "2026-12-11T07:58:00Z",
+      322.02
+     ],
+     [
+      "2026-12-11T08:10:00Z",
+      322.47
+     ],
+     [
+      "2026-12-11T08:22:00Z",
+      322.44
+     ],
+     [
+      "2026-12-11T08:46:00Z",
+      319.2
+     ],
+     [
+      "2026-12-11T08:58:00Z",
+      316.18
+     ],
+     [
+      "2026-12-11T09:10:00Z",
+      299.12
+     ],
+     [
+      "2026-12-11T09:22:00Z",
+      321.22
+     ],
+     [
+      "2026-12-11T09:46:00Z",
+      318.78
+     ],
+     [
+      "2026-12-11T09:58:00Z",
+      319.23
+     ],
+     [
+      "2026-12-11T10:10:00Z",
+      310.1
+     ],
+     [
+      "2026-12-11T10:22:00Z",
+      295.97
+     ],
+     [
+      "2026-12-11T10:46:00Z",
+      298.43
+     ],
+     [
+      "2026-12-11T10:58:00Z",
+      297.38
+     ],
+     [
+      "2026-12-11T11:10:00Z",
+      295.06
+     ],
+     [
+      "2026-12-11T11:22:00Z",
+      291.89
+     ],
+     [
+      "2026-12-11T11:46:00Z",
+      293.82
+     ],
+     [
+      "2026-12-11T11:58:00Z",
+      291.48
+     ],
+     [
+      "2026-12-11T12:10:00Z",
+      290.96
+     ],
+     [
+      "2026-12-11T12:22:00Z",
+      292.75
+     ],
+     [
+      "2026-12-11T12:46:00Z",
+      292.75
+     ],
+     [
+      "2026-12-11T12:58:00Z",
+      291.34
+     ],
+     [
+      "2026-12-11T13:10:00Z",
+      288.33
+     ],
+     [
+      "2026-12-11T13:22:00Z",
+      290.07
+     ],
+     [
+      "2026-12-11T13:46:00Z",
+      291.25
+     ],
+     [
+      "2026-12-11T13:58:00Z",
+      292.15
+     ],
+     [
+      "2026-12-11T14:10:00Z",
+      297.32
+     ],
+     [
+      "2026-12-11T14:22:00Z",
+      297.28
+     ],
+     [
+      "2026-12-11T14:46:00Z",
+      300.44
+     ],
+     [
+      "2026-12-11T14:58:00Z",
+      301.61
+     ],
+     [
+      "2026-12-11T15:10:00Z",
+      300.88
+     ],
+     [
+      "2026-12-11T15:22:00Z",
+      301.87
+     ],
+     [
+      "2026-12-11T15:46:00Z",
+      304.83
+     ],
+     [
+      "2026-12-11T15:58:00Z",
+      308.12
+     ],
+     [
+      "2026-12-11T16:10:00Z",
+      313.93
+     ],
+     [
+      "2026-12-11T16:22:00Z",
+      316.71
+     ],
+     [
+      "2026-12-11T16:46:00Z",
+      314.51
+     ],
+     [
+      "2026-12-11T16:58:00Z",
+      312.87
+     ],
+     [
+      "2026-12-11T17:10:00Z",
+      319.87
+     ],
+     [
+      "2026-12-11T17:22:00Z",
+      319.09
+     ],
+     [
+      "2026-12-11T17:46:00Z",
+      318.2
+     ],
+     [
+      "2026-12-11T17:58:00Z",
+      318.92
+     ],
+     [
+      "2026-12-11T18:10:00Z",
+      311.72
+     ],
+     [
+      "2026-12-11T18:22:00Z",
+      310.4
+     ],
+     [
+      "2026-12-11T18:46:00Z",
+      314.74
+     ],
+     [
+      "2026-12-11T18:58:00Z",
+      316.19
+     ],
+     [
+      "2026-12-11T19:10:00Z",
+      317.58
+     ],
+     [
+      "2026-12-11T19:22:00Z",
+      317.38
+     ],
+     [
+      "2026-12-11T19:46:00Z",
+      314.19
+     ],
+     [
+      "2026-12-11T19:58:00Z",
+      312.4
+     ],
+     [
+      "2026-12-11T20:10:00Z",
+      329.78
+     ],
+     [
+      "2026-12-11T20:22:00Z",
+      327.63
+     ],
+     [
+      "2026-12-11T20:46:00Z",
+      327.66
+     ],
+     [
+      "2026-12-11T20:58:00Z",
+      326.76
+     ],
+     [
+      "2026-12-11T21:10:00Z",
+      322.86
+     ],
+     [
+      "2026-12-11T21:22:00Z",
+      316.38
+     ],
+     [
+      "2026-12-11T21:46:00Z",
+      316.66
+     ],
+     [
+      "2026-12-11T21:58:00Z",
+      314.68
+     ],
+     [
+      "2026-12-11T22:10:00Z",
+      304.51
+     ],
+     [
+      "2026-12-11T22:22:00Z",
+      297.76
+     ],
+     [
+      "2026-12-11T22:46:00Z",
+      292.46
+     ],
+     [
+      "2026-12-11T22:58:00Z",
+      291.93
+     ],
+     [
+      "2026-12-11T23:10:00Z",
+      274.88
+     ],
+     [
+      "2026-12-11T23:22:00Z",
+      269.08
+     ],
+     [
+      "2026-12-11T23:46:00Z",
+      266.71
+     ],
+     [
+      "2026-12-11T23:58:00Z",
+      269.03
+     ],
+     [
+      "2026-12-12T00:10:00Z",
+      270.11
+     ],
+     [
+      "2026-12-12T00:22:00Z",
+      270.67
+     ],
+     [
+      "2026-12-12T00:46:00Z",
+      264.21
+     ],
+     [
+      "2026-12-12T00:58:00Z",
+      264.08
+     ],
+     [
+      "2026-12-12T01:10:00Z",
+      262.6
+     ],
+     [
+      "2026-12-12T01:22:00Z",
+      263.48
+     ],
+     [
+      "2026-12-12T01:46:00Z",
+      265.24
+     ],
+     [
+      "2026-12-12T01:58:00Z",
+      266.01
+     ],
+     [
+      "2026-12-12T02:10:00Z",
+      264.38
+     ],
+     [
+      "2026-12-12T02:22:00Z",
+      264.93
+     ],
+     [
+      "2026-12-12T02:46:00Z",
+      265.13
+     ],
+     [
+      "2026-12-12T02:58:00Z",
+      265.12
+     ],
+     [
+      "2026-12-12T03:10:00Z",
+      267.3
+     ],
+     [
+      "2026-12-12T03:22:00Z",
+      267.98
+     ],
+     [
+      "2026-12-12T03:46:00Z",
+      271.1
+     ],
+     [
+      "2026-12-12T03:58:00Z",
+      270.49
+     ],
+     [
+      "2026-12-12T04:10:00Z",
+      271.19
+     ],
+     [
+      "2026-12-12T04:22:00Z",
+      271.06
+     ],
+     [
+      "2026-12-12T04:46:00Z",
+      274.36
+     ],
+     [
+      "2026-12-12T04:58:00Z",
+      274.84
+     ],
+     [
+      "2026-12-12T05:10:00Z",
+      258.46
+     ],
+     [
+      "2026-12-12T05:22:00Z",
+      261.12
+     ],
+     [
+      "2026-12-12T05:46:00Z",
+      260.96
+     ],
+     [
+      "2026-12-12T05:58:00Z",
+      259.9
+     ],
+     [
+      "2026-12-12T06:10:00Z",
+      269.34
+     ],
+     [
+      "2026-12-12T06:22:00Z",
+      273.98
+     ],
+     [
+      "2026-12-12T06:46:00Z",
+      279.71
+     ],
+     [
+      "2026-12-12T06:58:00Z",
+      279.32
+     ],
+     [
+      "2026-12-12T07:10:00Z",
+      286.54
+     ],
+     [
+      "2026-12-12T07:22:00Z",
+      289.58
+     ],
+     [
+      "2026-12-12T07:46:00Z",
+      295.3
+     ],
+     [
+      "2026-12-12T07:58:00Z",
+      297.77
+     ],
+     [
+      "2026-12-12T08:10:00Z",
+      302.61
+     ],
+     [
+      "2026-12-12T08:22:00Z",
+      304.52
+     ],
+     [
+      "2026-12-12T08:46:00Z",
+      304.09
+     ],
+     [
+      "2026-12-12T08:58:00Z",
+      305.74
+     ],
+     [
+      "2026-12-12T09:10:00Z",
+      304.74
+     ],
+     [
+      "2026-12-12T09:22:00Z",
+      300.96
+     ],
+     [
+      "2026-12-12T09:46:00Z",
+      301.34
+     ],
+     [
+      "2026-12-12T09:58:00Z",
+      299.67
+     ],
+     [
+      "2026-12-12T10:10:00Z",
+      289.23
+     ],
+     [
+      "2026-12-12T10:22:00Z",
+      285.82
+     ],
+     [
+      "2026-12-12T10:46:00Z",
+      284.6
+     ],
+     [
+      "2026-12-12T10:58:00Z",
+      284.04
+     ],
+     [
+      "2026-12-12T11:10:00Z",
+      285.9
+     ],
+     [
+      "2026-12-12T11:22:00Z",
+      283.93
+     ],
+     [
+      "2026-12-12T11:46:00Z",
+      284.2
+     ],
+     [
+      "2026-12-12T11:58:00Z",
+      284.51
+     ],
+     [
+      "2026-12-12T12:10:00Z",
+      290.2
+     ],
+     [
+      "2026-12-12T12:22:00Z",
+      291.14
+     ],
+     [
+      "2026-12-12T12:46:00Z",
+      296.13
+     ],
+     [
+      "2026-12-12T12:58:00Z",
+      298.7
+     ],
+     [
+      "2026-12-12T13:10:00Z",
+      300.11
+     ],
+     [
+      "2026-12-12T13:22:00Z",
+      300.78
+     ],
+     [
+      "2026-12-12T13:46:00Z",
+      300.21
+     ],
+     [
+      "2026-12-12T13:58:00Z",
+      305.61
+     ],
+     [
+      "2026-12-12T14:10:00Z",
+      310.2
+     ],
+     [
+      "2026-12-12T14:22:00Z",
+      309.9
+     ],
+     [
+      "2026-12-12T14:46:00Z",
+      311.5
+     ],
+     [
+      "2026-12-12T14:58:00Z",
+      310.66
+     ],
+     [
+      "2026-12-12T15:10:00Z",
+      312.6
+     ],
+     [
+      "2026-12-12T15:22:00Z",
+      314.14
+     ]
+    ],
+    "source": {
+     "attribution": "Contains data from National Gas Transmission Data Portal",
+     "id": "national_gas.flows",
+     "licence": "National Gas Transmission data portal terms (open, attribution)",
+     "official": true,
+     "publisher": "National Gas Transmission",
+     "url": "https://data.nationalgas.com/api/latest-gas-flows-download"
+    },
+    "sourceIds": [
+     "national_gas"
+    ],
+    "stale": false,
+    "time": "2026-12-12T15:22:00Z",
+    "tooltip": "Instantaneous NTS demand flow, in million cubic metres per day.",
+    "unit": "mcm/d",
+    "value": 314.14
+   },
+   "icon": "fuel",
+   "id": "gas",
+   "page": true,
+   "scope": "GB",
+   "sourceIds": [
+    "national_gas"
+   ],
+   "title": "Gas"
+  },
+  {
+   "assessment": {
+    "confidenceNotes": [],
+    "indicator": "theme:water",
+    "inputs": [
+     {
+      "name": "Active Environment Agency alerts matching (Flood warning, Severe flood warning)",
+      "observedAt": "2026-12-12T15:34:00Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     },
+     {
+      "name": "Active Environment Agency alerts matching (Severe flood warning)",
+      "observedAt": "2026-12-12T15:34:00Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     },
+     {
+      "name": "Active Environment Agency alerts matching (Severe flood warning)",
+      "observedAt": "2026-12-12T15:34:00Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     }
+    ],
+    "reason": "Set by EA flood warnings in force. Normal: no rule fired. 3 of 3 rules checked.",
+    "ruleId": "none",
+    "ruleText": "Theme status is the highest status of its indicators. Set by: EA flood warnings in force.",
+    "rulesChecked": [
+     "flood.warning.v1",
+     "flood.severe.v1",
+     "flood.severe_many.v1"
+    ],
+    "since": "2026-12-07T20:31:00Z",
+    "stale": false,
+    "status": "normal",
+    "triggeredByAlerts": []
+   },
+   "headline": {
+    "decimals": 0,
+    "fetchedAt": "2026-12-12T15:34:00Z",
+    "geography": "England",
+    "history": true,
+    "id": "flood.count.warning",
+    "kind": "value",
+    "label": "Flood warnings",
+    "series": [
+     [
+      "2026-12-07T20:31:00Z",
+      0.0
+     ],
+     [
+      "2026-12-07T22:28:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T06:51:43Z",
+      0.0
+     ],
+     [
+      "2026-12-08T09:16:57Z",
+      0.0
+     ],
+     [
+      "2026-12-08T09:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T09:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T10:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T10:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T10:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T10:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T11:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T11:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T11:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T11:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T12:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T12:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T12:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T12:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T13:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T13:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T13:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T13:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T14:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T14:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T14:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T14:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T15:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T15:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T15:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T15:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T16:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T16:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T16:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T16:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T17:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T17:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T17:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T17:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T18:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T18:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T18:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T18:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T19:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T19:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T19:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T19:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T20:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T20:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T20:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T20:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T21:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T21:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T21:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T21:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T22:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T22:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T22:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T22:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T23:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T23:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-08T23:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-08T23:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T00:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T00:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T00:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T01:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T01:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T01:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T01:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T02:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T02:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T02:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T02:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T03:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T03:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T03:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T03:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T04:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T04:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T04:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T04:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T05:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T05:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T05:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T05:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T06:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T06:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T06:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T06:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T07:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T07:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T07:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T07:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T08:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T08:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T08:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T08:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T09:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T09:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T09:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T09:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T10:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T10:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T10:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T10:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T11:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T11:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T11:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T11:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T12:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T12:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T12:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T12:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T13:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T13:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T13:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T13:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T14:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T14:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T14:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T14:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T15:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T15:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T15:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T15:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T16:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T16:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T16:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T16:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T17:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T17:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T17:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T17:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T18:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T18:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T18:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T18:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T19:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T19:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T19:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T19:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T20:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T20:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T20:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T20:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T21:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T21:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T21:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T21:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T22:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T22:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T22:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T22:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T23:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-09T23:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T23:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-09T23:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T00:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T00:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T00:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T01:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T01:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T01:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T01:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T02:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T02:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T02:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T02:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T03:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T03:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T03:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T03:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T04:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T04:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T04:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T04:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T05:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T05:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T05:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T05:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T06:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T06:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T06:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T06:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T07:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T07:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T07:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T07:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T08:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T08:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T08:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T08:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T09:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T09:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T09:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T09:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T10:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T10:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T10:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T10:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T11:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T11:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T11:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T11:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T12:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T12:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T12:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T12:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T13:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T13:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T13:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T13:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T14:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T14:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T14:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T14:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T15:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T15:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T15:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T15:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T16:04:13Z",
+      0.0
+     ],
+     [
+      "2026-12-10T16:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T16:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T16:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T17:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T17:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T17:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T17:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T18:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T18:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T18:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T19:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T19:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T19:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T19:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T20:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T20:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T20:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T20:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T21:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T21:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T21:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T22:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T22:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T22:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T22:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T23:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T23:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-10T23:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T23:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T00:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T00:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T00:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T01:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T01:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T01:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T01:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T02:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T02:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T02:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T02:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T03:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T03:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T03:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T03:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T04:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T04:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T04:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T04:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T05:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T05:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T05:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T05:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T06:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T06:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T06:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T06:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T07:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T07:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T07:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T07:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T08:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T08:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T08:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T08:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T09:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T09:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T09:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T09:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T10:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T10:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T10:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T10:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T11:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T11:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T11:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T11:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T12:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T12:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T12:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T12:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T13:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T13:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T13:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T13:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T14:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T14:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T14:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T14:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T15:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T15:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T15:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T15:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T16:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T16:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T16:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T16:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T17:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T17:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T17:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T17:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T18:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T18:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T18:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T18:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T19:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T19:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T19:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T20:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T20:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T20:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T20:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T21:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T21:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T21:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T21:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T22:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T22:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T22:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T22:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T23:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T23:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T23:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T23:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T00:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T00:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T00:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T00:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T01:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T01:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T01:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T01:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T02:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T02:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T02:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T02:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T03:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T03:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T03:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T03:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T04:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T04:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T04:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T04:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T05:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T05:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T05:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T05:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T06:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T06:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T06:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T06:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T07:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T07:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T07:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T07:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T08:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T08:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T08:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T08:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T09:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T09:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T09:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T09:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T10:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T10:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T10:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T10:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T11:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T11:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T11:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T11:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T12:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T12:19:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T12:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T12:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T13:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T13:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T13:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T13:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T14:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T14:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T14:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T14:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T15:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T15:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T15:34:00Z",
+      0.0
+     ]
+    ],
+    "source": {
+     "attribution": "This uses Environment Agency flood and river level data from the real-time data API (Beta)",
+     "id": "ea_flood",
+     "licence": "Open Government Licence v3.0",
+     "official": true,
+     "publisher": "Environment Agency",
+     "url": "https://environment.data.gov.uk/flood-monitoring/id/floods"
+    },
+    "sourceIds": [
+     "ea_flood"
+    ],
+    "stale": false,
+    "time": "2026-12-12T15:34:00Z",
+    "unit": "count",
+    "value": 0.0
+   },
+   "icon": "flood",
+   "id": "water",
+   "page": true,
+   "scope": "England (floods)",
+   "sourceIds": [
+    "ea_flood"
+   ],
+   "title": "Water and floods"
+  },
+  {
+   "assessment": {
+    "confidenceNotes": [],
+    "indicator": "theme:weather",
+    "inputs": [
+     {
+      "fetchedAt": "2026-12-12T15:19:01Z",
+      "name": "UKHSA: Cold-health alert",
+      "observedAt": "2026-12-09T11:59:11Z",
+      "source": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+      "unit": "issuer level",
+      "value": "Yellow"
+     },
+     {
+      "fetchedAt": "2026-12-12T15:19:01Z",
+      "name": "UKHSA: Cold-health alert",
+      "observedAt": "2026-12-09T11:59:11Z",
+      "source": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+      "unit": "issuer level",
+      "value": "Yellow"
+     },
+     {
+      "fetchedAt": "2026-12-12T15:19:01Z",
+      "name": "UKHSA: Cold-health alert",
+      "observedAt": "2026-12-09T11:59:11Z",
+      "source": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+      "unit": "issuer level",
+      "value": "Yellow"
+     }
+    ],
+    "previousStatus": "normal",
+    "reason": "Set by UKHSA weather-health alerts in force. Watch: 3 UKHSA alerts matching (Yellow) in force (rule health.wha.yellow v1).",
+    "ruleId": "health.wha.yellow.v1",
+    "ruleText": "Theme status is the highest status of its indicators. Set by: UKHSA weather-health alerts in force.",
+    "rulesChecked": [
+     "weather.yellow.v1",
+     "weather.amber.v1",
+     "weather.red.v1",
+     "health.wha.yellow.v1",
+     "health.wha.amber.v1",
+     "health.wha.red.v1"
+    ],
+    "since": "2026-12-09T12:19:00Z",
+    "stale": false,
+    "status": "watch",
+    "threshold": "1 or more in force",
+    "triggeredByAlerts": [
+     "ukhsa.cold.E12000001",
+     "ukhsa.cold.E12000002",
+     "ukhsa.cold.E12000003"
+    ]
+   },
+   "headline": {
+    "alertIds": [],
+    "assessment": {
+     "confidenceNotes": [],
+     "indicator": "weather.warnings",
+     "inputs": [
+      {
+       "name": "Active Met Office alerts matching (Yellow)",
+       "observedAt": "2026-12-12T15:34:00Z",
+       "source": "official alerts in force",
+       "unit": "count",
+       "value": 0.0
+      },
+      {
+       "name": "Active Met Office alerts matching (Amber)",
+       "observedAt": "2026-12-12T15:34:00Z",
+       "source": "official alerts in force",
+       "unit": "count",
+       "value": 0.0
+      },
+      {
+       "name": "Active Met Office alerts matching (Red)",
+       "observedAt": "2026-12-12T15:34:00Z",
+       "source": "official alerts in force",
+       "unit": "count",
+       "value": 0.0
+      }
+     ],
+     "previousStatus": "watch",
+     "reason": "Normal: no rule fired. 3 of 3 rules checked.",
+     "ruleId": "none",
+     "ruleText": "No rule fired. [weather.yellow v1] Watch when any Met Office yellow warning is in force in GB. [weather.amber v1] Stressed when any Met Office amber warning is in force in GB. [weather.red v1] Critical when any Met Office red warning is in force in GB.",
+     "rulesChecked": [
+      "weather.yellow.v1",
+      "weather.amber.v1",
+      "weather.red.v1"
+     ],
+     "since": "2026-12-12T10:04:00Z",
+     "stale": false,
+     "status": "normal",
+     "triggeredByAlerts": []
+    },
+    "decimals": 0,
+    "fetchedAt": "2026-12-12T15:34:00Z",
+    "id": "weather.warnings",
+    "kind": "alerts",
+    "label": "Met Office Weather Warnings in force",
+    "sourceIds": [
+     "met_office_warnings"
+    ],
+    "stale": false,
+    "unit": "in force",
+    "value": 0
+   },
+   "icon": "wind",
+   "id": "weather",
+   "page": true,
+   "scope": "GB",
+   "sourceIds": [
+    "met_office_warnings",
+    "ukhsa_weather_health"
+   ],
+   "title": "Weather"
+  },
+  {
+   "assessment": {
+    "confidenceNotes": [
+     "Rule rail.disrupted.p75.v1 not checked: no baseline yet. A baseline needs 3 or more years of history. Collection started 2026-12-07.",
+     "Rule rail.disrupted.p90.v1 not checked: no baseline yet. A baseline needs 3 or more years of history. Collection started 2026-12-07.",
+     "Uses third-party data (not from the responsible body)."
+    ],
+    "indicator": "theme:rail",
+    "inputs": [
+     {
+      "fetchedAt": "2026-12-12T15:34:00Z",
+      "name": "Operators with services suspended",
+      "observedAt": "2026-12-12T15:34:00Z",
+      "source": "https://api.tfl.gov.uk/line/mode/national-rail/status",
+      "unit": "%",
+      "value": 0.0
+     }
+    ],
+    "reason": "Set by Operators with services suspended. Normal: no rule fired. 1 of 1 rules checked.",
+    "ruleId": "none",
+    "ruleText": "Theme status is the highest status of its indicators. Set by: Operators with services suspended.",
+    "rulesChecked": [
+     "rail.disrupted.p75.v1",
+     "rail.disrupted.p90.v1",
+     "rail.suspension.v1"
+    ],
+    "since": "2026-12-07T20:31:00Z",
+    "stale": false,
+    "status": "normal",
+    "triggeredByAlerts": []
+   },
+   "headline": {
+    "assessment": {
+     "confidenceNotes": [
+      "Rule rail.disrupted.p75.v1 not checked: no baseline yet. A baseline needs 3 or more years of history. Collection started 2026-12-07.",
+      "Rule rail.disrupted.p90.v1 not checked: no baseline yet. A baseline needs 3 or more years of history. Collection started 2026-12-07.",
+      "Uses third-party data (not from the responsible body)."
+     ],
+     "indicator": "rail.operators.disrupted",
+     "inputs": [
+      {
+       "fetchedAt": "2026-12-12T15:34:00Z",
+       "name": "Operators not at good service",
+       "observedAt": "2026-12-12T15:34:00Z",
+       "source": "https://api.tfl.gov.uk/line/mode/national-rail/status",
+       "unit": "operators",
+       "value": 6.0
+      },
+      {
+       "fetchedAt": "2026-12-12T15:34:00Z",
+       "name": "Operators not at good service",
+       "observedAt": "2026-12-12T15:34:00Z",
+       "source": "https://api.tfl.gov.uk/line/mode/national-rail/status",
+       "unit": "operators",
+       "value": 6.0
+      }
+     ],
+     "reason": "Unknown: no rule could be checked.",
+     "ruleId": "none",
+     "ruleText": "No rule fired. [rail.disrupted.p75 v1] Watch when the number of disrupted operators is above the 75th percentile for this week of the year. [rail.disrupted.p90 v1] Stressed when the number of disrupted operators is above the 90th percentile for this week of the year.",
+     "rulesChecked": [
+      "rail.disrupted.p75.v1",
+      "rail.disrupted.p90.v1"
+     ],
+     "since": "2026-12-07T20:31:00Z",
+     "stale": false,
+     "status": "unknown",
+     "triggeredByAlerts": []
+    },
+    "decimals": 0,
+    "fetchedAt": "2026-12-12T15:34:00Z",
+    "geography": "GB",
+    "history": true,
+    "id": "rail.operators.disrupted",
+    "kind": "value",
+    "label": "Operators not at good service",
+    "series": [
+     [
+      "2026-12-07T20:31:00Z",
+      9.0
+     ],
+     [
+      "2026-12-07T22:28:00Z",
+      6.0
+     ],
+     [
+      "2026-12-08T06:51:43Z",
+      6.0
+     ],
+     [
+      "2026-12-08T09:16:57Z",
+      7.0
+     ],
+     [
+      "2026-12-08T09:34:01Z",
+      7.0
+     ],
+     [
+      "2026-12-08T09:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-08T10:04:00Z",
+      7.0
+     ],
+     [
+      "2026-12-08T10:19:01Z",
+      8.0
+     ],
+     [
+      "2026-12-08T10:34:00Z",
+      10.0
+     ],
+     [
+      "2026-12-08T10:49:00Z",
+      9.0
+     ],
+     [
+      "2026-12-08T11:04:00Z",
+      8.0
+     ],
+     [
+      "2026-12-08T11:19:00Z",
+      8.0
+     ],
+     [
+      "2026-12-08T11:34:01Z",
+      8.0
+     ],
+     [
+      "2026-12-08T11:49:00Z",
+      8.0
+     ],
+     [
+      "2026-12-08T12:04:01Z",
+      8.0
+     ],
+     [
+      "2026-12-08T12:19:01Z",
+      8.0
+     ],
+     [
+      "2026-12-08T12:34:00Z",
+      8.0
+     ],
+     [
+      "2026-12-08T12:49:01Z",
+      5.0
+     ],
+     [
+      "2026-12-08T13:04:01Z",
+      4.0
+     ],
+     [
+      "2026-12-08T13:19:00Z",
+      3.0
+     ],
+     [
+      "2026-12-08T13:34:00Z",
+      3.0
+     ],
+     [
+      "2026-12-08T13:49:00Z",
+      3.0
+     ],
+     [
+      "2026-12-08T14:04:00Z",
+      4.0
+     ],
+     [
+      "2026-12-08T14:19:01Z",
+      4.0
+     ],
+     [
+      "2026-12-08T14:34:00Z",
+      2.0
+     ],
+     [
+      "2026-12-08T14:49:01Z",
+      2.0
+     ],
+     [
+      "2026-12-08T15:04:01Z",
+      2.0
+     ],
+     [
+      "2026-12-08T15:19:01Z",
+      2.0
+     ],
+     [
+      "2026-12-08T15:34:01Z",
+      2.0
+     ],
+     [
+      "2026-12-08T15:49:01Z",
+      2.0
+     ],
+     [
+      "2026-12-08T16:04:01Z",
+      2.0
+     ],
+     [
+      "2026-12-08T16:19:01Z",
+      2.0
+     ],
+     [
+      "2026-12-08T16:34:00Z",
+      2.0
+     ],
+     [
+      "2026-12-08T16:49:01Z",
+      2.0
+     ],
+     [
+      "2026-12-08T17:04:00Z",
+      2.0
+     ],
+     [
+      "2026-12-08T17:19:00Z",
+      4.0
+     ],
+     [
+      "2026-12-08T17:34:00Z",
+      4.0
+     ],
+     [
+      "2026-12-08T17:49:01Z",
+      4.0
+     ],
+     [
+      "2026-12-08T18:04:00Z",
+      4.0
+     ],
+     [
+      "2026-12-08T18:19:01Z",
+      4.0
+     ],
+     [
+      "2026-12-08T18:34:01Z",
+      4.0
+     ],
+     [
+      "2026-12-08T18:49:00Z",
+      4.0
+     ],
+     [
+      "2026-12-08T19:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-08T19:19:01Z",
+      5.0
+     ],
+     [
+      "2026-12-08T19:34:01Z",
+      5.0
+     ],
+     [
+      "2026-12-08T19:49:01Z",
+      4.0
+     ],
+     [
+      "2026-12-08T20:04:01Z",
+      3.0
+     ],
+     [
+      "2026-12-08T20:19:01Z",
+      3.0
+     ],
+     [
+      "2026-12-08T20:34:00Z",
+      5.0
+     ],
+     [
+      "2026-12-08T20:49:01Z",
+      5.0
+     ],
+     [
+      "2026-12-08T21:04:01Z",
+      4.0
+     ],
+     [
+      "2026-12-08T21:19:00Z",
+      4.0
+     ],
+     [
+      "2026-12-08T21:34:01Z",
+      7.0
+     ],
+     [
+      "2026-12-08T21:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-08T22:04:00Z",
+      7.0
+     ],
+     [
+      "2026-12-08T22:19:00Z",
+      7.0
+     ],
+     [
+      "2026-12-08T22:34:01Z",
+      8.0
+     ],
+     [
+      "2026-12-08T22:49:01Z",
+      6.0
+     ],
+     [
+      "2026-12-08T23:04:00Z",
+      5.0
+     ],
+     [
+      "2026-12-08T23:19:00Z",
+      5.0
+     ],
+     [
+      "2026-12-08T23:34:01Z",
+      5.0
+     ],
+     [
+      "2026-12-08T23:49:01Z",
+      2.0
+     ],
+     [
+      "2026-12-09T00:04:01Z",
+      2.0
+     ],
+     [
+      "2026-12-09T00:19:01Z",
+      2.0
+     ],
+     [
+      "2026-12-09T00:34:01Z",
+      4.0
+     ],
+     [
+      "2026-12-09T00:49:00Z",
+      4.0
+     ],
+     [
+      "2026-12-09T01:04:01Z",
+      4.0
+     ],
+     [
+      "2026-12-09T01:19:00Z",
+      1.0
+     ],
+     [
+      "2026-12-09T01:34:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T01:49:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T02:04:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T02:19:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T02:34:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T02:49:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T03:04:00Z",
+      1.0
+     ],
+     [
+      "2026-12-09T03:19:00Z",
+      1.0
+     ],
+     [
+      "2026-12-09T03:34:00Z",
+      1.0
+     ],
+     [
+      "2026-12-09T03:49:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T04:04:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T04:19:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T04:34:00Z",
+      1.0
+     ],
+     [
+      "2026-12-09T04:49:01Z",
+      1.0
+     ],
+     [
+      "2026-12-09T05:04:01Z",
+      3.0
+     ],
+     [
+      "2026-12-09T05:19:00Z",
+      3.0
+     ],
+     [
+      "2026-12-09T05:34:00Z",
+      3.0
+     ],
+     [
+      "2026-12-09T05:49:01Z",
+      3.0
+     ],
+     [
+      "2026-12-09T06:04:01Z",
+      3.0
+     ],
+     [
+      "2026-12-09T06:19:01Z",
+      4.0
+     ],
+     [
+      "2026-12-09T06:34:00Z",
+      4.0
+     ],
+     [
+      "2026-12-09T06:49:01Z",
+      4.0
+     ],
+     [
+      "2026-12-09T07:04:01Z",
+      4.0
+     ],
+     [
+      "2026-12-09T07:19:00Z",
+      4.0
+     ],
+     [
+      "2026-12-09T07:34:01Z",
+      4.0
+     ],
+     [
+      "2026-12-09T07:49:01Z",
+      4.0
+     ],
+     [
+      "2026-12-09T08:04:00Z",
+      4.0
+     ],
+     [
+      "2026-12-09T08:19:00Z",
+      5.0
+     ],
+     [
+      "2026-12-09T08:34:00Z",
+      5.0
+     ],
+     [
+      "2026-12-09T08:49:01Z",
+      5.0
+     ],
+     [
+      "2026-12-09T09:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-09T09:19:01Z",
+      5.0
+     ],
+     [
+      "2026-12-09T09:34:01Z",
+      5.0
+     ],
+     [
+      "2026-12-09T09:49:00Z",
+      5.0
+     ],
+     [
+      "2026-12-09T10:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-09T10:19:01Z",
+      5.0
+     ],
+     [
+      "2026-12-09T10:34:01Z",
+      5.0
+     ],
+     [
+      "2026-12-09T10:49:00Z",
+      5.0
+     ],
+     [
+      "2026-12-09T11:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-09T11:19:00Z",
+      5.0
+     ],
+     [
+      "2026-12-09T11:34:01Z",
+      6.0
+     ],
+     [
+      "2026-12-09T11:49:00Z",
+      6.0
+     ],
+     [
+      "2026-12-09T12:04:01Z",
+      7.0
+     ],
+     [
+      "2026-12-09T12:19:00Z",
+      7.0
+     ],
+     [
+      "2026-12-09T12:34:01Z",
+      7.0
+     ],
+     [
+      "2026-12-09T12:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-09T13:04:01Z",
+      8.0
+     ],
+     [
+      "2026-12-09T13:19:01Z",
+      8.0
+     ],
+     [
+      "2026-12-09T13:34:00Z",
+      9.0
+     ],
+     [
+      "2026-12-09T13:49:01Z",
+      10.0
+     ],
+     [
+      "2026-12-09T14:04:01Z",
+      12.0
+     ],
+     [
+      "2026-12-09T14:19:01Z",
+      11.0
+     ],
+     [
+      "2026-12-09T14:34:00Z",
+      11.0
+     ],
+     [
+      "2026-12-09T14:49:00Z",
+      11.0
+     ],
+     [
+      "2026-12-09T15:04:01Z",
+      11.0
+     ],
+     [
+      "2026-12-09T15:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T15:34:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T15:49:00Z",
+      9.0
+     ],
+     [
+      "2026-12-09T16:04:00Z",
+      9.0
+     ],
+     [
+      "2026-12-09T16:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T16:34:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T16:49:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T17:04:00Z",
+      8.0
+     ],
+     [
+      "2026-12-09T17:19:01Z",
+      8.0
+     ],
+     [
+      "2026-12-09T17:34:00Z",
+      8.0
+     ],
+     [
+      "2026-12-09T17:49:01Z",
+      6.0
+     ],
+     [
+      "2026-12-09T18:04:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T18:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T18:34:00Z",
+      9.0
+     ],
+     [
+      "2026-12-09T18:49:01Z",
+      7.0
+     ],
+     [
+      "2026-12-09T19:04:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T19:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T19:34:01Z",
+      10.0
+     ],
+     [
+      "2026-12-09T19:49:00Z",
+      10.0
+     ],
+     [
+      "2026-12-09T20:04:01Z",
+      9.0
+     ],
+     [
+      "2026-12-09T20:19:01Z",
+      10.0
+     ],
+     [
+      "2026-12-09T20:34:00Z",
+      12.0
+     ],
+     [
+      "2026-12-09T20:49:01Z",
+      12.0
+     ],
+     [
+      "2026-12-09T21:04:01Z",
+      12.0
+     ],
+     [
+      "2026-12-09T21:19:00Z",
+      12.0
+     ],
+     [
+      "2026-12-09T21:34:01Z",
+      12.0
+     ],
+     [
+      "2026-12-09T21:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-09T22:04:00Z",
+      7.0
+     ],
+     [
+      "2026-12-09T22:19:01Z",
+      7.0
+     ],
+     [
+      "2026-12-09T22:34:01Z",
+      7.0
+     ],
+     [
+      "2026-12-09T22:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-09T23:04:01Z",
+      6.0
+     ],
+     [
+      "2026-12-09T23:19:00Z",
+      5.0
+     ],
+     [
+      "2026-12-09T23:34:00Z",
+      5.0
+     ],
+     [
+      "2026-12-09T23:49:00Z",
+      5.0
+     ],
+     [
+      "2026-12-10T00:04:00Z",
+      4.0
+     ],
+     [
+      "2026-12-10T00:19:00Z",
+      3.0
+     ],
+     [
+      "2026-12-10T00:34:00Z",
+      2.0
+     ],
+     [
+      "2026-12-10T00:49:00Z",
+      4.0
+     ],
+     [
+      "2026-12-10T01:04:01Z",
+      4.0
+     ],
+     [
+      "2026-12-10T01:19:00Z",
+      4.0
+     ],
+     [
+      "2026-12-10T01:34:01Z",
+      6.0
+     ],
+     [
+      "2026-12-10T01:49:00Z",
+      4.0
+     ],
+     [
+      "2026-12-10T02:04:00Z",
+      4.0
+     ],
+     [
+      "2026-12-10T02:19:01Z",
+      2.0
+     ],
+     [
+      "2026-12-10T02:34:01Z",
+      2.0
+     ],
+     [
+      "2026-12-10T02:49:00Z",
+      2.0
+     ],
+     [
+      "2026-12-10T03:04:00Z",
+      2.0
+     ],
+     [
+      "2026-12-10T03:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-10T03:34:00Z",
+      2.0
+     ],
+     [
+      "2026-12-10T03:49:01Z",
+      2.0
+     ],
+     [
+      "2026-12-10T04:04:01Z",
+      2.0
+     ],
+     [
+      "2026-12-10T04:19:01Z",
+      2.0
+     ],
+     [
+      "2026-12-10T04:34:01Z",
+      2.0
+     ],
+     [
+      "2026-12-10T04:49:00Z",
+      2.0
+     ],
+     [
+      "2026-12-10T05:04:00Z",
+      2.0
+     ],
+     [
+      "2026-12-10T05:19:01Z",
+      2.0
+     ],
+     [
+      "2026-12-10T05:34:01Z",
+      3.0
+     ],
+     [
+      "2026-12-10T05:49:01Z",
+      3.0
+     ],
+     [
+      "2026-12-10T06:04:00Z",
+      3.0
+     ],
+     [
+      "2026-12-10T06:19:00Z",
+      5.0
+     ],
+     [
+      "2026-12-10T06:34:01Z",
+      6.0
+     ],
+     [
+      "2026-12-10T06:49:01Z",
+      7.0
+     ],
+     [
+      "2026-12-10T07:04:01Z",
+      7.0
+     ],
+     [
+      "2026-12-10T07:19:00Z",
+      7.0
+     ],
+     [
+      "2026-12-10T07:34:01Z",
+      7.0
+     ],
+     [
+      "2026-12-10T07:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-10T08:04:00Z",
+      7.0
+     ],
+     [
+      "2026-12-10T08:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-10T08:34:00Z",
+      9.0
+     ],
+     [
+      "2026-12-10T08:49:00Z",
+      9.0
+     ],
+     [
+      "2026-12-10T09:04:01Z",
+      9.0
+     ],
+     [
+      "2026-12-10T09:19:00Z",
+      9.0
+     ],
+     [
+      "2026-12-10T09:34:01Z",
+      8.0
+     ],
+     [
+      "2026-12-10T09:49:00Z",
+      8.0
+     ],
+     [
+      "2026-12-10T10:04:00Z",
+      7.0
+     ],
+     [
+      "2026-12-10T10:19:00Z",
+      8.0
+     ],
+     [
+      "2026-12-10T10:34:00Z",
+      7.0
+     ],
+     [
+      "2026-12-10T10:49:00Z",
+      9.0
+     ],
+     [
+      "2026-12-10T11:04:01Z",
+      8.0
+     ],
+     [
+      "2026-12-10T11:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-10T11:34:00Z",
+      9.0
+     ],
+     [
+      "2026-12-10T11:49:01Z",
+      11.0
+     ],
+     [
+      "2026-12-10T12:04:01Z",
+      11.0
+     ],
+     [
+      "2026-12-10T12:19:01Z",
+      12.0
+     ],
+     [
+      "2026-12-10T12:34:00Z",
+      12.0
+     ],
+     [
+      "2026-12-10T12:49:00Z",
+      12.0
+     ],
+     [
+      "2026-12-10T13:04:01Z",
+      12.0
+     ],
+     [
+      "2026-12-10T13:19:00Z",
+      11.0
+     ],
+     [
+      "2026-12-10T13:34:00Z",
+      11.0
+     ],
+     [
+      "2026-12-10T13:49:01Z",
+      10.0
+     ],
+     [
+      "2026-12-10T14:04:00Z",
+      8.0
+     ],
+     [
+      "2026-12-10T14:19:00Z",
+      9.0
+     ],
+     [
+      "2026-12-10T14:34:01Z",
+      8.0
+     ],
+     [
+      "2026-12-10T14:49:01Z",
+      7.0
+     ],
+     [
+      "2026-12-10T15:04:00Z",
+      8.0
+     ],
+     [
+      "2026-12-10T15:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-10T15:34:01Z",
+      9.0
+     ],
+     [
+      "2026-12-10T15:49:00Z",
+      9.0
+     ],
+     [
+      "2026-12-10T16:04:13Z",
+      9.0
+     ],
+     [
+      "2026-12-10T16:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-10T16:34:00Z",
+      14.0
+     ],
+     [
+      "2026-12-10T16:49:00Z",
+      13.0
+     ],
+     [
+      "2026-12-10T17:04:00Z",
+      13.0
+     ],
+     [
+      "2026-12-10T17:19:01Z",
+      13.0
+     ],
+     [
+      "2026-12-10T17:34:00Z",
+      13.0
+     ],
+     [
+      "2026-12-10T17:49:00Z",
+      13.0
+     ],
+     [
+      "2026-12-10T18:04:01Z",
+      13.0
+     ],
+     [
+      "2026-12-10T18:19:01Z",
+      13.0
+     ],
+     [
+      "2026-12-10T18:34:01Z",
+      13.0
+     ],
+     [
+      "2026-12-10T18:49:01Z",
+      13.0
+     ],
+     [
+      "2026-12-10T19:04:01Z",
+      14.0
+     ],
+     [
+      "2026-12-10T19:19:01Z",
+      13.0
+     ],
+     [
+      "2026-12-10T19:34:00Z",
+      13.0
+     ],
+     [
+      "2026-12-10T19:49:01Z",
+      13.0
+     ],
+     [
+      "2026-12-10T20:04:01Z",
+      15.0
+     ],
+     [
+      "2026-12-10T20:19:01Z",
+      16.0
+     ],
+     [
+      "2026-12-10T20:34:00Z",
+      16.0
+     ],
+     [
+      "2026-12-10T20:49:00Z",
+      16.0
+     ],
+     [
+      "2026-12-10T21:04:01Z",
+      16.0
+     ],
+     [
+      "2026-12-10T21:19:01Z",
+      16.0
+     ],
+     [
+      "2026-12-10T21:34:00Z",
+      16.0
+     ],
+     [
+      "2026-12-10T21:49:00Z",
+      16.0
+     ],
+     [
+      "2026-12-10T22:04:00Z",
+      16.0
+     ],
+     [
+      "2026-12-10T22:19:00Z",
+      16.0
+     ],
+     [
+      "2026-12-10T22:34:01Z",
+      16.0
+     ],
+     [
+      "2026-12-10T22:49:00Z",
+      15.0
+     ],
+     [
+      "2026-12-10T23:04:00Z",
+      15.0
+     ],
+     [
+      "2026-12-10T23:19:00Z",
+      13.0
+     ],
+     [
+      "2026-12-10T23:34:01Z",
+      13.0
+     ],
+     [
+      "2026-12-10T23:49:01Z",
+      12.0
+     ],
+     [
+      "2026-12-11T00:04:00Z",
+      10.0
+     ],
+     [
+      "2026-12-11T00:19:01Z",
+      8.0
+     ],
+     [
+      "2026-12-11T00:34:00Z",
+      8.0
+     ],
+     [
+      "2026-12-11T00:49:00Z",
+      8.0
+     ],
+     [
+      "2026-12-11T01:04:00Z",
+      9.0
+     ],
+     [
+      "2026-12-11T01:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-11T01:34:00Z",
+      9.0
+     ],
+     [
+      "2026-12-11T01:49:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T02:04:01Z",
+      3.0
+     ],
+     [
+      "2026-12-11T02:19:00Z",
+      3.0
+     ],
+     [
+      "2026-12-11T02:34:01Z",
+      2.0
+     ],
+     [
+      "2026-12-11T02:49:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T03:04:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T03:19:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T03:34:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T03:49:00Z",
+      1.0
+     ],
+     [
+      "2026-12-11T04:04:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T04:19:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T04:34:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T04:49:00Z",
+      1.0
+     ],
+     [
+      "2026-12-11T05:04:00Z",
+      1.0
+     ],
+     [
+      "2026-12-11T05:19:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T05:34:00Z",
+      1.0
+     ],
+     [
+      "2026-12-11T05:49:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T06:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-11T06:19:01Z",
+      5.0
+     ],
+     [
+      "2026-12-11T06:34:00Z",
+      5.0
+     ],
+     [
+      "2026-12-11T06:49:00Z",
+      5.0
+     ],
+     [
+      "2026-12-11T07:04:00Z",
+      5.0
+     ],
+     [
+      "2026-12-11T07:19:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T07:34:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T07:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T08:04:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T08:19:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T08:34:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T08:49:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T09:04:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T09:19:01Z",
+      8.0
+     ],
+     [
+      "2026-12-11T09:34:01Z",
+      8.0
+     ],
+     [
+      "2026-12-11T09:49:01Z",
+      9.0
+     ],
+     [
+      "2026-12-11T10:04:01Z",
+      9.0
+     ],
+     [
+      "2026-12-11T10:19:01Z",
+      9.0
+     ],
+     [
+      "2026-12-11T10:34:00Z",
+      8.0
+     ],
+     [
+      "2026-12-11T10:49:01Z",
+      8.0
+     ],
+     [
+      "2026-12-11T11:04:00Z",
+      8.0
+     ],
+     [
+      "2026-12-11T11:19:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T11:34:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T11:49:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T12:04:00Z",
+      6.0
+     ],
+     [
+      "2026-12-11T12:19:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T12:34:00Z",
+      6.0
+     ],
+     [
+      "2026-12-11T12:49:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T13:04:00Z",
+      6.0
+     ],
+     [
+      "2026-12-11T13:19:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T13:34:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T13:49:01Z",
+      8.0
+     ],
+     [
+      "2026-12-11T14:04:01Z",
+      8.0
+     ],
+     [
+      "2026-12-11T14:19:01Z",
+      8.0
+     ],
+     [
+      "2026-12-11T14:34:00Z",
+      9.0
+     ],
+     [
+      "2026-12-11T14:49:00Z",
+      8.0
+     ],
+     [
+      "2026-12-11T15:04:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T15:19:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T15:34:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T15:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T16:04:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T16:19:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T16:34:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T16:49:00Z",
+      6.0
+     ],
+     [
+      "2026-12-11T17:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-11T17:19:00Z",
+      5.0
+     ],
+     [
+      "2026-12-11T17:34:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T17:49:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T18:04:00Z",
+      6.0
+     ],
+     [
+      "2026-12-11T18:19:01Z",
+      6.0
+     ],
+     [
+      "2026-12-11T18:34:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T18:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T19:04:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T19:19:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T19:34:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T19:49:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T20:04:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T20:19:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T20:34:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T20:49:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T21:04:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T21:19:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T21:34:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T21:49:00Z",
+      7.0
+     ],
+     [
+      "2026-12-11T22:04:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T22:19:01Z",
+      7.0
+     ],
+     [
+      "2026-12-11T22:34:01Z",
+      2.0
+     ],
+     [
+      "2026-12-11T22:49:01Z",
+      1.0
+     ],
+     [
+      "2026-12-11T23:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T23:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-11T23:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-11T23:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T00:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T00:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T00:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T00:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T01:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T01:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T01:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T01:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T02:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T02:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T02:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T02:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T03:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T03:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T03:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T03:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T04:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T04:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T04:34:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T04:49:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T05:04:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T05:19:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T05:34:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T05:49:00Z",
+      0.0
+     ],
+     [
+      "2026-12-12T06:04:01Z",
+      0.0
+     ],
+     [
+      "2026-12-12T06:19:01Z",
+      1.0
+     ],
+     [
+      "2026-12-12T06:34:01Z",
+      1.0
+     ],
+     [
+      "2026-12-12T06:49:00Z",
+      2.0
+     ],
+     [
+      "2026-12-12T07:04:01Z",
+      2.0
+     ],
+     [
+      "2026-12-12T07:19:00Z",
+      2.0
+     ],
+     [
+      "2026-12-12T07:34:01Z",
+      2.0
+     ],
+     [
+      "2026-12-12T07:49:01Z",
+      3.0
+     ],
+     [
+      "2026-12-12T08:04:01Z",
+      3.0
+     ],
+     [
+      "2026-12-12T08:19:00Z",
+      4.0
+     ],
+     [
+      "2026-12-12T08:34:00Z",
+      4.0
+     ],
+     [
+      "2026-12-12T08:49:01Z",
+      4.0
+     ],
+     [
+      "2026-12-12T09:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T09:19:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T09:34:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T09:49:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T10:04:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T10:19:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T10:34:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T10:49:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T11:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T11:19:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T11:34:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T11:49:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T12:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T12:19:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T12:34:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T12:49:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T13:04:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T13:19:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T13:34:00Z",
+      5.0
+     ],
+     [
+      "2026-12-12T13:49:01Z",
+      5.0
+     ],
+     [
+      "2026-12-12T14:04:01Z",
+      6.0
+     ],
+     [
+      "2026-12-12T14:19:01Z",
+      6.0
+     ],
+     [
+      "2026-12-12T14:34:01Z",
+      6.0
+     ],
+     [
+      "2026-12-12T14:49:01Z",
+      6.0
+     ],
+     [
+      "2026-12-12T15:04:01Z",
+      4.0
+     ],
+     [
+      "2026-12-12T15:19:01Z",
+      6.0
+     ],
+     [
+      "2026-12-12T15:34:00Z",
+      6.0
+     ]
+    ],
+    "source": {
+     "attribution": "Powered by TfL Open Data. Contains OS data \u00a9 Crown copyright and database rights",
+     "id": "tfl_rail",
+     "licence": "TfL Open Data licence",
+     "official": false,
+     "publisher": "Transport for London (relaying National Rail)",
+     "url": "https://api.tfl.gov.uk/line/mode/national-rail/status"
+    },
+    "sourceIds": [
+     "tfl_rail"
+    ],
+    "stale": false,
+    "time": "2026-12-12T15:34:00Z",
+    "tooltip": "Count of train operators whose status is not \"Good Service\". Planned engineering counts too.",
+    "unit": "operators",
+    "value": 6.0
+   },
+   "icon": "rail",
+   "id": "rail",
+   "page": true,
+   "scope": "GB",
+   "sourceIds": [
+    "tfl_rail"
+   ],
+   "title": "Rail"
+  },
+  {
+   "assessment": {
+    "confidenceNotes": [],
+    "indicator": "theme:fuel",
+    "inputs": [],
+    "reason": "Not assessed: no rules for this theme yet.",
+    "ruleId": "none",
+    "ruleText": "No rules for this theme yet.",
+    "rulesChecked": [],
+    "since": "2026-12-07T20:31:00Z",
+    "stale": false,
+    "status": "unknown",
+    "triggeredByAlerts": []
+   },
+   "headline": {
+    "baseline": {
+     "method": "Same ISO week \u00b11 week in the last 5 complete years (2021\u20132025): percentiles of all values.",
+     "p10": 142.578,
+     "p25": 146.17,
+     "p50": 149.88,
+     "p75": 153.055,
+     "p90": 178.994,
+     "provisional": false,
+     "week": 50,
+     "years": "2021\u20132025"
+    },
+    "decimals": 2,
+    "fetchedAt": "2026-12-11T20:34:01Z",
+    "geography": "UK",
+    "history": true,
+    "id": "fuel.price.diesel",
+    "kind": "value",
+    "label": "Diesel pump price (weekly average)",
+    "series": [
+     [
+      "2026-06-15T00:00:00Z",
+      176.71
+     ],
+     [
+      "2026-06-22T00:00:00Z",
+      172.47
+     ],
+     [
+      "2026-06-29T00:00:00Z",
+      167.12
+     ],
+     [
+      "2026-07-06T00:00:00Z",
+      164.77
+     ],
+     [
+      "2026-07-13T00:00:00Z",
+      164.52
+     ],
+     [
+      "2026-07-20T00:00:00Z",
+      167.08
+     ],
+     [
+      "2026-07-27T00:00:00Z",
+      173.97
+     ],
+     [
+      "2026-08-03T00:00:00Z",
+      179.19
+     ],
+     [
+      "2026-08-10T00:00:00Z",
+      181.97
+     ],
+     [
+      "2026-08-17T00:00:00Z",
+      182.45
+     ],
+     [
+      "2026-08-24T00:00:00Z",
+      182.82
+     ],
+     [
+      "2026-08-31T00:00:00Z",
+      183.49
+     ],
+     [
+      "2026-09-07T00:00:00Z",
+      186.36
+     ],
+     [
+      "2026-09-14T00:00:00Z",
+      190.72
+     ],
+     [
+      "2026-09-21T00:00:00Z",
+      195.53
+     ],
+     [
+      "2026-09-28T00:00:00Z",
+      197.58
+     ],
+     [
+      "2026-10-05T00:00:00Z",
+      199.52
+     ],
+     [
+      "2026-10-12T00:00:00Z",
+      200.04
+     ],
+     [
+      "2026-10-19T00:00:00Z",
+      199.33
+     ],
+     [
+      "2026-10-26T00:00:00Z",
+      199.22
+     ],
+     [
+      "2026-11-02T00:00:00Z",
+      198.58
+     ],
+     [
+      "2026-11-09T00:00:00Z",
+      198.19
+     ],
+     [
+      "2026-11-16T00:00:00Z",
+      196.77
+     ],
+     [
+      "2026-11-23T00:00:00Z",
+      193.29
+     ],
+     [
+      "2026-11-30T00:00:00Z",
+      190.02
+     ],
+     [
+      "2026-12-07T00:00:00Z",
+      187.44
+     ]
+    ],
+    "source": {
+     "attribution": "DESNZ Weekly road fuel prices, Open Government Licence v3.0",
+     "id": "desnz_fuel",
+     "licence": "Open Government Licence v3.0",
+     "official": true,
+     "publisher": "Department for Energy Security and Net Zero",
+     "url": "https://assets.publishing.service.gov.uk/media/6b16ce7ab9dd7b976712405d/CSV__2018_-__.csv"
+    },
+    "sourceIds": [
+     "desnz_fuel"
+    ],
+    "stale": false,
+    "time": "2026-12-07T00:00:00Z",
+    "unit": "p/litre",
+    "value": 187.44
+   },
+   "icon": "fuel",
+   "id": "fuel",
+   "page": true,
+   "scope": "UK",
+   "sourceIds": [
+    "desnz_fuel",
+    "ons_rti"
+   ],
+   "title": "Road fuel"
+  },
+  {
+   "assessment": {
+    "confidenceNotes": [],
+    "indicator": "theme:transport",
+    "inputs": [],
+    "reason": "Not assessed: no rules for this theme yet.",
+    "ruleId": "none",
+    "ruleText": "No rules for this theme yet.",
+    "rulesChecked": [],
+    "since": "2026-12-07T22:28:00Z",
+    "stale": false,
+    "status": "unknown",
+    "triggeredByAlerts": []
+   },
+   "headline": {
+    "baseline": {
+     "method": "Same ISO week \u00b11 week in the last 5 complete years (2021\u20132025): percentiles of all values.",
+     "p10": 3223.8,
+     "p25": 4174.0,
+     "p50": 4579.0,
+     "p75": 4700.0,
+     "p90": 4768.8,
+     "provisional": false,
+     "week": 48,
+     "years": "2021\u20132025"
+    },
+    "decimals": 0,
+    "fetchedAt": "2026-12-11T22:34:01Z",
+    "geography": "UK",
+    "history": true,
+    "id": "transport.flights.avg7",
+    "kind": "value",
+    "label": "Flights, 7-day average",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "series": [
+     [
+      "2026-09-14T00:00:00Z",
+      6250.0
+     ],
+     [
+      "2026-09-15T00:00:00Z",
+      6490.0
+     ],
+     [
+      "2026-09-16T00:00:00Z",
+      6465.0
+     ],
+     [
+      "2026-09-17T00:00:00Z",
+      6465.0
+     ],
+     [
+      "2026-09-18T00:00:00Z",
+      6465.0
+     ],
+     [
+      "2026-09-19T00:00:00Z",
+      6454.0
+     ],
+     [
+      "2026-09-20T00:00:00Z",
+      6451.0
+     ],
+     [
+      "2026-09-21T00:00:00Z",
+      6434.0
+     ],
+     [
+      "2026-09-22T00:00:00Z",
+      6431.0
+     ],
+     [
+      "2026-09-23T00:00:00Z",
+      6407.0
+     ],
+     [
+      "2026-09-24T00:00:00Z",
+      6390.0
+     ],
+     [
+      "2026-09-25T00:00:00Z",
+      6372.0
+     ],
+     [
+      "2026-09-26T00:00:00Z",
+      6372.0
+     ],
+     [
+      "2026-09-27T00:00:00Z",
+      6365.0
+     ],
+     [
+      "2026-09-28T00:00:00Z",
+      6369.0
+     ],
+     [
+      "2026-09-29T00:00:00Z",
+      6335.0
+     ],
+     [
+      "2026-09-30T00:00:00Z",
+      6326.0
+     ],
+     [
+      "2026-10-01T00:00:00Z",
+      6301.0
+     ],
+     [
+      "2026-10-02T00:00:00Z",
+      6281.0
+     ],
+     [
+      "2026-10-03T00:00:00Z",
+      6247.0
+     ],
+     [
+      "2026-10-04T00:00:00Z",
+      6218.0
+     ],
+     [
+      "2026-10-05T00:00:00Z",
+      6177.0
+     ],
+     [
+      "2026-10-06T00:00:00Z",
+      6146.0
+     ],
+     [
+      "2026-10-07T00:00:00Z",
+      6116.0
+     ],
+     [
+      "2026-10-08T00:00:00Z",
+      6101.0
+     ],
+     [
+      "2026-10-09T00:00:00Z",
+      6083.0
+     ],
+     [
+      "2026-10-10T00:00:00Z",
+      6075.0
+     ],
+     [
+      "2026-10-11T00:00:00Z",
+      6067.0
+     ],
+     [
+      "2026-10-12T00:00:00Z",
+      6054.0
+     ],
+     [
+      "2026-10-13T00:00:00Z",
+      6056.0
+     ],
+     [
+      "2026-10-14T00:00:00Z",
+      6038.0
+     ],
+     [
+      "2026-10-15T00:00:00Z",
+      6030.0
+     ],
+     [
+      "2026-10-16T00:00:00Z",
+      6040.0
+     ],
+     [
+      "2026-10-17T00:00:00Z",
+      6051.0
+     ],
+     [
+      "2026-10-18T00:00:00Z",
+      6031.0
+     ],
+     [
+      "2026-10-19T00:00:00Z",
+      6030.0
+     ],
+     [
+      "2026-10-20T00:00:00Z",
+      6030.0
+     ],
+     [
+      "2026-10-21T00:00:00Z",
+      6021.0
+     ],
+     [
+      "2026-10-22T00:00:00Z",
+      6020.0
+     ],
+     [
+      "2026-10-23T00:00:00Z",
+      5969.0
+     ],
+     [
+      "2026-10-24T00:00:00Z",
+      5936.0
+     ],
+     [
+      "2026-10-25T00:00:00Z",
+      5860.0
+     ],
+     [
+      "2026-10-26T00:00:00Z",
+      5826.0
+     ],
+     [
+      "2026-10-27T00:00:00Z",
+      5750.0
+     ],
+     [
+      "2026-10-28T00:00:00Z",
+      5692.0
+     ],
+     [
+      "2026-10-29T00:00:00Z",
+      5638.0
+     ],
+     [
+      "2026-10-30T00:00:00Z",
+      5641.0
+     ],
+     [
+      "2026-10-31T00:00:00Z",
+      5614.0
+     ],
+     [
+      "2026-11-01T00:00:00Z",
+      5666.0
+     ],
+     [
+      "2026-11-02T00:00:00Z",
+      5622.0
+     ],
+     [
+      "2026-11-03T00:00:00Z",
+      5508.0
+     ],
+     [
+      "2026-11-04T00:00:00Z",
+      5391.0
+     ],
+     [
+      "2026-11-05T00:00:00Z",
+      5280.0
+     ],
+     [
+      "2026-11-06T00:00:00Z",
+      5201.0
+     ],
+     [
+      "2026-11-07T00:00:00Z",
+      5061.0
+     ],
+     [
+      "2026-11-08T00:00:00Z",
+      4958.0
+     ],
+     [
+      "2026-11-09T00:00:00Z",
+      4880.0
+     ],
+     [
+      "2026-11-10T00:00:00Z",
+      4812.0
+     ],
+     [
+      "2026-11-11T00:00:00Z",
+      4729.0
+     ],
+     [
+      "2026-11-12T00:00:00Z",
+      4698.0
+     ],
+     [
+      "2026-11-13T00:00:00Z",
+      4669.0
+     ],
+     [
+      "2026-11-14T00:00:00Z",
+      4647.0
+     ],
+     [
+      "2026-11-15T00:00:00Z",
+      4634.0
+     ],
+     [
+      "2026-11-16T00:00:00Z",
+      4635.0
+     ],
+     [
+      "2026-11-17T00:00:00Z",
+      4614.0
+     ],
+     [
+      "2026-11-18T00:00:00Z",
+      4611.0
+     ],
+     [
+      "2026-11-19T00:00:00Z",
+      4606.0
+     ],
+     [
+      "2026-11-20T00:00:00Z",
+      4604.0
+     ],
+     [
+      "2026-11-21T00:00:00Z",
+      4608.0
+     ],
+     [
+      "2026-11-22T00:00:00Z",
+      4608.0
+     ],
+     [
+      "2026-11-23T00:00:00Z",
+      4610.0
+     ],
+     [
+      "2026-11-24T00:00:00Z",
+      4618.0
+     ],
+     [
+      "2026-11-25T00:00:00Z",
+      4625.0
+     ],
+     [
+      "2026-11-26T00:00:00Z",
+      4619.0
+     ],
+     [
+      "2026-11-27T00:00:00Z",
+      4620.0
+     ],
+     [
+      "2026-11-28T00:00:00Z",
+      4611.0
+     ],
+     [
+      "2026-11-29T00:00:00Z",
+      4627.0
+     ]
+    ],
+    "source": {
+     "attribution": "Source: Office for National Statistics, real-time indicators, Open Government Licence v3.0",
+     "id": "ons_rti.flights",
+     "licence": "Open Government Licence v3.0",
+     "official": true,
+     "publisher": "Office for National Statistics",
+     "url": "https://www.ons.gov.uk/file?uri=/economy/economicoutputandproductivity/output/datasets/dailyukflights/current/dailyukflightsdataset031226.xlsx"
+    },
+    "sourceIds": [
+     "ons_rti"
+    ],
+    "stale": false,
+    "time": "2026-11-29T00:00:00Z",
+    "tooltip": "Daily flights to, from and over the UK, from EUROCONTROL via ONS.",
+    "unit": "flights",
+    "value": 4627.0
+   },
+   "icon": "air",
+   "id": "transport",
+   "page": true,
+   "scope": "UK",
+   "sourceIds": [
+    "ons_rti"
+   ],
+   "title": "Flights and shipping"
+  },
+  {
+   "assessment": {
+    "confidenceNotes": [],
+    "indicator": "theme:economy",
+    "inputs": [],
+    "reason": "Not assessed: no rules for this theme yet.",
+    "ruleId": "none",
+    "ruleText": "No rules for this theme yet.",
+    "rulesChecked": [],
+    "since": "2026-12-07T20:31:00Z",
+    "stale": false,
+    "status": "unknown",
+    "triggeredByAlerts": []
+   },
+   "headline": {
+    "baseline": {
+     "method": "Same ISO week \u00b11 week in the last 5 complete years (2021\u20132025): percentiles of all values.",
+     "p10": 0.16,
+     "p25": 3.0,
+     "p50": 4.0,
+     "p75": 4.75,
+     "p90": 5.25,
+     "provisional": false,
+     "week": 50,
+     "years": "2021\u20132025"
+    },
+    "decimals": 2,
+    "fetchedAt": "2026-12-12T13:04:01Z",
+    "geography": "UK",
+    "history": true,
+    "id": "econ.bank_rate",
+    "kind": "value",
+    "label": "Bank Rate",
+    "source": {
+     "attribution": "Bank of England Database, Open Government Licence v3.0",
+     "id": "boe",
+     "licence": "Open Government Licence v3.0",
+     "official": true,
+     "publisher": "Bank of England",
+     "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=02/Dec/2026&Dateto=now&SeriesCodes=IUDBEDR,IUDMNPY,XUDLUSS,XUDLERS&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N"
+    },
+    "sourceIds": [
+     "boe"
+    ],
+    "stale": false,
+    "time": "2026-12-10T00:00:00Z",
+    "unit": "%",
+    "value": 4.0
+   },
+   "icon": "level",
+   "id": "economy",
+   "page": true,
+   "scope": "UK",
+   "sourceIds": [
+    "boe"
+   ],
+   "title": "Economy"
+  }
+ ]
+}

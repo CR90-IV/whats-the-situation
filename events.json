@@ -1,0 +1,756 @@
+{
+ "events": [
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT1",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WATBT1",
+   "time": "2026-12-12T12:49:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The tidal Rivers Bure, Ant and Thurne"
+  },
+  {
+   "detail": {
+    "areas": [
+     "Hunstanton coast in Norfolk",
+     "Norfolk",
+     "East Anglia"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.052WATCSTHUN.f966d565fe9a.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/052WATCSTHUN",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.052WATCSTHUN",
+   "time": "2026-12-12T12:34:01Z",
+   "title": "Environment Agency: Flood alert. Hunstanton coast in Norfolk"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT3",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WATBT3",
+   "time": "2026-12-12T12:34:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The tidal River Waveney from Ellingham to Breydon Water"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT2",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WATBT2",
+   "time": "2026-12-12T12:34:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The tidal River Yare from Thorpe St Andrew to Breydon Water"
+  },
+  {
+   "detail": {
+    "level": "Yellow",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.end",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.grampian",
+   "time": "2026-12-12T10:04:00Z",
+   "title": "Met Office: Yellow ended or was removed. Yellow warning of ice affecting Grampian"
+  },
+  {
+   "detail": {
+    "level": "Yellow",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.end",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.highlands-eilean-siar",
+   "time": "2026-12-12T10:04:00Z",
+   "title": "Met Office: Yellow ended or was removed. Yellow warning of ice affecting Highlands & Eilean Siar"
+  },
+  {
+   "detail": {
+    "level": "Yellow",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.end",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.central-tayside-fife",
+   "time": "2026-12-12T10:04:00Z",
+   "title": "Met Office: Yellow ended or was removed. Yellow warning of ice affecting Central, Tayside & Fife"
+  },
+  {
+   "detail": {
+    "direction": "down",
+    "from": "watch",
+    "reason": "Normal: no rule fired. 3 of 3 rules checked.",
+    "ruleId": "none",
+    "to": "normal"
+   },
+   "kind": "status.change",
+   "subject": "weather.warnings",
+   "time": "2026-12-12T10:04:00Z",
+   "title": "Met Office Weather Warnings in force: watch to normal. Normal: no rule fired. 3 of 3 rules checked."
+  },
+  {
+   "detail": {
+    "areas": [
+     "Grampian",
+     "Aberdeen",
+     "Aberdeenshire",
+     "Moray"
+    ],
+    "level": "Yellow",
+    "rawRef": "history/_raw/met_office_warnings/2026/12/metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.grampian.725b3a896852.xml",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.new",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.grampian",
+   "time": "2026-12-12T08:04:01Z",
+   "title": "Met Office: Yellow. Yellow warning of ice affecting Grampian"
+  },
+  {
+   "detail": {
+    "areas": [
+     "Highlands & Eilean Siar",
+     "Highland"
+    ],
+    "level": "Yellow",
+    "rawRef": "history/_raw/met_office_warnings/2026/12/metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.highlands-eilean-siar.0a8b3232e616.xml",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.new",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.highlands-eilean-siar",
+   "time": "2026-12-12T08:04:01Z",
+   "title": "Met Office: Yellow. Yellow warning of ice affecting Highlands & Eilean Siar"
+  },
+  {
+   "detail": {
+    "areas": [
+     "Central, Tayside & Fife",
+     "Angus",
+     "Perth and Kinross"
+    ],
+    "level": "Yellow",
+    "rawRef": "history/_raw/met_office_warnings/2026/12/metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.central-tayside-fife.709becaf3114.xml",
+    "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-12&id=542d7158-4abc-49b5-a12d-c965adf17ebb&referrer=rss",
+    "type": "Weather warning: ice"
+   },
+   "issuer": "Met Office",
+   "kind": "alert.new",
+   "subject": "metoffice.542d7158-4abc-49b5-a12d-c965adf17ebb.central-tayside-fife",
+   "time": "2026-12-12T08:04:01Z",
+   "title": "Met Office: Yellow. Yellow warning of ice affecting Central, Tayside & Fife"
+  },
+  {
+   "detail": {
+    "direction": "up",
+    "from": "normal",
+    "reason": "Watch: 3 Met Office alerts matching (Yellow) in force (rule weather.yellow v1).",
+    "ruleId": "weather.yellow.v1",
+    "to": "watch"
+   },
+   "kind": "status.change",
+   "subject": "weather.warnings",
+   "time": "2026-12-12T08:04:01Z",
+   "title": "Met Office Weather Warnings in force: normal to watch. Watch: 3 Met Office alerts matching (Yellow) in force (rule weather.yellow v1)."
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/052WATCSTHUN",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.052WATCSTHUN",
+   "time": "2026-12-11T22:04:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. Hunstanton coast in Norfolk"
+  },
+  {
+   "detail": {
+    "failures": 1
+   },
+   "kind": "source.recovery",
+   "subject": "ea_flood",
+   "time": "2026-12-11T19:19:01Z",
+   "title": "Environment Agency feed is working again."
+  },
+  {
+   "detail": {
+    "error": "FetchError: HTTP 503 from https://environment.data.gov.uk/flood-monitoring/id/floods"
+   },
+   "kind": "source.failure",
+   "subject": "ea_flood",
+   "time": "2026-12-11T19:04:01Z",
+   "title": "Environment Agency feed failed. Last good data is kept and marked stale."
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WACDV4A",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WACDV4A",
+   "time": "2026-12-11T17:49:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The tidal Deben estuary"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WACDV4B",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.054WACDV4B",
+   "time": "2026-12-11T17:49:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/051WACDV4C",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.051WACDV4C",
+   "time": "2026-12-11T17:49:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries"
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/063WAT23West",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.063WAT23West",
+   "time": "2026-12-11T17:34:01Z",
+   "title": "Environment Agency: Flood alert ended or was removed. Tidal Thames riverside from Putney Bridge to Teddington Weir"
+  },
+  {
+   "detail": {
+    "areas": [
+     "Tyne and Wear coast",
+     "County Durham, Hartlepool, North Tyneside, South Tyneside, Sunderland",
+     "North East"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.121WAC922.4bd4bcacfdb2.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/121WAC922",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.121WAC922",
+   "time": "2026-12-11T12:19:01Z",
+   "title": "Environment Agency: Flood alert. Tyne and Wear coast"
+  },
+  {
+   "detail": {
+    "areas": [
+     "The tidal Deben estuary",
+     "Suffolk",
+     "East Anglia"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.054WACDV4A.d40634c19ba6.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WACDV4A",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.054WACDV4A",
+   "time": "2026-12-11T10:04:01Z",
+   "title": "Environment Agency: Flood alert. The tidal Deben estuary"
+  },
+  {
+   "detail": {
+    "areas": [
+     "The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries",
+     "Essex, Suffolk",
+     "East Anglia"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.054WACDV4B.d97b858c7824.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WACDV4B",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.054WACDV4B",
+   "time": "2026-12-11T10:04:01Z",
+   "title": "Environment Agency: Flood alert. The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries"
+  },
+  {
+   "detail": {
+    "areas": [
+     "The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries",
+     "Essex",
+     "East Anglia"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.051WACDV4C.3ec0aadf481c.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/051WACDV4C",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.051WACDV4C",
+   "time": "2026-12-11T10:04:01Z",
+   "title": "Environment Agency: Flood alert. The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries"
+  },
+  {
+   "detail": {
+    "failures": 1
+   },
+   "kind": "source.recovery",
+   "subject": "ea_flood",
+   "time": "2026-12-11T00:49:00Z",
+   "title": "Environment Agency feed is working again."
+  },
+  {
+   "detail": {
+    "error": "FetchError: HTTP 503 from https://environment.data.gov.uk/flood-monitoring/id/floods"
+   },
+   "kind": "source.failure",
+   "subject": "ea_flood",
+   "time": "2026-12-11T00:34:00Z",
+   "title": "Environment Agency feed failed. Last good data is kept and marked stale."
+  },
+  {
+   "detail": {
+    "failures": 1
+   },
+   "kind": "source.recovery",
+   "subject": "ea_flood",
+   "time": "2026-12-10T22:04:00Z",
+   "title": "Environment Agency feed is working again."
+  },
+  {
+   "detail": {
+    "error": "FetchError: HTTP 503 from https://environment.data.gov.uk/flood-monitoring/id/floods"
+   },
+   "kind": "source.failure",
+   "subject": "ea_flood",
+   "time": "2026-12-10T21:49:00Z",
+   "title": "Environment Agency feed failed. Last good data is kept and marked stale."
+  },
+  {
+   "detail": {
+    "failures": 1
+   },
+   "kind": "source.recovery",
+   "subject": "ea_flood",
+   "time": "2026-12-10T19:04:01Z",
+   "title": "Environment Agency feed is working again."
+  },
+  {
+   "detail": {
+    "error": "FetchError: HTTP 503 from https://environment.data.gov.uk/flood-monitoring/id/floods"
+   },
+   "kind": "source.failure",
+   "subject": "ea_flood",
+   "time": "2026-12-10T18:49:01Z",
+   "title": "Environment Agency feed failed. Last good data is kept and marked stale."
+  },
+  {
+   "detail": {
+    "areas": [
+     "Tidal Thames riverside from Putney Bridge to Teddington Weir",
+     "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
+     "Kent, South London and East Sussex"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.063WAT23West.4be12dfea0f1.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/063WAT23West",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.063WAT23West",
+   "time": "2026-12-10T18:04:01Z",
+   "title": "Environment Agency: Flood alert. Tidal Thames riverside from Putney Bridge to Teddington Weir"
+  },
+  {
+   "detail": {
+    "areas": [
+     "The tidal River Waveney from Ellingham to Breydon Water",
+     "Norfolk, Suffolk",
+     "East Anglia"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.054WATBT3.bf100f015801.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT3",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.054WATBT3",
+   "time": "2026-12-10T14:19:00Z",
+   "title": "Environment Agency: Flood alert. The tidal River Waveney from Ellingham to Breydon Water"
+  },
+  {
+   "detail": {
+    "areas": [
+     "The tidal River Yare from Thorpe St Andrew to Breydon Water",
+     "Norfolk",
+     "East Anglia"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.054WATBT2.64324f0a9704.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT2",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.054WATBT2",
+   "time": "2026-12-10T14:04:00Z",
+   "title": "Environment Agency: Flood alert. The tidal River Yare from Thorpe St Andrew to Breydon Water"
+  },
+  {
+   "detail": {
+    "areas": [
+     "The tidal Rivers Bure, Ant and Thurne",
+     "Norfolk",
+     "East Anglia"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.054WATBT1.9b4d3228dc10.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT1",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.054WATBT1",
+   "time": "2026-12-10T13:49:01Z",
+   "title": "Environment Agency: Flood alert. The tidal Rivers Bure, Ant and Thurne"
+  },
+  {
+   "detail": {
+    "areas": [
+     "Hunstanton coast in Norfolk",
+     "Norfolk",
+     "East Anglia"
+    ],
+    "level": "Flood alert",
+    "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.052WATCSTHUN.2c0d0e073169.json",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/052WATCSTHUN",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.new",
+   "subject": "ea.flood.052WATCSTHUN",
+   "time": "2026-12-10T12:19:01Z",
+   "title": "Environment Agency: Flood alert. Hunstanton coast in Norfolk"
+  },
+  {
+   "detail": {
+    "failures": 1
+   },
+   "kind": "source.recovery",
+   "subject": "ea_flood",
+   "time": "2026-12-10T00:49:00Z",
+   "title": "Environment Agency feed is working again."
+  },
+  {
+   "detail": {
+    "error": "FetchError: HTTP 503 from https://environment.data.gov.uk/flood-monitoring/id/floods"
+   },
+   "kind": "source.failure",
+   "subject": "ea_flood",
+   "time": "2026-12-10T00:34:00Z",
+   "title": "Environment Agency feed failed. Last good data is kept and marked stale."
+  },
+  {
+   "detail": {
+    "level": "Flood alert",
+    "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/061WAF23ThmsTrbs",
+    "type": "Flood warning service"
+   },
+   "issuer": "Environment Agency",
+   "kind": "alert.end",
+   "subject": "ea.flood.061WAF23ThmsTrbs",
+   "time": "2026-12-09T16:04:00Z",
+   "title": "Environment Agency: Flood alert ended or was removed. Clanfield Brook for Clanfield Village and the Shill Brook for Bampton"
+  },
+  {
+   "detail": {
+    "areas": [
+     "North East"
+    ],
+    "level": "Yellow",
+    "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000001.a8f983fb9314.json",
+    "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+    "type": "Cold-health alert"
+   },
+   "issuer": "UKHSA",
+   "kind": "alert.new",
+   "subject": "ukhsa.cold.E12000001",
+   "time": "2026-12-09T12:19:00Z",
+   "title": "UKHSA: Yellow. Yellow cold-health alert for North East. Forecast weather is likely to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>"
+  },
+  {
+   "detail": {
+    "areas": [
+     "North West"
+    ],
+    "level": "Yellow",
+    "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000002.9b677308789b.json",
+    "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+    "type": "Cold-health alert"
+   },
+   "issuer": "UKHSA",
+   "kind": "alert.new",
+   "subject": "ukhsa.cold.E12000002",
+   "time": "2026-12-09T12:19:00Z",
+   "title": "UKHSA: Yellow. Yellow cold-health alert for North West. Forecast weather is likely to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>"
+  },
+  {
+   "detail": {
+    "areas": [
+     "Yorkshire and The Humber"
+    ],
+    "level": "Yellow",
+    "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000003.a0169dd2b5ee.json",
+    "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+    "type": "Cold-health alert"
+   },
+   "issuer": "UKHSA",
+   "kind": "alert.new",
+   "subject": "ukhsa.cold.E12000003",
+   "time": "2026-12-09T12:19:00Z",
+   "title": "UKHSA: Yellow. Yellow cold-health alert for Yorkshire and The Humber. Forecast weather is likely to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>"
+  },
+  {
+   "detail": {
+    "direction": "up",
+    "from": "normal",
+    "reason": "Watch: 3 UKHSA alerts matching (Yellow) in force (rule health.wha.yellow v1).",
+    "ruleId": "health.wha.yellow.v1",
+    "to": "watch"
+   },
+   "kind": "status.change",
+   "subject": "health.wha",
+   "time": "2026-12-09T12:19:00Z",
+   "title": "UKHSA weather-health alerts in force: normal to watch. Watch: 3 UKHSA alerts matching (Yellow) in force (rule health.wha.yellow v1)."
+  },
+  {
+   "detail": {
+    "direction": "up",
+    "from": "normal",
+    "reason": "Set by UKHSA weather-health alerts in force. Watch: 3 UKHSA alerts matching (Yellow) in force (rule health.wha.yellow v1).",
+    "ruleId": "health.wha.yellow.v1",
+    "to": "watch"
+   },
+   "kind": "status.change",
+   "subject": "theme:weather",
+   "theme": "weather",
+   "time": "2026-12-09T12:19:00Z",
+   "title": "Weather: normal to watch. Set by UKHSA weather-health alerts in force. Watch: 3 UKHSA alerts matching (Yellow) in force (rule health.wha.yellow v1)."
+  },
+  {
+   "detail": {
+    "failures": 1
+   },
+   "kind": "source.recovery",
+   "subject": "ea_flood",
+   "time": "2026-12-09T00:49:00Z",
+   "title": "Environment Agency feed is working again."
+  },
+  {
+   "detail": {
+    "error": "FetchError: HTTP 503 from https://environment.data.gov.uk/flood-monitoring/id/floods"
+   },
+   "kind": "source.failure",
+   "subject": "ea_flood",
+   "time": "2026-12-09T00:34:01Z",
+   "title": "Environment Agency feed failed. Last good data is kept and marked stale."
+  },
+  {
+   "detail": {
+    "level": "Electricity Margin Notice",
+    "sourceUrl": "https://bmrs.elexon.co.uk/system-warnings",
+    "type": "Electricity Margin Notice"
+   },
+   "issuer": "NESO",
+   "kind": "alert.end",
+   "subject": "neso.syswarn.electricity-margin-notice.2026-12-08T12:00:00Z-2026-12-08T21:00:00Z",
+   "time": "2026-12-08T21:04:01Z",
+   "title": "NESO: Electricity Margin Notice ended or was removed. Electricity Margin Notice for 12:00 to 21:00 UTC. Margin shortfall 1346 MW."
+  },
+  {
+   "detail": {
+    "direction": "down",
+    "from": "stressed",
+    "reason": "Normal: no rule fired. 3 of 3 rules checked.",
+    "ruleId": "none",
+    "to": "normal"
+   },
+   "kind": "status.change",
+   "subject": "elec.notices",
+   "time": "2026-12-08T21:04:01Z",
+   "title": "NESO system notices in force: stressed to normal. Normal: no rule fired. 3 of 3 rules checked."
+  },
+  {
+   "detail": {
+    "direction": "down",
+    "from": "stressed",
+    "reason": "Set by NESO system notices in force. Normal: no rule fired. 3 of 3 rules checked.",
+    "ruleId": "none",
+    "to": "normal"
+   },
+   "kind": "status.change",
+   "subject": "theme:electricity",
+   "theme": "electricity",
+   "time": "2026-12-08T21:04:01Z",
+   "title": "Electricity: stressed to normal. Set by NESO system notices in force. Normal: no rule fired. 3 of 3 rules checked."
+  },
+  {
+   "detail": {
+    "level": "Electricity Margin Notice",
+    "sourceUrl": "https://bmrs.elexon.co.uk/system-warnings",
+    "type": "Electricity Margin Notice"
+   },
+   "issuer": "NESO",
+   "kind": "alert.end",
+   "subject": "neso.syswarn.electricity-margin-notice.2026-12-08T18:00:00Z-2026-12-08T21:00:00Z",
+   "time": "2026-12-08T16:04:01Z",
+   "title": "NESO: Electricity Margin Notice ended or was removed. Electricity Margin Notice for 18:00 to 21:00 UTC. Margin shortfall 1304 MW."
+  },
+  {
+   "detail": {
+    "from": "Electricity Margin Notice",
+    "rawRef": "history/_raw/elexon/2026/12/neso.syswarn.electricity-margin-notice.2026-12-08T18_00_00Z-2026-12-08T21_00_00Z.040f6794860f.json",
+    "sourceUrl": "https://bmrs.elexon.co.uk/system-warnings",
+    "to": "Electricity Margin Notice"
+   },
+   "issuer": "NESO",
+   "kind": "alert.update",
+   "subject": "neso.syswarn.electricity-margin-notice.2026-12-08T18:00:00Z-2026-12-08T21:00:00Z",
+   "time": "2026-12-08T14:34:00Z",
+   "title": "NESO updated: Electricity Margin Notice. Electricity Margin Notice for 18:00 to 21:00 UTC. Margin shortfall 1304 MW."
+  },
+  {
+   "detail": {
+    "areas": [
+     "GB"
+    ],
+    "level": "Electricity Margin Notice",
+    "rawRef": "history/_raw/elexon/2026/12/neso.syswarn.electricity-margin-notice.2026-12-08T18_00_00Z-2026-12-08T21_00_00Z.cb7d38085bff.json",
+    "sourceUrl": "https://bmrs.elexon.co.uk/system-warnings",
+    "type": "Electricity Margin Notice"
+   },
+   "issuer": "NESO",
+   "kind": "alert.new",
+   "subject": "neso.syswarn.electricity-margin-notice.2026-12-08T18:00:00Z-2026-12-08T21:00:00Z",
+   "time": "2026-12-08T10:49:00Z",
+   "title": "NESO: Electricity Margin Notice. Electricity Margin Notice for 18:00 to 21:00 UTC. Margin shortfall 961 MW."
+  },
+  {
+   "detail": {
+    "level": "Electricity Margin Notice",
+    "sourceUrl": "https://bmrs.elexon.co.uk/system-warnings",
+    "type": "Electricity Margin Notice"
+   },
+   "issuer": "NESO",
+   "kind": "alert.end",
+   "subject": "neso.syswarn.electricity-margin-notice.2026-12-08T07:00:00Z-2026-12-08T12:00:00Z",
+   "time": "2026-12-08T09:49:00Z",
+   "title": "NESO: Electricity Margin Notice ended or was removed. Electricity Margin Notice for 07:00 to 12:00 UTC. Margin shortfall 700 MW."
+  },
+  {
+   "detail": {
+    "from": "Electricity Margin Notice",
+    "rawRef": "history/_raw/elexon/2026/12/neso.syswarn.electricity-margin-notice.2026-12-08T07_00_00Z-2026-12-08T12_00_00Z.604b1fceffb4.json",
+    "sourceUrl": "https://bmrs.elexon.co.uk/system-warnings",
+    "to": "Electricity Margin Notice"
+   },
+   "issuer": "NESO",
+   "kind": "alert.update",
+   "subject": "neso.syswarn.electricity-margin-notice.2026-12-08T07:00:00Z-2026-12-08T12:00:00Z",
+   "time": "2026-12-08T06:51:43Z",
+   "title": "NESO updated: Electricity Margin Notice. Electricity Margin Notice for 07:00 to 12:00 UTC. Margin shortfall 700 MW."
+  },
+  {
+   "detail": {
+    "areas": [
+     "GB"
+    ],
+    "level": "Electricity Margin Notice",
+    "rawRef": "history/_raw/elexon/2026/12/neso.syswarn.electricity-margin-notice.2026-12-08T07_00_00Z-2026-12-08T12_00_00Z.b64164d2013d.json",
+    "sourceUrl": "https://bmrs.elexon.co.uk/system-warnings",
+    "type": "Electricity Margin Notice"
+   },
+   "issuer": "NESO",
+   "kind": "alert.new",
+   "subject": "neso.syswarn.electricity-margin-notice.2026-12-08T07:00:00Z-2026-12-08T12:00:00Z",
+   "time": "2026-12-07T22:28:00Z",
+   "title": "NESO: Electricity Margin Notice. Electricity Margin Notice for 07:00 to 12:00 UTC. Margin shortfall 2632 MW."
+  },
+  {
+   "detail": {
+    "areas": [
+     "GB"
+    ],
+    "level": "Electricity Margin Notice",
+    "rawRef": "history/_raw/elexon/2026/12/neso.syswarn.electricity-margin-notice.2026-12-08T12_00_00Z-2026-12-08T21_00_00Z.04697df5d5e5.json",
+    "sourceUrl": "https://bmrs.elexon.co.uk/system-warnings",
+    "type": "Electricity Margin Notice"
+   },
+   "issuer": "NESO",
+   "kind": "alert.new",
+   "subject": "neso.syswarn.electricity-margin-notice.2026-12-08T12:00:00Z-2026-12-08T21:00:00Z",
+   "time": "2026-12-07T22:28:00Z",
+   "title": "NESO: Electricity Margin Notice. Electricity Margin Notice for 12:00 to 21:00 UTC. Margin shortfall 1346 MW."
+  },
+  {
+   "detail": {
+    "direction": "up",
+    "from": "normal",
+    "reason": "Stressed: 2 NESO alerts matching (Electricity Margin Notice, High Risk of Demand Reduction, Negative Reserve Active Power Margin) in force (rule elec.emn v1).",
+    "ruleId": "elec.emn.v1",
+    "to": "stressed"
+   },
+   "kind": "status.change",
+   "subject": "elec.notices",
+   "time": "2026-12-07T22:28:00Z",
+   "title": "NESO system notices in force: normal to stressed. Stressed: 2 NESO alerts matching (Electricity Margin Notice, High Risk of Demand Reduction, Negative Reserve Active Power Margin) in force (rule elec.emn v1)."
+  },
+  {
+   "detail": {
+    "direction": "up",
+    "from": "normal",
+    "reason": "Set by NESO system notices in force. Stressed: 2 NESO alerts matching (Electricity Margin Notice, High Risk of Demand Reduction, Negative Reserve Active Power Margin) in force (rule elec.emn v1).",
+    "ruleId": "elec.emn.v1",
+    "to": "stressed"
+   },
+   "kind": "status.change",
+   "subject": "theme:electricity",
+   "theme": "electricity",
+   "time": "2026-12-07T22:28:00Z",
+   "title": "Electricity: normal to stressed. Set by NESO system notices in force. Stressed: 2 NESO alerts matching (Electricity Margin Notice, High Risk of Demand Reduction, Negative Reserve Active Power Margin) in force (rule elec.emn v1)."
+  }
+ ],
+ "generatedAt": "2026-12-12T15:34:00Z"
+}
