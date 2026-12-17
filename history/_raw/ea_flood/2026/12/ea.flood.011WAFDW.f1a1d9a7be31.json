@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFDW",
+ "description": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
+ "eaAreaName": "Cumbria and Lancashire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011WAFDW",
+  "county": "Cumberland",
+  "notation": "011WAFDW",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011WAFDW/polygon",
+  "riverOrSea": "Derwent, Stonethwaite Beck"
+ },
+ "floodAreaID": "011WAFDW",
+ "isTidal": false,
+ "message": "High lake levels over the next few days may cause flooding. While lake levels are beginning to fall, further rainfall over the next few days may slow this. Locations most affected will be low lying land and roads near the Upper Derwent from Seathwaite to Derwent Water. We are continuing to monitor rainfall, river and lake levels, rain is expected over the next few days but we are not expecting to issue the flood warning. Take care and avoid walking, cycling or driving through flood water. This message will be updated by 10:00AM on Friday 18 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-17T09:36:00",
+ "timeRaised": "2026-12-17T09:36:34",
+ "timeSeverityChanged": "2026-12-16T08:47:00"
+}
