@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/031WAF112",
+ "description": "Upper Teme",
+ "eaAreaName": "West Midlands",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/031WAF112",
+  "county": "Herefordshire, Shropshire",
+  "notation": "031WAF112",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/031WAF112/polygon",
+  "riverOrSea": "River Teme, River Onny, River Corve"
+ },
+ "floodAreaID": "031WAF112",
+ "isTidal": false,
+ "message": "High river levels today may lead to flooding.\n\nFlooding is possible on Friday 18 December. Further rainfall is forecast later today.\n\nFlooding may affect low lying land and roads adjacent the River Teme, River Onny and River Corve and their tributaries. Locations that may be affected include Bishops Castle, Church Stretton, Knighton and Ludlow. Onibury peaked at 1.9m midday on 18/12.\n\nWe are closely monitoring the situation.\n\nTake care and avoid walking, cycling or driving through flood water.\n\nThis message will be updated by 11:00AM on Saturday 19 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-18T15:48:00",
+ "timeRaised": "2026-12-18T15:48:01",
+ "timeSeverityChanged": "2026-12-18T07:25:00"
+}
