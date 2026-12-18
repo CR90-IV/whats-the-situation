@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/122WAC954",
+ "description": "North Sea coast at Bridlington",
+ "eaAreaName": "Yorkshire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/122WAC954",
+  "county": "East Riding of Yorkshire",
+  "notation": "122WAC954",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/122WAC954/polygon",
+  "riverOrSea": "North Sea"
+ },
+ "floodAreaID": "122WAC954",
+ "isTidal": true,
+ "message": "High tides, strong winds and large waves tomorrow may lead to flooding.\u00a0\nFlooding is possible from 12:15 to 16:15 on 19/12/2026.\u00a0\nLocations most affected will be coastal roads and footpaths, and The North Sea coast from Bridlington to Barmston.  Coastal conditions are set to improve into Saturday evening and through the weekend.\u00a0\nWe are closely monitoring the situation .\u00a0\nAvoid beaches and coastal promenades, which may be flooded.  \u00a0\nThis message will be updated by 6:00PM on Saturday 19 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-18T19:20:00",
+ "timeRaised": "2026-12-18T19:20:06",
+ "timeSeverityChanged": "2026-12-18T19:20:00"
+}
