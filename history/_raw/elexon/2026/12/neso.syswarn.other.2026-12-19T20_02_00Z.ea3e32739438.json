@@ -1,0 +1,6 @@
+{
+ "dataset": "SYS_WARN",
+ "publishTime": "2026-12-19T20:02:00Z",
+ "warningType": "OTHER",
+ "warningText": "From : Power System Manager \u2013 NESO Electricity Control Centre\r\\n\r\\nNATIONAL ENERGY SYSTEM OPERATOR NOTIFICATION \r\\n\r\\nNature of Notification\r\\n\r\\nNESO is aware of issues viewing the National Demand Forecasts on the\r\\nElexon-Insights portal. IT staff are working to resolve the issue, but please\r\\nnote that the data is still readily accessible via the Elexon API\r\\n \r\\n \r\\n \r\\n \r\\n \r\\n \r\\n \r\\n \r\\n \r\\n\r\\nNotification Issued at 20:03 hrs on 19/12/2026\r\\n\r\\nIssued by Power System Manager NESO Electricity Control Centre.\r\\n"
+}
