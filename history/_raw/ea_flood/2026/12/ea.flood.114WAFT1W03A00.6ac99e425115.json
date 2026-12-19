@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/114WAFT1W03A00",
+ "description": "North Cornwall Rivers",
+ "eaAreaName": "Devon, Cornwall and the Isles of Scilly",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/114WAFT1W03A00",
+  "county": "Cornwall",
+  "notation": "114WAFT1W03A00",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/114WAFT1W03A00/polygon",
+  "riverOrSea": "River Camel, River Allen, Bodmin Town Leat, River Valency"
+ },
+ "floodAreaID": "114WAFT1W03A00",
+ "isTidal": false,
+ "message": "High river levels today may lead to flooding. \n\nFlooding is possible on Saturday19th December. \n\nRiver levels are high across the area and may respond to further rain. Locations most affected will be low lying land and roads near rivers. Showers, sometimes heavy are forecast for Saturday and Sunday.  Further frontal rain is forecast for Monday. \n\nWe are monitoring rainfall and river levels.   \n\nTake care and avoid walking, cycling or driving through flood water.  \n\nThis message will be updated by 11am on Sunday 20th December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-19T12:44:00",
+ "timeRaised": "2026-12-19T12:44:10",
+ "timeSeverityChanged": "2026-12-18T16:22:00"
+}
