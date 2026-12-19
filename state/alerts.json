@@ -1,0 +1,537 @@
+{
+ "ea_flood": [
+  {
+   "areas": [
+    "Upper Bristol Avon area",
+    "Gloucestershire, South Gloucestershire, Wiltshire",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.112WAFTUBA",
+   "issuedAt": "2026-12-19T09:47:34Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper Bristol Avon area",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.112WAFTUBA.91737fe71beb.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/112WAFTUBA",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Mole and its tributaries from Kinnersley Manor to South Hersham",
+    "Surrey",
+    "Kent, South London and East Sussex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.064WAF32MdleMole",
+   "issuedAt": "2026-12-19T19:41:25Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Mole and its tributaries from Kinnersley Manor to South Hersham",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.064WAF32MdleMole.5b3e3b38263e.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/064WAF32MdleMole",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper Stour and tributaries",
+    "Dorset Council, Somerset, Wiltshire",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.111WAFSTOU",
+   "issuedAt": "2026-12-19T12:20:51Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper Stour and tributaries",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.111WAFSTOU.574a0aaa158b.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/111WAFSTOU",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper River Medway",
+    "East Sussex, Kent, Surrey, West Sussex",
+    "Kent, South London and East Sussex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.064WAF321",
+   "issuedAt": "2026-12-19T15:36:48Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper River Medway",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.064WAF321.1e57e1624490.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/064WAF321",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Axe area",
+    "Devon, Dorset Council, Somerset",
+    "Devon, Cornwall and the Isles of Scilly"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.113WABTW09",
+   "issuedAt": "2026-12-19T13:23:06Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Axe area",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.113WABTW09.575329b80aff.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/113WABTW09",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Rivers Otter and Sid, and Exmouth area",
+    "Devon, Somerset",
+    "Devon, Cornwall and the Isles of Scilly"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.113WABTW08",
+   "issuedAt": "2026-12-19T13:24:00Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Rivers Otter and Sid, and Exmouth area",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.113WABTW08.d19742b6676a.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/113WABTW08",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "West Dorset Rivers and Streams",
+    "Devon, Dorset Council",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.111WAFWDRS",
+   "issuedAt": "2026-12-19T16:11:09Z",
+   "issuer": "Environment Agency",
+   "issuerText": "West Dorset Rivers and Streams",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.111WAFWDRS.00416c853da0.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/111WAFWDRS",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
+    "Surrey, West Sussex",
+    "Kent, South London and East Sussex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.064WAF32UpprMole",
+   "issuedAt": "2026-12-19T19:41:05Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.064WAF32UpprMole.355349344701.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/064WAF32UpprMole",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Rivers Clyst and Culm and their tributaries",
+    "Devon, Somerset",
+    "Devon, Cornwall and the Isles of Scilly"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.113WAFTW07",
+   "issuedAt": "2026-12-19T13:28:34Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Rivers Clyst and Culm and their tributaries",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.113WAFTW07.68e615cb8291.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/113WAFTW07",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Lower Frome and tributaries",
+    "Dorset Council",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.111WAFFROL",
+   "issuedAt": "2026-12-19T17:57:05Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Lower Frome and tributaries",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.111WAFFROL.854da5393d5c.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/111WAFFROL",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper Frome and tributaries",
+    "Dorset Council",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.111WAFFROU",
+   "issuedAt": "2026-12-19T16:14:14Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper Frome and tributaries",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.111WAFFROU.8504d494a357.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/111WAFFROU",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Lugg south of Leominster",
+    "Herefordshire",
+    "West Midlands"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.031WAF116",
+   "issuedAt": "2026-12-19T07:57:17Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Lugg south of Leominster",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.031WAF116.f581f8e5e233.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/031WAF116",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Middle Stour and tributaries",
+    "Dorset Council",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.111WAFSTOM",
+   "issuedAt": "2026-12-19T07:01:19Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Middle Stour and tributaries",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.111WAFSTOM.81021a19f588.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/111WAFSTOM",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "South Somerset Rivers, Upper Reaches",
+    "Dorset Council, Somerset",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.112WAFTSSR",
+   "issuedAt": "2026-12-19T17:13:50Z",
+   "issuer": "Environment Agency",
+   "issuerText": "South Somerset Rivers, Upper Reaches",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.112WAFTSSR.2f5d4ab1038d.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/112WAFTSSR",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper Ouse",
+    "East Sussex, West Sussex",
+    "Solent and South Downs"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.065WAF441",
+   "issuedAt": "2026-12-19T19:37:48Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper Ouse",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.065WAF441.ffc34d31fde4.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/065WAF441",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Western Rother",
+    "Hampshire, West Sussex",
+    "Solent and South Downs"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.065WAF421",
+   "issuedAt": "2026-12-19T19:31:36Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Western Rother",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.065WAF421.d6ce1def7e3f.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/065WAF421",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "South East Somerset Rivers, Upper Reaches",
+    "Dorset Council, Somerset",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.112WAFTSES",
+   "issuedAt": "2026-12-19T17:01:38Z",
+   "issuer": "Environment Agency",
+   "issuerText": "South East Somerset Rivers, Upper Reaches",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.112WAFTSES.d9ed39a1ecd9.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/112WAFTSES",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Tern and Perry catchments",
+    "Shropshire, Staffordshire, Telford and Wrekin",
+    "West Midlands"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.031WAF104",
+   "issuedAt": "2026-12-19T10:33:43Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Tern and Perry catchments",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.031WAF104.fe76c6d86d19.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/031WAF104",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper Teme",
+    "Herefordshire, Shropshire",
+    "West Midlands"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.031WAF112",
+   "issuedAt": "2026-12-19T10:47:34Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper Teme",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.031WAF112.880631f81fc1.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/031WAF112",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper River Tamar",
+    "Cornwall, Devon",
+    "Devon, Cornwall and the Isles of Scilly"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.114WAFT1W10A00",
+   "issuedAt": "2026-12-19T12:43:44Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper River Tamar",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.114WAFT1W10A00.ccd6009b3cc9.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/114WAFT1W10A00",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Chertsey Bourne",
+    "Bracknell Forest, Surrey, Windsor and Maidenhead",
+    "Thames"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.061WAF29Chertsey",
+   "issuedAt": "2026-12-19T18:42:36Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Chertsey Bourne",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.061WAF29Chertsey.a58f111eca35.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/061WAF29Chertsey",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Mid Bristol Avon area",
+    "Bath and North East Somerset, Wiltshire",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.112WAFTMBA",
+   "issuedAt": "2026-12-19T09:51:49Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Mid Bristol Avon area",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.112WAFTMBA.9cc7d9ffbf0e.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/112WAFTMBA",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Adur East Branch",
+    "East Sussex, West Sussex",
+    "Solent and South Downs"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.065WAF433",
+   "issuedAt": "2026-12-19T18:51:35Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Adur East Branch",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.065WAF433.cfbd1cd3acc0.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/065WAF433",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper River Derwent, Stonethwaite Beck and Derwent Water",
+    "Cumberland",
+    "Cumbria and Lancashire"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.011WAFDW",
+   "issuedAt": "2026-12-19T10:06:54Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.011WAFDW.9f85710f0b47.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/011WAFDW",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Seven catchment",
+    "North Yorkshire",
+    "Yorkshire"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.122WAF980",
+   "issuedAt": "2026-12-19T20:40:15Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Seven catchment",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.122WAF980.545a3d038c4a.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/122WAF980",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "North Cornwall Rivers",
+    "Cornwall",
+    "Devon, Cornwall and the Isles of Scilly"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.114WAFT1W03A00",
+   "issuedAt": "2026-12-19T12:44:10Z",
+   "issuer": "Environment Agency",
+   "issuerText": "North Cornwall Rivers",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.114WAFT1W03A00.6ac99e425115.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/114WAFT1W03A00",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "West Cornwall Rivers",
+    "Cornwall",
+    "Devon, Cornwall and the Isles of Scilly"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.114WAFT1W01A00",
+   "issuedAt": "2026-12-19T12:43:11Z",
+   "issuer": "Environment Agency",
+   "issuerText": "West Cornwall Rivers",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.114WAFT1W01A00.ca4f6b672a6e.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/114WAFT1W01A00",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper River Stour",
+    "Kent",
+    "Kent, South London and East Sussex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.064WAF6UpStour",
+   "issuedAt": "2026-12-19T20:56:51Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper River Stour",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.064WAF6UpStour.2ce0b0c3da26.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/064WAF6UpStour",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Uck",
+    "East Sussex",
+    "Solent and South Downs"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.065WAF442",
+   "issuedAt": "2026-12-19T10:32:16Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Uck",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.065WAF442.a5dd7e5f5595.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/065WAF442",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Rother and its tributaries from Turks Bridge to the Royal Military Canal",
+    "East Sussex, Kent",
+    "Kent, South London and East Sussex"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "ea.flood.064WAF351",
+   "issuedAt": "2026-12-19T20:49:13Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Rother and its tributaries from Turks Bridge to the Royal Military Canal",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.064WAF351.3612ed61ea6e.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/064WAF351",
+   "type": "Flood warning service"
+  }
+ ],
+ "elexon": [
+  {
+   "areas": [
+    "GB"
+   ],
+   "fetchedAt": "2026-12-19T22:19:01Z",
+   "id": "neso.syswarn.other.2026-12-19T20:02:00Z",
+   "issuedAt": "2026-12-19T20:02:00Z",
+   "issuer": "NESO",
+   "issuerText": "NATIONAL ENERGY SYSTEM OPERATOR NOTIFICATION",
+   "level": "Information",
+   "rawRef": "history/_raw/elexon/2026/12/neso.syswarn.other.2026-12-19T20_02_00Z.ea3e32739438.json",
+   "sourceId": "elexon.syswarn",
+   "sourceUrl": "https://bmrs.elexon.co.uk/system-warnings",
+   "type": "System warning (other)",
+   "validFrom": "2026-12-19T20:02:00Z",
+   "validTo": "2026-12-20T02:02:00Z"
+  }
+ ],
+ "met_office_warnings": [],
+ "national_gas": [],
+ "neso_cmn": [],
+ "ukhsa_weather_health": []
+}
