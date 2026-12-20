@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF321",
+ "description": "Upper River Medway",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF321",
+  "county": "East Sussex, Kent, Surrey, West Sussex",
+  "notation": "064WAF321",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF321/polygon",
+  "riverOrSea": "River Medway"
+ },
+ "floodAreaID": "064WAF321",
+ "isTidal": false,
+ "message": "The flood alert for the Upper River Medway remains in force. Following further rainfall this afternoon and into the early evening, river levels remain high, although no significant further rises in river levels are expected. We continue to monitor the situation closely and will respond accordingly. This message will be updated by 9:00AM on Monday 21 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-20T16:55:00",
+ "timeRaised": "2026-12-20T16:55:53",
+ "timeSeverityChanged": "2026-12-19T15:36:00"
+}

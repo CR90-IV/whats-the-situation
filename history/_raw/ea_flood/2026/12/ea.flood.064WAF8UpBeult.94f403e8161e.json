@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF8UpBeult",
+ "description": "River Beult from Pluckley and Bethersden to Stilebridge",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF8UpBeult",
+  "county": "Kent",
+  "notation": "064WAF8UpBeult",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF8UpBeult/polygon",
+  "riverOrSea": "River Beult"
+ },
+ "floodAreaID": "064WAF8UpBeult",
+ "isTidal": false,
+ "message": "The flood alert for the River Beult from Pluckley and Bethersden to Stilebridge remains in force. Following further rainfall this afternoon and into the early evening, river levels remain high, although no significant further rises in river levels are expected. We continue to monitor the situation closely and will respond accordingly. This message will be updated by 9:00AM on Monday 21 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-20T17:09:00",
+ "timeRaised": "2026-12-20T17:09:58",
+ "timeSeverityChanged": "2026-12-20T08:23:00"
+}
