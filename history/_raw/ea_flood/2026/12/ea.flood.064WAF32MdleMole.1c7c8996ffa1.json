@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF32MdleMole",
+ "description": "River Mole and its tributaries from Kinnersley Manor to South Hersham",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32MdleMole",
+  "county": "Surrey",
+  "notation": "064WAF32MdleMole",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32MdleMole/polygon",
+  "riverOrSea": "River Mole"
+ },
+ "floodAreaID": "064WAF32MdleMole",
+ "isTidal": false,
+ "message": "The flood alert for the middle Mole remains in force. River levels remain high and are forecast to peak at 6pm tonight. Further rainfall is expected in the next 48 hours but this is not expected to cause further flooding. This message will be updated by 9am tomorrow morning.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-20T16:35:00",
+ "timeRaised": "2026-12-20T16:35:06",
+ "timeSeverityChanged": "2026-12-19T19:41:00"
+}
