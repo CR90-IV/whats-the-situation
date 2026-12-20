@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF8UpBeult",
+ "description": "River Beult from Pluckley and Bethersden to Stilebridge",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF8UpBeult",
+  "county": "Kent",
+  "notation": "064WAF8UpBeult",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF8UpBeult/polygon",
+  "riverOrSea": "River Beult"
+ },
+ "floodAreaID": "064WAF8UpBeult",
+ "isTidal": false,
+ "message": "High river levels this morning may lead to flooding.\nFlooding is possible on Sunday 20 December and throughout today.\nLocations most affected will be properties on and around Moat Road, Uptons Close, Oak Farm Gardens, Ulcombe Road and Brooklands, near the river.\nWe are closely monitoring the situation \nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 6:00PM on Sunday 20 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-20T08:23:00",
+ "timeRaised": "2026-12-20T08:23:37",
+ "timeSeverityChanged": "2026-12-20T08:23:00"
+}

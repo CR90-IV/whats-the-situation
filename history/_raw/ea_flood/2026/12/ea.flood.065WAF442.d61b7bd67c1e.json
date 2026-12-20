@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065WAF442",
+ "description": "River Uck",
+ "eaAreaName": "Solent and South Downs",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF442",
+  "county": "East Sussex",
+  "notation": "065WAF442",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF442/polygon",
+  "riverOrSea": "Uck"
+ },
+ "floodAreaID": "065WAF442",
+ "isTidal": false,
+ "message": "The River Uck is currently high and rising following rain Sunday morning. From 08:00 20/12/2026 flood impacts could affect gardens of riverside properties near the White Hart pub, Buxted, and Hempstead Mill, Uckfield. As well as fields and rural roads. From 13:00 20/12/2026 fields and gardens in Isfield may also experience minor flood impacts. Only minimal flood impacts are expected in Uckfield. A few showers are possible Sunday morning, clearing Sunday afternoon. River levels should begin to fall by 15:00 20/12/2026 in Buxted, by 17:00 20/12/2026 in Uckfield, and by 22:00 20/12/2026 in Isfield. Another band of rain is forecast Monday afternoon, which will cause river levels to rise again, and minor flood impacts could reappear. From Tuesday flood risk should slowly ease. We are closely monitoring the situation. Consider activating any flood protection products you may have. Install flood protection products in Buxted and Isfield. This message will be updated by 13:00 21/12/2026.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-20T08:29:00",
+ "timeRaised": "2026-12-20T08:29:44",
+ "timeSeverityChanged": "2026-12-18T18:18:00"
+}

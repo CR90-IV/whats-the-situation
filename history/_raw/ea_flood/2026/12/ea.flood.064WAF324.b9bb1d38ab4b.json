@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF324",
+ "description": "Rivers Eden and Eden Brook",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF324",
+  "county": "Kent, Surrey, West Sussex",
+  "notation": "064WAF324",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF324/polygon",
+  "riverOrSea": "Eden, Eden Brook"
+ },
+ "floodAreaID": "064WAF324",
+ "isTidal": false,
+ "message": "Rising river levels this morning may lead to flooding.\nFlooding is possible from the morning of Sunday 20 December and throughout the day\nLocations most affected will be low lying land and roads close to rivers, particularly on and around Water Lane and Haxted Road.\nWe are closely monitoring the situation \nTake care and avoid walking, cycling or driving through flood water.  \nThis message will be updated by 6:00PM on Sunday 20 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-20T08:30:00",
+ "timeRaised": "2026-12-20T08:30:39",
+ "timeSeverityChanged": "2026-12-20T08:30:00"
+}
