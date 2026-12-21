@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065WAF451",
+ "description": "Cuckmere River",
+ "eaAreaName": "Solent and South Downs",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF451",
+  "county": "East Sussex",
+  "notation": "065WAF451",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF451/polygon",
+  "riverOrSea": "Cuckmere River"
+ },
+ "floodAreaID": "065WAF451",
+ "isTidal": false,
+ "message": "The Cuckmere River is currently higher than normal, following the weekend's rain. Minor flooding will continue to affect fields and rural roads, including near North Street and River Lane, Alfriston. Another band of rain is forecast Monday afternoon, clearing by 22:00 21/12/2026. River levels are expected to rise again, probably to similar levels seen Sunday. From 20:00 21/12/2026 minor flooding could affect affect fields and gardens near Mill Lane, and Station Road, Hellingly. From 22:00, minor flooding could affect gardens of Church Lane and Church Road, Hellingly. Very little rainfall is predicted Tuesday through to Friday. River levels should begin to fall by 07:00 22/12/2026 in Hellingly, and 15:00 22/12/2026 in Alfriston. From Wednesday flood risk should slowly ease. We are closely monitoring the situation. Don't put yourself or others at risk. Avoid roads that flood (Mill Ln Church Rd Hellingly, North St Alfriston). This message will be updated by 13:00 22/12/2026.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-21T11:33:00",
+ "timeRaised": "2026-12-21T11:33:52",
+ "timeSeverityChanged": "2026-12-20T07:47:00"
+}
