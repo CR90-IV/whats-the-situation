@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF324",
+ "description": "Rivers Eden and Eden Brook",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF324",
+  "county": "Kent, Surrey, West Sussex",
+  "notation": "064WAF324",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF324/polygon",
+  "riverOrSea": "Eden, Eden Brook"
+ },
+ "floodAreaID": "064WAF324",
+ "isTidal": false,
+ "message": "The flood alert for the Rivers Eden and Eden Brook remains in force. Rainfall this afternoon has been less intense than anticipated but is expected to continue into the evening. Weather conditions are expected to improve tomorrow, Tuesday 22 December. We continue to monitor the situation closely and will respond accordingly. This message will be updated by 9:00am on Tuesday 22 December, or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-21T17:59:00",
+ "timeRaised": "2026-12-21T17:59:21",
+ "timeSeverityChanged": "2026-12-20T08:30:00"
+}

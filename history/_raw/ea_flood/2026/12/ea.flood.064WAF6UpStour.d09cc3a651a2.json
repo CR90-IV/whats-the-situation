@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF6UpStour",
+ "description": "Upper River Stour",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF6UpStour",
+  "county": "Kent",
+  "notation": "064WAF6UpStour",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF6UpStour/polygon",
+  "riverOrSea": "Great Stour, East Stour, Aylesford Stream, Ruckinge Dyke, Whitewater Dyke, Stour"
+ },
+ "floodAreaID": "064WAF6UpStour",
+ "isTidal": false,
+ "message": "The flood alert for the Upper River Stour remains in force. Rainfall this afternoon has been less intense than anticipated but is expected to continue into the evening. Weather conditions are expected to improve tomorrow, Tuesday 22 December. We continue to monitor the situation closely and will respond accordingly. This message will be updated by 9:00am on Tuesday 22 December, or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-21T17:51:00",
+ "timeRaised": "2026-12-21T17:51:45",
+ "timeSeverityChanged": "2026-12-19T20:56:00"
+}
