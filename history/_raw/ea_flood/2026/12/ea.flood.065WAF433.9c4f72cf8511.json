@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065WAF433",
+ "description": "River Adur East Branch",
+ "eaAreaName": "Solent and South Downs",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF433",
+  "county": "East Sussex, West Sussex",
+  "notation": "065WAF433",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF433/polygon",
+  "riverOrSea": "Adur"
+ },
+ "floodAreaID": "065WAF433",
+ "isTidal": false,
+ "message": "The River Adur is currently higher than normal, following the weekend's rain. Minor flooding will continue to affect fields. Another band of rain is forecast Monday afternoon, clearing by 22:00 21/12/2026. River levels are expected to rise again, probably peaking a little lower than Sunday. It is possible minor flood impacts could affect the A281 at Mock Bridge, near Shermanbury, and possibly gardens of properties near Mock Bridge. From 02:00 on Tuesday 22/12/2026 minor flooding could again affect the above locations. Very little rainfall is predicted Tuesday through to Friday. River levels should begin to fall by 10:00 on Tuesday 22/12/2026. From Wednesday flood risk should slowly ease. We are closely monitoring the situation. Consider activating any flood protection products you may have. Avoid roads that flood, including the A281 at Mock Bridge. This message will be updated by 13:00 22/12/2026.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-21T11:06:00",
+ "timeRaised": "2026-12-21T11:06:40",
+ "timeSeverityChanged": "2026-12-19T18:51:00"
+}
