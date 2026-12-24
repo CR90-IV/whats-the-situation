@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/013WATDEE",
+ "description": "Dee Estuary from Parkgate to Chester",
+ "eaAreaName": "Greater Manchester, Merseyside and Cheshire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013WATDEE",
+  "county": "Cheshire West and Chester, Wirral",
+  "notation": "013WATDEE",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013WATDEE/polygon",
+  "riverOrSea": "Dee Estuary"
+ },
+ "floodAreaID": "013WATDEE",
+ "isTidal": true,
+ "message": "Higher than normal tides over the next three days may lead to flooding.\u00a0\nFlooding is possible over the next four days, with the highest tide expected around Midday on Saturday 26 December 2026.\u00a0\nLocations most affected will be low lying land and roads around the Dee Estuary.\u00a0\nWe are closely monitoring the situation and will provide updated messaging during this period of high tides.\u00a0\nAvoid using low lying footpaths and any bridges near local watercourses. Do not attempt to walk or drive through flood water.\u00a0\nThis message will be updated by 10:00AM on Friday 25 December or as the situation changes.\n\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-24T10:30:00",
+ "timeRaised": "2026-12-24T10:30:54",
+ "timeSeverityChanged": "2026-12-24T10:30:00"
+}
