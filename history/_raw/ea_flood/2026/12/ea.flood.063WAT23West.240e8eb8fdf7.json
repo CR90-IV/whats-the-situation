@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/063WAT23West",
+ "description": "Tidal Thames riverside from Putney Bridge to Teddington Weir",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/063WAT23West",
+  "county": "Greater London, Hammersmith and Fulham, Hounslow, Richmond upon Thames, Wandsworth",
+  "notation": "063WAT23West",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/063WAT23West/polygon",
+  "riverOrSea": "River Thames"
+ },
+ "floodAreaID": "063WAT23West",
+ "isTidal": true,
+ "message": "River levels are expected to be high as a result of spring tides.\n\nThe next high tide at Richmond at 2:45 AM on 25/12/2026, may result in brief low-level flooding of riverside roads and open spaces.\n\nAstronomical tide levels are rising. The river flow at Teddington Weir is 50 cubic metres per second and is steady. We anticipate the flows to remain steady for the next\u00a0few days.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-24T15:47:00",
+ "timeRaised": "2026-12-24T15:47:23",
+ "timeSeverityChanged": "2026-12-24T08:18:00"
+}
