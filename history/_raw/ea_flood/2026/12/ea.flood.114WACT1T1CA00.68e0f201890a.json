@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/114WACT1T1CA00",
+ "description": "South Cornwall coast from Gribbin Head to Rame Head",
+ "eaAreaName": "Devon, Cornwall and the Isles of Scilly",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/114WACT1T1CA00",
+  "county": "Cornwall",
+  "notation": "114WACT1T1CA00",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/114WACT1T1CA00/polygon",
+  "riverOrSea": "South Cornwall Coast"
+ },
+ "floodAreaID": "114WACT1T1CA00",
+ "isTidal": true,
+ "message": "High tides tomorrow morning may lead to flooding.\u00a0\nFlooding is possible up to 1 hour either side of the morning high tide on Boxing Day, Saturday 26th December.\u00a0\nAreas particularly at risk include low lying areas including Fore Street, Town Quay, Albert Quay and Caffa Mill Car park at Fowey, Quay Street and Recreation ground at Lostwithiel, Polperro Harbour, Quay Road and The Quay at Looe, B3247 at Seaton.\n\nThe high tide at Plymouth on Saturday is at 07:06, with a forecast tide level of 2.7mAOD, which is around 0.2m above tide table levels. Times and heights of high tide will vary along the coast. Force 6 South Westerly winds and offshore waves of around 2.3m are forecast over high tide.\n\nCoastal conditions should ease for Saturday evening's high tide.\u00a0\nWe are closely monitoring the situation .\u00a0\nAvoid coastal roads, footpaths and carparks, which may be flooded.  \u00a0\nThis message will be updated by 12:00PM on Saturday 26 December or as the situation changes.\n\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-25T09:55:00",
+ "timeRaised": "2026-12-25T09:55:51",
+ "timeSeverityChanged": "2026-12-25T09:55:00"
+}
