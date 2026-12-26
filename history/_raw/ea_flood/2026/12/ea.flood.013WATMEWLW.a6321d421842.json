@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/013WATMEWLW",
+ "description": "Mersey Estuary from Liverpool and Wirral to Widnes",
+ "eaAreaName": "Greater Manchester, Merseyside and Cheshire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013WATMEWLW",
+  "county": "Cheshire West and Chester, Halton, Knowsley, Liverpool, Sefton, Wirral",
+  "notation": "013WATMEWLW",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013WATMEWLW/polygon",
+  "riverOrSea": "Mersey Estuary"
+ },
+ "floodAreaID": "013WATMEWLW",
+ "isTidal": true,
+ "message": "Higher than normal tides today may lead to flooding.  \nFlooding is possible today, with the highest tide expected around Midday on Saturday 26 December 2026.\nFlooding is possible of low lying lands and roads at the following locations:\u202f \nHale Village, between 01:00 PM and 01:30 PM\u202f \nIt is possible that river levels may affect Town Lane in Hale Village today.\u202f\u202f\u202f\u202f\nWe are closely monitoring the situation and will provide updated messaging during this period of high tides.\nWe are liaising with emergency services and local authorities.\u202f\nAvoid using low lying footpaths and any bridges near local watercourses and do not attempt to walk or drive through flood water.\u202f\nThis message will be updated by 10:00 on Sunday 27 December, or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-26T10:09:00",
+ "timeRaised": "2026-12-26T10:09:12",
+ "timeSeverityChanged": "2026-12-24T10:26:00"
+}

@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/013FWTTME12",
+ "description": "Irish Sea at New Brighton",
+ "eaAreaName": "Greater Manchester, Merseyside and Cheshire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013FWTTME12",
+  "county": "Wirral",
+  "notation": "013FWTTME12",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013FWTTME12/polygon",
+  "riverOrSea": "Irish Sea"
+ },
+ "floodAreaID": "013FWTTME12",
+ "isTidal": true,
+ "message": "High tides are expected to cause flooding this afternoon. \nFlooding is expected between 12:00 PM and 02:00 PM. \nLocations most affected will be Marine Point Leisure and Retail Park. Following today, tides are falling and we are not currently expecting to issue further flood alerts and flood warnings. \nWe are closely monitoring the situation . \nAvoid coastal roads, footpaths and carparks, which may be flooded. Do not attempt to walk or drive through flood water. \nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\n",
+ "severity": "Flood warning",
+ "severityLevel": 2,
+ "timeMessageChanged": "2026-12-26T10:11:00",
+ "timeRaised": "2026-12-26T10:11:21",
+ "timeSeverityChanged": "2026-12-26T10:11:00"
+}

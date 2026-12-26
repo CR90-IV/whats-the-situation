@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/013FWTTCH3",
+ "description": "Mersey Estuary at Arpley Bridge, Warrington",
+ "eaAreaName": "Greater Manchester, Merseyside and Cheshire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013FWTTCH3",
+  "county": "Warrington",
+  "notation": "013FWTTCH3",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013FWTTCH3/polygon",
+  "riverOrSea": "Mersey Estuary"
+ },
+ "floodAreaID": "013FWTTCH3",
+ "isTidal": true,
+ "message": "High tides are expected to cause flooding this afternoon. \nFlooding is expected between 01:45 PM and 02:15 PM. \nLocations most affected will be parts of Chester Road, Arpley Road and underneath Arpley Railway Bridge.\nFollowing today, tides are falling and we are not currently expecting to issue further flood alerts and flood warnings. \nWe are closely monitoring the situation  \nAvoid using low lying footpaths and any bridges near local watercourses.  \nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\n",
+ "severity": "Flood warning",
+ "severityLevel": 2,
+ "timeMessageChanged": "2026-12-26T10:11:00",
+ "timeRaised": "2026-12-26T10:11:58",
+ "timeSeverityChanged": "2026-12-26T10:11:00"
+}

@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/013WACNBH",
+ "description": "Irish Sea from New Brighton to Hoylake",
+ "eaAreaName": "Greater Manchester, Merseyside and Cheshire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013WACNBH",
+  "county": "Wirral",
+  "notation": "013WACNBH",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/013WACNBH/polygon",
+  "riverOrSea": "Irish Sea"
+ },
+ "floodAreaID": "013WACNBH",
+ "isTidal": true,
+ "message": "Higher than normal tides today may lead to flooding. \nFlooding is possible today, with the highest tide expected around Midday on Saturday 26 December 2026.  \nLocations most affected will be low lying land and roads at the head of the Wirral from Hoylake to New Brighton, including parts of Leasowe and Wallasey. Spray overtopping will occur on Kings Parade between 12:00 PM and 02:00 PM.\nWe are closely monitoring the situation and will provide updated messaging during this period of high tides. \nAvoid using low lying footpaths and any bridges near local watercourses. Do not attempt to walk or drive through flood water. \nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-26T10:07:00",
+ "timeRaised": "2026-12-26T10:07:44",
+ "timeSeverityChanged": "2026-12-24T10:27:00"
+}
