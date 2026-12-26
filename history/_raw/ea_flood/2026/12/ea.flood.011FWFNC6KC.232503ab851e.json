@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011FWFNC6KC",
+ "description": "Keswick Campsite",
+ "eaAreaName": "Cumbria and Lancashire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011FWFNC6KC",
+  "county": "Cumberland",
+  "notation": "011FWFNC6KC",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011FWFNC6KC/polygon",
+  "riverOrSea": "Derwentwater"
+ },
+ "floodAreaID": "011FWFNC6KC",
+ "isTidal": false,
+ "message": "High water levels are expected to cause flooding today.\u00a0\nFlooding is expected on Saturday 26 December .\u00a0\nLocations most affected will be Keswick Campsite flooding from the lake.\u00a0\nWe are closely monitoring the situation .\u00a0\nTake care and avoid walking, cycling or driving through flood water.  \u00a0\nThis message will be updated by 10:00AM on Sunday 27 December or as the situation changes.\u00a0\n",
+ "severity": "Flood warning",
+ "severityLevel": 2,
+ "timeMessageChanged": "2026-12-26T08:32:00",
+ "timeRaised": "2026-12-26T08:32:35",
+ "timeSeverityChanged": "2026-12-26T08:32:00"
+}

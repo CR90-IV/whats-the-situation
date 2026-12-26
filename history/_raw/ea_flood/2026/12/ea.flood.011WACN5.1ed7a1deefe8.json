@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WACN5",
+ "description": "Coast at Barrow in Furness",
+ "eaAreaName": "Cumbria and Lancashire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011WACN5",
+  "county": "Westmorland and Furness",
+  "notation": "011WACN5",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011WACN5/polygon",
+  "riverOrSea": "Irish Sea"
+ },
+ "floodAreaID": "011WACN5",
+ "isTidal": true,
+ "message": "High tides today may lead to flooding.\u00a0\nFlooding is possible from 10:30 to 14:30 on Saturday 26th December.\u00a0\nLocations most affected will be coastal roads and footpaths along the coastline at Barrow in Furness\u00a0\nWe are closely monitoring the situation .\u00a0\nTake care and avoid walking, cycling or driving through flood water.  \u00a0\nThis message will be updated by 4:00PM on Saturday 26 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-26T08:29:00",
+ "timeRaised": "2026-12-26T08:29:07",
+ "timeSeverityChanged": "2026-12-26T08:29:00"
+}

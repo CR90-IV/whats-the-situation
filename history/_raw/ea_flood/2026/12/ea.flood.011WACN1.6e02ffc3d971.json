@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WACN1",
+ "description": "Coast from Gretna to Silloth",
+ "eaAreaName": "Cumbria and Lancashire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011WACN1",
+  "county": "Cumberland",
+  "notation": "011WACN1",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011WACN1/polygon",
+  "riverOrSea": "Irish Sea"
+ },
+ "floodAreaID": "011WACN1",
+ "isTidal": true,
+ "message": "High tides today may lead to flooding.\u00a0\nFlooding is possible from 11.00am to 15.00pm on Saturday 26th December.\u00a0\nFlooding is possible for low lying land and roads along the coastline from Gretna to Silloth including Port Carlisle and Angerton.\nLocations most affected will be coastal roads and footpaths.\u00a0\nWe are closing flood gates .\u00a0\nTake care and avoid walking, cycling or driving through flood water.  \u00a0\nThis message will be updated by 3:30PM on Saturday 26 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-26T08:31:00",
+ "timeRaised": "2026-12-26T08:31:34",
+ "timeSeverityChanged": "2026-12-26T08:31:00"
+}
