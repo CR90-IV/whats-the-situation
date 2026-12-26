@@ -1,0 +1,383 @@
+{
+ "ea_flood": [
+  {
+   "areas": [
+    "Upper Bristol Avon area",
+    "Gloucestershire, South Gloucestershire, Wiltshire",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.112WAFTUBA",
+   "issuedAt": "2026-12-26T15:39:54Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper Bristol Avon area",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.112WAFTUBA.58a296bbebde.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/112WAFTUBA",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Mid Bristol Avon area",
+    "Bath and North East Somerset, Wiltshire",
+    "Wessex"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.112WAFTMBA",
+   "issuedAt": "2026-12-26T15:42:56Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Mid Bristol Avon area",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.112WAFTMBA.dd4d1eb25df8.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/112WAFTMBA",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper River Derwent, Stonethwaite Beck and Derwent Water",
+    "Cumberland",
+    "Cumbria and Lancashire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.011WAFDW",
+   "issuedAt": "2026-12-26T10:31:15Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper River Derwent, Stonethwaite Beck and Derwent Water",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.011WAFDW.f7fe20b1dc99.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/011WAFDW",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Rede",
+    "Northumberland",
+    "North East"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.121WAF907",
+   "issuedAt": "2026-12-26T12:48:27Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Rede",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.121WAF907.d0c451b3bf6b.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/121WAF907",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Hunstanton coast in Norfolk",
+    "Norfolk",
+    "East Anglia"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.052WATCSTHUN",
+   "issuedAt": "2026-12-24T09:32:08Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Hunstanton coast in Norfolk",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.052WATCSTHUN.501901ddb493.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/052WATCSTHUN",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "South Hayling and South Eastoke seafront",
+    "Hampshire",
+    "Solent and South Downs"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.065FWC1602",
+   "issuedAt": "2026-12-25T16:30:28Z",
+   "issuer": "Environment Agency",
+   "issuerText": "South Hayling and South Eastoke seafront",
+   "level": "Flood warning",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.065FWC1602.08c7713d997c.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/065FWC1602",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Mersey Estuary at Warrington",
+    "Halton, Warrington",
+    "Greater Manchester, Merseyside and Cheshire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.013WATMEW",
+   "issuedAt": "2026-12-26T10:10:01Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Mersey Estuary at Warrington",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.013WATMEW.e79f40963551.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/013WATMEW",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "The tidal Rivers Bure, Ant and Thurne",
+    "Norfolk",
+    "East Anglia"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.054WATBT1",
+   "issuedAt": "2026-12-26T07:59:14Z",
+   "issuer": "Environment Agency",
+   "issuerText": "The tidal Rivers Bure, Ant and Thurne",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.054WATBT1.3dd64a78a599.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT1",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Keswick Campsite",
+    "Cumberland",
+    "Cumbria and Lancashire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.011FWFNC6KC",
+   "issuedAt": "2026-12-26T08:32:35Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Keswick Campsite",
+   "level": "Flood warning",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.011FWFNC6KC.232503ab851e.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/011FWFNC6KC",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper River Tees",
+    "County Durham, Darlington, North Yorkshire, Westmorland and Furness",
+    "North East"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.121WAF924",
+   "issuedAt": "2026-12-26T12:58:09Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper River Tees",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.121WAF924.c01d55fa579b.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/121WAF924",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Rivers Wampool and Ellen",
+    "Cumberland",
+    "Cumbria and Lancashire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.011WAFWE",
+   "issuedAt": "2026-12-26T11:45:10Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Rivers Wampool and Ellen",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.011WAFWE.c2137e31f626.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/011WAFWE",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Rivers Duddon, Crake and Mill Beck",
+    "Cumberland, Westmorland and Furness",
+    "Cumbria and Lancashire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.011WAFDU",
+   "issuedAt": "2026-12-26T12:38:29Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Rivers Duddon, Crake and Mill Beck",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.011WAFDU.fd4772e79375.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/011WAFDU",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Rivers Kent and Bela",
+    "Lancashire, Westmorland and Furness",
+    "Cumbria and Lancashire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.011WAFKB",
+   "issuedAt": "2026-12-26T11:31:37Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Rivers Kent and Bela",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.011WAFKB.dfe37aa71b3b.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/011WAFKB",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Rivers Brathay, Rothay and Winster",
+    "Westmorland and Furness",
+    "Cumbria and Lancashire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.011WAFBR",
+   "issuedAt": "2026-12-26T09:11:11Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Rivers Brathay, Rothay and Winster",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.011WAFBR.d4cc88bd44fc.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/011WAFBR",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Rivers Ehen, Calder, Irt and Esk",
+    "Cumberland",
+    "Cumbria and Lancashire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.011WAFED",
+   "issuedAt": "2026-12-26T10:11:17Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Rivers Ehen, Calder, Irt and Esk",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.011WAFED.502f576dfa14.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/011WAFED",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Irish Sea from New Brighton to Hoylake",
+    "Wirral",
+    "Greater Manchester, Merseyside and Cheshire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.013WACNBH",
+   "issuedAt": "2026-12-26T10:07:44Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Irish Sea from New Brighton to Hoylake",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.013WACNBH.1882501aee65.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/013WACNBH",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Irish Sea from Hilbre Island to Heswall",
+    "Cheshire West and Chester, Wirral",
+    "Greater Manchester, Merseyside and Cheshire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.013WACHIH",
+   "issuedAt": "2026-12-26T10:10:39Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Irish Sea from Hilbre Island to Heswall",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.013WACHIH.56a5cf4a6da3.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/013WACHIH",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Irish Sea at New Brighton",
+    "Wirral",
+    "Greater Manchester, Merseyside and Cheshire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.013FWTTME12",
+   "issuedAt": "2026-12-26T10:11:21Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Irish Sea at New Brighton",
+   "level": "Flood warning",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.013FWTTME12.75bf98048b7b.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/013FWTTME12",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Mersey Estuary from Liverpool and Wirral to Widnes",
+    "Cheshire West and Chester, Halton, Knowsley, Liverpool, Sefton, Wirral",
+    "Greater Manchester, Merseyside and Cheshire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.013WATMEWLW",
+   "issuedAt": "2026-12-26T10:09:12Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Mersey Estuary from Liverpool and Wirral to Widnes",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.013WATMEWLW.a6321d421842.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/013WATMEWLW",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Rivers Cocker, Marron and Derwent",
+    "Cumberland",
+    "Cumbria and Lancashire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.011WAFCD",
+   "issuedAt": "2026-12-26T11:28:59Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Rivers Cocker, Marron and Derwent",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.011WAFCD.1fbba14f3354.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/011WAFCD",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Mersey Estuary at Arpley Bridge, Warrington",
+    "Warrington",
+    "Greater Manchester, Merseyside and Cheshire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.013FWTTCH3",
+   "issuedAt": "2026-12-26T10:11:58Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Mersey Estuary at Arpley Bridge, Warrington",
+   "level": "Flood warning",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.013FWTTCH3.48d5fd620b00.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/013FWTTCH3",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Dee Estuary from Parkgate to Chester",
+    "Cheshire West and Chester, Wirral",
+    "Greater Manchester, Merseyside and Cheshire"
+   ],
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "ea.flood.013WATDEE",
+   "issuedAt": "2026-12-26T10:05:47Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Dee Estuary from Parkgate to Chester",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2026/12/ea.flood.013WATDEE.ab749c48a11c.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/013WATDEE",
+   "type": "Flood warning service"
+  }
+ ],
+ "elexon": [],
+ "met_office_warnings": [],
+ "national_gas": [],
+ "neso_cmn": [],
+ "ukhsa_weather_health": []
+}

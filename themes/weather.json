@@ -1,0 +1,427 @@
+{
+ "alerts": [],
+ "assessment": {
+  "confidenceNotes": [],
+  "indicator": "theme:weather",
+  "inputs": [
+   {
+    "name": "Active Met Office alerts matching (Yellow)",
+    "observedAt": "2026-12-26T16:19:01Z",
+    "source": "official alerts in force",
+    "unit": "count",
+    "value": 0.0
+   },
+   {
+    "name": "Active Met Office alerts matching (Amber)",
+    "observedAt": "2026-12-26T16:19:01Z",
+    "source": "official alerts in force",
+    "unit": "count",
+    "value": 0.0
+   },
+   {
+    "name": "Active Met Office alerts matching (Red)",
+    "observedAt": "2026-12-26T16:19:01Z",
+    "source": "official alerts in force",
+    "unit": "count",
+    "value": 0.0
+   }
+  ],
+  "previousStatus": "watch",
+  "reason": "Set by Met Office Weather Warnings in force. Normal: no rule fired. 3 of 3 rules checked.",
+  "ruleId": "none",
+  "ruleText": "Theme status is the highest status of its indicators. Set by: Met Office Weather Warnings in force.",
+  "rulesChecked": [
+   "weather.yellow.v1",
+   "weather.amber.v1",
+   "weather.red.v1",
+   "health.wha.yellow.v1",
+   "health.wha.amber.v1",
+   "health.wha.red.v1"
+  ],
+  "since": "2026-12-26T14:04:01Z",
+  "stale": false,
+  "status": "normal",
+  "triggeredByAlerts": []
+ },
+ "extras": {
+  "met_office_warnings": {
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "mapRegions": {}
+  },
+  "ukhsa_weather_health": {
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "regions": {
+    "cold": [
+     {
+      "code": "E12000001",
+      "name": "North East",
+      "refreshed": "2026-12-13T09:00:00Z",
+      "status": "Green"
+     },
+     {
+      "code": "E12000002",
+      "name": "North West",
+      "refreshed": "2026-12-13T09:00:00Z",
+      "status": "Green"
+     },
+     {
+      "code": "E12000003",
+      "name": "Yorkshire and The Humber",
+      "refreshed": "2026-12-13T09:00:00Z",
+      "status": "Green"
+     },
+     {
+      "code": "E12000004",
+      "name": "East Midlands",
+      "refreshed": "2026-12-13T09:00:00Z",
+      "status": "Green"
+     },
+     {
+      "code": "E12000005",
+      "name": "West Midlands",
+      "refreshed": "2026-12-13T09:00:00Z",
+      "status": "Green"
+     },
+     {
+      "code": "E12000006",
+      "name": "East of England",
+      "refreshed": "2026-12-13T09:00:00Z",
+      "status": "Green"
+     },
+     {
+      "code": "E12000007",
+      "name": "London",
+      "refreshed": "2026-12-13T09:00:00Z",
+      "status": "Green"
+     },
+     {
+      "code": "E12000008",
+      "name": "South East",
+      "refreshed": "2026-12-13T09:00:00Z",
+      "status": "Green"
+     },
+     {
+      "code": "E12000009",
+      "name": "South West",
+      "refreshed": "2026-12-13T09:00:00Z",
+      "status": "Green"
+     }
+    ],
+    "heat": [
+     {
+      "code": "E12000001",
+      "name": "North East",
+      "refreshed": "2026-08-18T09:00:00+01:00",
+      "status": "Green"
+     },
+     {
+      "code": "E12000002",
+      "name": "North West",
+      "refreshed": "2026-08-18T09:00:00+01:00",
+      "status": "Green"
+     },
+     {
+      "code": "E12000003",
+      "name": "Yorkshire and The Humber",
+      "refreshed": "2026-08-18T09:00:00+01:00",
+      "status": "Green"
+     },
+     {
+      "code": "E12000004",
+      "name": "East Midlands",
+      "refreshed": "2026-08-18T09:00:00+01:00",
+      "status": "Green"
+     },
+     {
+      "code": "E12000005",
+      "name": "West Midlands",
+      "refreshed": "2026-08-18T09:00:00+01:00",
+      "status": "Green"
+     },
+     {
+      "code": "E12000006",
+      "name": "East of England",
+      "refreshed": "2026-08-18T09:00:00+01:00",
+      "status": "Green"
+     },
+     {
+      "code": "E12000007",
+      "name": "London",
+      "refreshed": "2026-08-18T09:00:00+01:00",
+      "status": "Green"
+     },
+     {
+      "code": "E12000008",
+      "name": "South East",
+      "refreshed": "2026-08-18T09:00:00+01:00",
+      "status": "Green"
+     },
+     {
+      "code": "E12000009",
+      "name": "South West",
+      "refreshed": "2026-08-18T09:00:00+01:00",
+      "status": "Green"
+     }
+    ]
+   }
+  }
+ },
+ "generatedAt": "2026-12-26T16:19:01Z",
+ "icon": "wind",
+ "id": "weather",
+ "indicators": [
+  {
+   "alertIds": [],
+   "assessment": {
+    "confidenceNotes": [],
+    "indicator": "weather.warnings",
+    "inputs": [
+     {
+      "name": "Active Met Office alerts matching (Yellow)",
+      "observedAt": "2026-12-26T16:19:01Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     },
+     {
+      "name": "Active Met Office alerts matching (Amber)",
+      "observedAt": "2026-12-26T16:19:01Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     },
+     {
+      "name": "Active Met Office alerts matching (Red)",
+      "observedAt": "2026-12-26T16:19:01Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     }
+    ],
+    "previousStatus": "watch",
+    "reason": "Normal: no rule fired. 3 of 3 rules checked.",
+    "ruleId": "none",
+    "ruleText": "No rule fired. [weather.yellow v1] Watch when any Met Office yellow warning is in force in GB. [weather.amber v1] Stressed when any Met Office amber warning is in force in GB. [weather.red v1] Critical when any Met Office red warning is in force in GB.",
+    "rulesChecked": [
+     "weather.yellow.v1",
+     "weather.amber.v1",
+     "weather.red.v1"
+    ],
+    "since": "2026-12-26T14:04:01Z",
+    "stale": false,
+    "status": "normal",
+    "triggeredByAlerts": []
+   },
+   "decimals": 0,
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "weather.warnings",
+   "kind": "alerts",
+   "label": "Met Office Weather Warnings in force",
+   "sourceIds": [
+    "met_office_warnings"
+   ],
+   "stale": false,
+   "unit": "in force",
+   "value": 0
+  },
+  {
+   "alertIds": [],
+   "assessment": {
+    "confidenceNotes": [],
+    "indicator": "health.wha",
+    "inputs": [
+     {
+      "name": "Active UKHSA alerts matching (Yellow)",
+      "observedAt": "2026-12-26T16:19:01Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     },
+     {
+      "name": "Active UKHSA alerts matching (Amber)",
+      "observedAt": "2026-12-26T16:19:01Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     },
+     {
+      "name": "Active UKHSA alerts matching (Red)",
+      "observedAt": "2026-12-26T16:19:01Z",
+      "source": "official alerts in force",
+      "unit": "count",
+      "value": 0.0
+     }
+    ],
+    "previousStatus": "watch",
+    "reason": "Normal: no rule fired. 3 of 3 rules checked.",
+    "ruleId": "none",
+    "ruleText": "No rule fired. [health.wha.yellow v1] Watch when any UKHSA yellow heat-health or cold-health alert is in force. [health.wha.amber v1] Stressed when any UKHSA amber heat-health or cold-health alert is in force. [health.wha.red v1] Critical when any UKHSA red heat-health or cold-health alert is in force.",
+    "rulesChecked": [
+     "health.wha.yellow.v1",
+     "health.wha.amber.v1",
+     "health.wha.red.v1"
+    ],
+    "since": "2026-12-13T09:19:01Z",
+    "stale": false,
+    "status": "normal",
+    "triggeredByAlerts": []
+   },
+   "decimals": 0,
+   "fetchedAt": "2026-12-26T16:19:01Z",
+   "id": "health.wha",
+   "kind": "alerts",
+   "label": "UKHSA weather-health alerts in force",
+   "sourceIds": [
+    "ukhsa_weather_health"
+   ],
+   "stale": false,
+   "tooltip": "Heat-health and cold-health alerts. England only.",
+   "unit": "in force",
+   "value": 0
+  }
+ ],
+ "rules": [
+  {
+   "condition": {
+    "issuer": "Met Office",
+    "levels": [
+     "Yellow"
+    ],
+    "type": "alert_active"
+   },
+   "id": "weather.yellow",
+   "indicator": "weather.warnings",
+   "level": "watch",
+   "plainText": "Watch when any Met Office yellow warning is in force in GB.",
+   "rationale": "Plan section 7 first-draft table.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "Met Office",
+    "levels": [
+     "Amber"
+    ],
+    "type": "alert_active"
+   },
+   "id": "weather.amber",
+   "indicator": "weather.warnings",
+   "level": "stressed",
+   "plainText": "Stressed when any Met Office amber warning is in force in GB.",
+   "rationale": "Plan section 7 first-draft table.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "Met Office",
+    "levels": [
+     "Red"
+    ],
+    "type": "alert_active"
+   },
+   "id": "weather.red",
+   "indicator": "weather.warnings",
+   "level": "critical",
+   "plainText": "Critical when any Met Office red warning is in force in GB.",
+   "rationale": "Plan section 7 first-draft table.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "UKHSA",
+    "levels": [
+     "Yellow"
+    ],
+    "type": "alert_active"
+   },
+   "id": "health.wha.yellow",
+   "indicator": "health.wha",
+   "level": "watch",
+   "plainText": "Watch when any UKHSA yellow heat-health or cold-health alert is in force.",
+   "rationale": "Draft rule that follows the issuer's own colour order.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "UKHSA",
+    "levels": [
+     "Amber"
+    ],
+    "type": "alert_active"
+   },
+   "id": "health.wha.amber",
+   "indicator": "health.wha",
+   "level": "stressed",
+   "plainText": "Stressed when any UKHSA amber heat-health or cold-health alert is in force.",
+   "rationale": "Draft rule that follows the issuer's own colour order.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  },
+  {
+   "condition": {
+    "issuer": "UKHSA",
+    "levels": [
+     "Red"
+    ],
+    "type": "alert_active"
+   },
+   "id": "health.wha.red",
+   "indicator": "health.wha",
+   "level": "critical",
+   "plainText": "Critical when any UKHSA red heat-health or cold-health alert is in force.",
+   "rationale": "Draft rule that follows the issuer's own colour order.",
+   "rationaleSource": "owner judgement",
+   "version": 1
+  }
+ ],
+ "schema": 1,
+ "scope": "GB",
+ "sources": [
+  {
+   "attribution": "Met Office Weather Warnings. Contains public sector information licensed under the Open Government Licence",
+   "cadenceMinutes": 15,
+   "consecutiveFailures": 0,
+   "id": "met_office_warnings",
+   "lastAttempt": "2026-12-26T16:19:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-26T16:19:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "Met Office",
+   "requests": [
+    "https://www.metoffice.gov.uk/public/data/PWSCache/WarningsRSS/Region/UK"
+   ],
+   "staleAfterMinutes": 45,
+   "state": "fresh",
+   "themes": [
+    "weather"
+   ]
+  },
+  {
+   "attribution": "UKHSA data dashboard, Open Government Licence v3.0",
+   "cadenceMinutes": 60,
+   "consecutiveFailures": 0,
+   "id": "ukhsa_weather_health",
+   "lastAttempt": "2026-12-26T16:19:01Z",
+   "lastError": null,
+   "lastSuccess": "2026-12-26T16:19:01Z",
+   "licence": "Open Government Licence v3.0",
+   "official": true,
+   "publisher": "UK Health Security Agency",
+   "requests": [
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold",
+    "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/heat"
+   ],
+   "staleAfterMinutes": 1560,
+   "state": "fresh",
+   "themes": [
+    "weather"
+   ]
+  }
+ ],
+ "title": "Weather"
+}
