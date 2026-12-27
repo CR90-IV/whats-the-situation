@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/051WACDV4C",
+ "description": "The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries",
+ "eaAreaName": "East Anglia",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/051WACDV4C",
+  "county": "Essex",
+  "notation": "051WACDV4C",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/051WACDV4C/polygon",
+  "riverOrSea": "North Sea"
+ },
+ "floodAreaID": "051WACDV4C",
+ "isTidal": true,
+ "message": "High tides and forecast weather conditions over the next two days may lead to flooding.\u00a0\nFlooding is possible from 1:00pm to 3:00pm on Sunday 27th December.\u00a0\nClacton Promenade, Lee-over-Sands and Brightlingsea sea front may see some wave overtopping and spray. The Strood at Mersea Island, Coast Road and car parks on the front at West Mersea, and the Hythe and Promenade at Maldon may be flooded. The detailed forecast is for a peak level at  Clacton of 2.96mAODN at 2:00pm, on Sunday 27th December, which is 0.65m above tide tables, Wind Force 5, westerly. The high tide tomorrow afternoon is expected to be slightly higher.\u00a0\nWe are closing locks and flood gates and will continue to monitor the situation.\u00a0\nTake care and avoid walking, cycling or driving through flood water.  \u00a0\nThis message will be updated by 10:00AM on Monday 28 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-27T08:25:00",
+ "timeRaised": "2026-12-27T08:25:27",
+ "timeSeverityChanged": "2026-12-27T08:25:00"
+}

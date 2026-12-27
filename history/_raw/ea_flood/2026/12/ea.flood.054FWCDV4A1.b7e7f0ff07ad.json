@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/054FWCDV4A1",
+ "description": "Bawdsey Quay and Felixstowe Ferry",
+ "eaAreaName": "East Anglia",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/054FWCDV4A1",
+  "county": "Suffolk",
+  "notation": "054FWCDV4A1",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/054FWCDV4A1/polygon",
+  "riverOrSea": "River Deben, North Sea"
+ },
+ "floodAreaID": "054FWCDV4A1",
+ "isTidal": true,
+ "message": "High tides and forecast weather conditions are expected to cause flooding over the next two days.\u00a0\nFlooding is expected from 12:00pm to 4:00pm on Sunday 27th December.\u00a0\nLocations most affected will be Bawdsey Quay and in front of the flood defences at Felixstowe Ferry hamlet. The detailed forecast is for a peak level at  Harwich of 2.78mAODN at 2:00pm, on 27th December, which is 0.61m above tide tables, Wind Force 5, Westerly.\u00a0\nWe are checking flood defences , closing floodgates and are closely monitoring the situation.\u00a0\nAvoid coastal roads, footpaths and carparks, which may be flooded.  \u00a0\nThis message will be updated by 7:00PM on Sunday 27 December or as the situation changes.\u00a0\n",
+ "severity": "Flood warning",
+ "severityLevel": 2,
+ "timeMessageChanged": "2026-12-27T08:18:00",
+ "timeRaised": "2026-12-27T08:18:32",
+ "timeSeverityChanged": "2026-12-27T08:18:00"
+}
