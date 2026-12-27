@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/063WAT23Central",
+ "description": "Tidal Thames riverside from the Thames Barrier to Putney Bridge",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/063WAT23Central",
+  "county": "City of London, Greater London, Greenwich, Hammersmith and Fulham, Kensington and Chelsea, Lambeth, Lewisham, Newham, Southwark, Tower Hamlets, Wandsworth, Westminster",
+  "notation": "063WAT23Central",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/063WAT23Central/polygon",
+  "riverOrSea": "River Thames"
+ },
+ "floodAreaID": "063WAT23Central",
+ "isTidal": true,
+ "message": "River levels are expected to be high as a result of spring tides.\n\nThe next high tide at London Bridge at 04:30 AM on 28/12/2026, may result in brief low-level flooding of riverside roads and open spaces.\n\nAstronomical tide levels are falling. The river flow at Teddington Weir is 32 cubic metres per second and is steady. We anticipate the flows to remain steady for the next\u00a0few days.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-27T18:16:00",
+ "timeRaised": "2026-12-27T18:16:36",
+ "timeSeverityChanged": "2026-12-27T09:27:00"
+}
