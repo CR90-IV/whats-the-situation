@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/122WAF980",
+ "description": "River Seven catchment",
+ "eaAreaName": "Yorkshire",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/122WAF980",
+  "county": "North Yorkshire",
+  "notation": "122WAF980",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/122WAF980/polygon",
+  "riverOrSea": "River Seven"
+ },
+ "floodAreaID": "122WAF980",
+ "isTidal": false,
+ "message": "Rising river levels throughout the evening may lead to flooding. Flooding is possible on Wednesday 30 December . Locations most affected will be Land around the River Seven and it's tributaries including Northdale Beck, Hartoft Beck, Ings Beck, Lastingham Beck, Sutherland Beck, Cropton Beck, Catter Beck, including properties in Sinnington and to the East of Normanby We are monitoring rainfall and river levels . Take care and avoid walking, cycling or driving through flood water. This message will be updated by 10:30AM on Wednesday 30 December or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-29T22:41:00",
+ "timeRaised": "2026-12-29T22:41:42",
+ "timeSeverityChanged": "2026-12-29T19:44:00"
+}
