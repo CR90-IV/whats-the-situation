@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065WAF442",
+ "description": "River Uck",
+ "eaAreaName": "Solent and South Downs",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF442",
+  "county": "East Sussex",
+  "notation": "065WAF442",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF442/polygon",
+  "riverOrSea": "Uck"
+ },
+ "floodAreaID": "065WAF442",
+ "isTidal": false,
+ "message": "High river levels on Friday may lead to flooding.\nFlooding is possible on Friday 01 January from 12:00 as 20mm of rain is forecast Friday morning.\nThere is uncertainty in the forecast. If as much rain falls as predicted, minor flooding could affect gardens of riverside properties near the White Hart pub Buxted and Hempstead Mill, Uckfield. Only minimal flood impacts are expected in Uckfield, near The Roller Mill, Mill Lane, River Way, Bridge Cottage & Bell Walk. From 18:00 01/01/2027 minor flooding could affect gardens at Isfield Mill and Isfield Bridge. Rain is forecast to continue until 14:00 01/01/2027. River levels and flood risk should begin to reduce by 19:00 01/01/2027 in Buxted, and 02:00 02/01/2027 in Isfield.\nWe are closely monitoring the situation .\nConsider activating any flood protection products you may have. Install flood protection products in Buxted and Isfield.\nThis message will be updated by 6:00PM on Friday 01 January or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-31T17:21:00",
+ "timeRaised": "2026-12-31T17:21:28",
+ "timeSeverityChanged": "2026-12-31T17:21:00"
+}

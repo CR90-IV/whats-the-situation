@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065WAC404",
+ "description": "Climping Seafront",
+ "eaAreaName": "Solent and South Downs",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAC404",
+  "county": "West Sussex",
+  "notation": "065WAC404",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAC404/polygon",
+  "riverOrSea": "English Channel"
+ },
+ "floodAreaID": "065WAC404",
+ "isTidal": true,
+ "message": "High tides on Friday may lead to flooding.\u00a0\nFlooding is possible for 2 hours either side of Friday tides at 05:45 and 18:00 on 01/01/2027.\u00a0\nThe weather increases tide table values Friday morning by 0.22 m. Total forecast tide is 5.41 metres Chart Datum (2.36 mAOD) at Littlehampton. Strong Southerly Force 6 wind. Waves could cause a small amount of water to affect nearby fields, Climping Street Car Park and potentially flow along Mill Lane. Conditions are expected to be similar to recent days. Friday's tide at 18:00 01/01/2027 is forecast to be 13 cm lower (2.23 mAOD), but with slightly larger waves. Saturday's tide at 06:45 02/01/2027 is forecast to be lower again (2.13 mAOD), and with smaller waves.\u00a0\nWe are closely monitoring the situation . We routinely check the condition of the beach at Climping.\u00a0\nConsider activating any flood protection products you may have. Access could be restricted. Take care if visiting Climping beach.\u00a0\nThis message will be updated by 12:00PM on Saturday 02 January or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-31T17:20:00",
+ "timeRaised": "2026-12-31T17:20:47",
+ "timeSeverityChanged": "2026-12-31T17:20:00"
+}

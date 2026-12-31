@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065WAF421",
+ "description": "Western Rother",
+ "eaAreaName": "Solent and South Downs",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF421",
+  "county": "Hampshire, West Sussex",
+  "notation": "065WAF421",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF421/polygon",
+  "riverOrSea": "Western Rother"
+ },
+ "floodAreaID": "065WAF421",
+ "isTidal": false,
+ "message": "High river levels on Friday may lead to flooding.\nFlooding is possible on Friday 01 January from 12:00 as 20mm of rain is forecast Friday morning.\nIf as much rain falls as predicted, minor flooding could affect Mill Lane and Old Mill Lane, Sheet, fields and gardens near Iping, Steadham, and Midhurst. From 20:00 01/01/2027 flooding could affect gardens of properties at Lodsbridge, near Selham, and fields near Fittleworth Mill. River levels will probably peak lower than on 20/12/2026. Rain is forecast to continue until 14:00 01/01/2027. Almost no rain is forecast over the weekend. River levels and flood risk should begin to reduce by 15:00 01/01/2027 in Liss, 21:00 01/01/2026 in Midhurst, but not until Saturday afternoon in Fittleworth.\nWe are closely monitoring the situation .\nConsider activating any flood protection products you may have. Including in Lodsbridge and Fittleworth. Avoid roads that flood (Iping)\nThis message will be updated by 11:00AM on Saturday 02 January or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-31T17:20:00",
+ "timeRaised": "2026-12-31T17:20:54",
+ "timeSeverityChanged": "2026-12-31T17:20:00"
+}

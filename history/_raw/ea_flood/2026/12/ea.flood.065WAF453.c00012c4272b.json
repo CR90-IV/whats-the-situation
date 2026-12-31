@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065WAF453",
+ "description": "Combe Haven",
+ "eaAreaName": "Solent and South Downs",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF453",
+  "county": "East Sussex",
+  "notation": "065WAF453",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF453/polygon",
+  "riverOrSea": "Combe Haven"
+ },
+ "floodAreaID": "065WAF453",
+ "isTidal": false,
+ "message": "High river levels on Friday may lead to flooding.\nFlooding is possible on Friday 01 January from 10:00 as 20mm of rain is forecast Friday morning.\nThere is uncertainty in the forecast. If as much rain falls as predicted, minor flooding could affect fields, and possibly gardens of riverside properties on Forewood Lane and near Crowhurst Recreation Ground. From 16:00 01/01/2027 small amounts of water could affect Bexhill Road Recreation ground. Rain is forecast to continue until 14:00 01/01/2027. Almost no rain is forecast over the weekend. River levels and flood risk should begin to reduce by 19:00 01/01/2027 in Crowhurst, and 08:00 02/01/2027 in Bulverhythe.\nWe are closely monitoring the situation .\nConsider activating any flood protection products you may have. Install flood protection products in Crowhurst.\nThis message will be updated by 6:00PM on Friday 01 January or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-31T17:21:00",
+ "timeRaised": "2026-12-31T17:21:34",
+ "timeSeverityChanged": "2026-12-31T17:21:00"
+}

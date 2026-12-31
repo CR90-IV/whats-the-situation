@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065WAF451",
+ "description": "Cuckmere River",
+ "eaAreaName": "Solent and South Downs",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF451",
+  "county": "East Sussex",
+  "notation": "065WAF451",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF451/polygon",
+  "riverOrSea": "Cuckmere River"
+ },
+ "floodAreaID": "065WAF451",
+ "isTidal": false,
+ "message": "High river levels on Friday may lead to flooding.\nFlooding is possible on Friday 01 January from 10:00 as 20mm of rain is forecast Friday morning.\nThere is uncertainty in the forecast. If as much rain falls as predicted, minor flooding could affect Hammer Lane, Grove Hill, and Mill Lane Hellingly. From 15:00 01/01/2027 minor flooding could affect gardens on Station Road, Church Lane and Church Road, Hellingly. From 22:00 01/01/2027 minor flooding could affect fields near North Street and River Lane, Alfriston. River levels could peak higher than Wednesday 30/12/2026. Rain is forecast to continue until 14:00 01/01/2027. River levels and flood risk should begin to reduce by 23:00 01/01/2027 in Hellingly, and 09:00 02/01/2027 in Alfriston.\nWe are closely monitoring the situation .\nDon't put yourself or others at risk. Avoid roads that flood (Mill Ln Church Rd Hellingly, North St Alfriston).\nThis message will be updated by 11:00AM on Saturday 02 January or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2026-12-31T17:21:00",
+ "timeRaised": "2026-12-31T17:21:07",
+ "timeSeverityChanged": "2026-12-31T17:21:00"
+}
