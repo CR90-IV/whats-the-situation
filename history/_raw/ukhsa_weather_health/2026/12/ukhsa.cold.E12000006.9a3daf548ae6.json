@@ -1,0 +1,12 @@
+{
+ "status": "Yellow",
+ "risk_score": 8,
+ "text": "<p>Forecast weather is expected to have minor impacts on health and social care services, including:</p><ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+ "likelihood": "High",
+ "impact": "Low",
+ "period_start": "2026-12-31T12:00:00Z",
+ "period_end": "2027-01-04T08:00:00Z",
+ "refresh_date": "2026-12-31T11:30:29Z",
+ "geography_name": "East of England",
+ "geography_code": "E12000006"
+}

@@ -1,0 +1,12 @@
+{
+ "status": "Yellow",
+ "risk_score": 9,
+ "text": "<p>There is potential for significant impacts across health and social care services, including:</p><ul><li>a rise in deaths, particularly among those aged 65 and over or with health conditions. We may also see impacts on younger age groups</li><li>a likely increase in demand for health services</li><li>impacts on the workforce affecting delivery of services</li><li>challenges keeping indoor temperatures at the recommended 18\u00b0C leading to more risk to vulnerable people</li></ul>",
+ "likelihood": "Very low",
+ "impact": "Medium",
+ "period_start": "2026-12-31T12:00:00Z",
+ "period_end": "2027-01-04T08:00:00Z",
+ "refresh_date": "2026-12-31T11:30:29Z",
+ "geography_name": "East Midlands",
+ "geography_code": "E12000004"
+}
