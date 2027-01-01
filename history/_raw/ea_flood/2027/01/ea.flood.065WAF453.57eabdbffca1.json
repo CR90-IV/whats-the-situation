@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/065WAF453",
+ "description": "Combe Haven",
+ "eaAreaName": "Solent and South Downs",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF453",
+  "county": "East Sussex",
+  "notation": "065WAF453",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/065WAF453/polygon",
+  "riverOrSea": "Combe Haven"
+ },
+ "floodAreaID": "065WAF453",
+ "isTidal": false,
+ "message": "The Powdermill Stream through Crowhurst is high, but now falling, following Friday morning\u2019s rain. Minor flood impacts will continue to affect fields, and possibly gardens on Forewood Lane and near Crowhurst Recreation Ground. Small amounts of water may continue to affect Bexhill Road Recreation ground, Bulverhythe. Very little rain is forecast Saturday 02/01/2027. River levels will continue to fall in Crowhurst, and begin to fall from 22:00 01/01/2027 in Bulverhythe. River levels should return nearer to normal by Saturday afternoon in Crowhurst, but not until next week in Bulverhythe. A small amount of rain Sunday will cause river levels to rise a little again, but not as high. Further rain on Tuesday may cause a similar river response. We are closely monitoring the situation. Consider activating any flood protection products you may have. As a precaution, keep flood protection products in place, in Crowhurst. This message will be updated by 11:00 02/01/2027.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2027-01-01T17:40:00",
+ "timeRaised": "2027-01-01T17:40:53",
+ "timeSeverityChanged": "2026-12-31T17:21:00"
+}
