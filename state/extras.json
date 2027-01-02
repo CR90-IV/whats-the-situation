@@ -1,0 +1,615 @@
+{
+ "carbon_intensity": {
+  "fetchedAt": "2027-01-02T14:49:00Z",
+  "regional": [
+   {
+    "index": "very low",
+    "region": "North Scotland",
+    "value": 0
+   },
+   {
+    "index": "very low",
+    "region": "South Scotland",
+    "value": 0
+   },
+   {
+    "index": "low",
+    "region": "North West England",
+    "value": 25
+   },
+   {
+    "index": "very low",
+    "region": "North East England",
+    "value": 0
+   },
+   {
+    "index": "moderate",
+    "region": "Yorkshire",
+    "value": 89
+   },
+   {
+    "index": "low",
+    "region": "North Wales & Merseyside",
+    "value": 74
+   },
+   {
+    "index": "very high",
+    "region": "South Wales",
+    "value": 266
+   },
+   {
+    "index": "low",
+    "region": "West Midlands",
+    "value": 60
+   },
+   {
+    "index": "moderate",
+    "region": "East Midlands",
+    "value": 133
+   },
+   {
+    "index": "low",
+    "region": "East England",
+    "value": 70
+   },
+   {
+    "index": "high",
+    "region": "South West England",
+    "value": 166
+   },
+   {
+    "index": "moderate",
+    "region": "South England",
+    "value": 147
+   },
+   {
+    "index": "moderate",
+    "region": "London",
+    "value": 119
+   },
+   {
+    "index": "moderate",
+    "region": "South East England",
+    "value": 144
+   }
+  ]
+ },
+ "ea_flood": {
+  "byArea": {
+   "East Anglia": {
+    "alert": 1,
+    "severe": 0,
+    "warning": 0
+   },
+   "Kent, South London and East Sussex": {
+    "alert": 4,
+    "severe": 0,
+    "warning": 0
+   },
+   "Thames": {
+    "alert": 3,
+    "severe": 0,
+    "warning": 0
+   },
+   "Wessex": {
+    "alert": 2,
+    "severe": 0,
+    "warning": 0
+   }
+  },
+  "fetchedAt": "2027-01-02T14:49:00Z"
+ },
+ "elexon": {
+  "breakdown": {
+   "generationMix": [
+    {
+     "code": "WIND",
+     "name": "Wind",
+     "value": 13221.0
+    },
+    {
+     "code": "CCGT",
+     "name": "Gas (CCGT)",
+     "value": 7639.0
+    },
+    {
+     "code": "NUCLEAR",
+     "name": "Nuclear",
+     "value": 4693.0
+    },
+    {
+     "code": "BIOMASS",
+     "name": "Biomass",
+     "value": 2645.0
+    },
+    {
+     "code": "NPSHYD",
+     "name": "Hydro",
+     "value": 815.0
+    },
+    {
+     "code": "OTHER",
+     "name": "Other",
+     "value": 367.0
+    },
+    {
+     "code": "PS",
+     "name": "Pumped storage",
+     "value": 226.0
+    },
+    {
+     "code": "COAL",
+     "name": "Coal",
+     "value": 0.0
+    },
+    {
+     "code": "OCGT",
+     "name": "Gas (OCGT)",
+     "value": 0.0
+    },
+    {
+     "code": "OIL",
+     "name": "Oil",
+     "value": 0.0
+    }
+   ],
+   "interconnectors": [
+    {
+     "code": "INTFR",
+     "name": "IFA (France)",
+     "value": 1796.0
+    },
+    {
+     "code": "INTELEC",
+     "name": "ElecLink (France)",
+     "value": 951.0
+    },
+    {
+     "code": "INTIFA2",
+     "name": "IFA2 (France)",
+     "value": 898.0
+    },
+    {
+     "code": "INTNEM",
+     "name": "Nemo (Belgium)",
+     "value": 898.0
+    },
+    {
+     "code": "INTVKL",
+     "name": "Viking Link (Denmark)",
+     "value": 723.0
+    },
+    {
+     "code": "INTNED",
+     "name": "BritNed (Netherlands)",
+     "value": 637.0
+    },
+    {
+     "code": "INTNSL",
+     "name": "North Sea Link (Norway)",
+     "value": -4.0
+    },
+    {
+     "code": "INTEW",
+     "name": "East West (Ireland)",
+     "value": -388.0
+    },
+    {
+     "code": "INTIRL",
+     "name": "Moyle (Northern Ireland)",
+     "value": -451.0
+    },
+    {
+     "code": "INTGRNL",
+     "name": "Greenlink (Ireland)",
+     "value": -514.0
+    }
+   ],
+   "time": "2027-01-02T14:40:00Z"
+  },
+  "fetchedAt": "2027-01-02T14:49:00Z"
+ },
+ "met_office_warnings": {
+  "fetchedAt": "2027-01-02T14:49:00Z",
+  "mapRegions": {
+   "East Midlands": [
+    "Yellow",
+    "Yellow"
+   ],
+   "East of England": [
+    "Yellow"
+   ],
+   "London": [
+    "Yellow"
+   ],
+   "North East": [
+    "Yellow"
+   ],
+   "North West": [
+    "Yellow",
+    "Yellow"
+   ],
+   "Scotland": [
+    "Yellow",
+    "Yellow",
+    "Yellow",
+    "Yellow",
+    "Yellow"
+   ],
+   "South East": [
+    "Yellow"
+   ],
+   "South West": [
+    "Yellow"
+   ],
+   "Wales": [
+    "Yellow"
+   ],
+   "West Midlands": [
+    "Yellow",
+    "Yellow"
+   ],
+   "Yorkshire and the Humber": [
+    "Yellow",
+    "Yellow"
+   ]
+  }
+ },
+ "national_gas": {
+  "fetchedAt": "2027-01-02T14:49:00Z",
+  "supplyGroups": [
+   {
+    "name": "UKCS and Norway pipelines",
+    "value": 170.78
+   },
+   {
+    "name": "LNG",
+    "value": 95.05
+   },
+   {
+    "name": "Storage",
+    "value": 9.24
+   },
+   {
+    "name": "Interconnectors",
+    "value": 0.0
+   }
+  ],
+  "terminals": [
+   {
+    "name": "Milford Haven terminal",
+    "value": 77.59
+   },
+   {
+    "name": "Easington terminal",
+    "value": 73.83
+   },
+   {
+    "name": "St Fergus terminal",
+    "value": 61.32
+   },
+   {
+    "name": "Teesside terminal",
+    "value": 22.68
+   },
+   {
+    "name": "Isle Of Grain terminal",
+    "value": 20.16
+   },
+   {
+    "name": "Bacton Ukcs terminal",
+    "value": 16.88
+   },
+   {
+    "name": "Barrow terminal",
+    "value": 1.82
+   },
+   {
+    "name": "Bacton Ips terminal",
+    "value": 0.0
+   },
+   {
+    "name": "Theddlethorpe terminal",
+    "value": 0.0
+   }
+  ],
+  "time": "2027-01-02T14:46:00+00:00"
+ },
+ "tfl_rail": {
+  "fetchedAt": "2027-01-02T14:49:00Z",
+  "operators": [
+   {
+    "id": "crosscountry",
+    "link": "",
+    "name": "CrossCountry",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "east-midlands-railway",
+    "link": "",
+    "name": "East Midlands Railway",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "gatwick-express",
+    "link": "",
+    "name": "Gatwick Express",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "grand-central",
+    "link": "",
+    "name": "Grand Central",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "great-northern",
+    "link": "",
+    "name": "Great Northern",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "heathrow-express",
+    "link": "",
+    "name": "Heathrow Express",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "hull-trains",
+    "link": "",
+    "name": "Hull Trains",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "island-line",
+    "link": "",
+    "name": "Island Line",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "london-north-eastern-railway",
+    "link": "",
+    "name": "London North Eastern Railway",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "merseyrail",
+    "link": "",
+    "name": "Merseyrail",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "south-western-railway",
+    "link": "",
+    "name": "South Western Railway",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "southeastern",
+    "link": "",
+    "name": "Southeastern",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "southern",
+    "link": "",
+    "name": "Southern",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "thameslink",
+    "link": "",
+    "name": "Thameslink",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "transport-for-wales",
+    "link": "",
+    "name": "Transport for Wales",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "west-midlands-trains",
+    "link": "",
+    "name": "West Midlands Trains",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "c2c",
+    "link": "",
+    "name": "c2c",
+    "severity": 10,
+    "status": "Good Service"
+   },
+   {
+    "id": "avanti-west-coast",
+    "link": "https://www.nationalrail.co.uk/service-disruptions/birmingham-new-street-20260524/",
+    "name": "Avanti West Coast",
+    "severity": 0,
+    "status": "Special Service"
+   },
+   {
+    "id": "chiltern-railways",
+    "link": "https://www.nationalrail.co.uk/service-disruptions/wembley-stadium-20270102/",
+    "name": "Chiltern Railways",
+    "severity": 0,
+    "status": "Special Service"
+   },
+   {
+    "id": "great-western-railway",
+    "link": "https://www.nationalrail.co.uk/service-disruptions/gloucester-20260305/",
+    "name": "Great Western Railway",
+    "severity": 0,
+    "status": "Special Service"
+   },
+   {
+    "id": "greater-anglia",
+    "link": "https://www.nationalrail.co.uk/service-disruptions/broxbourne-20260410/",
+    "name": "Greater Anglia",
+    "severity": 0,
+    "status": "Special Service"
+   },
+   {
+    "id": "lumo",
+    "link": "https://www.nationalrail.co.uk/service-disruptions/stafford-20261103/",
+    "name": "Lumo",
+    "severity": 0,
+    "status": "Special Service"
+   },
+   {
+    "id": "northern-rail",
+    "link": "https://www.nationalrail.co.uk/service-disruptions/low-moor-20260904/",
+    "name": "Northern Rail",
+    "severity": 0,
+    "status": "Special Service"
+   },
+   {
+    "id": "scotrail",
+    "link": "https://www.nationalrail.co.uk/service-disruptions/whifflet-20270102/",
+    "name": "ScotRail",
+    "severity": 0,
+    "status": "Special Service"
+   },
+   {
+    "id": "transpennine-express",
+    "link": "https://www.nationalrail.co.uk/service-disruptions/preston-20270102/",
+    "name": "TransPennine Express",
+    "severity": 0,
+    "status": "Special Service"
+   }
+  ]
+ },
+ "ukhsa_weather_health": {
+  "fetchedAt": "2027-01-02T14:19:01Z",
+  "regions": {
+   "cold": [
+    {
+     "code": "E12000001",
+     "name": "North East",
+     "refreshed": "2026-12-31T11:30:29Z",
+     "status": "Amber"
+    },
+    {
+     "code": "E12000002",
+     "name": "North West",
+     "refreshed": "2026-12-31T11:30:29Z",
+     "status": "Amber"
+    },
+    {
+     "code": "E12000003",
+     "name": "Yorkshire and The Humber",
+     "refreshed": "2026-12-31T11:30:30Z",
+     "status": "Amber"
+    },
+    {
+     "code": "E12000004",
+     "name": "East Midlands",
+     "refreshed": "2026-12-31T11:30:29Z",
+     "status": "Yellow"
+    },
+    {
+     "code": "E12000005",
+     "name": "West Midlands",
+     "refreshed": "2026-12-31T11:30:29Z",
+     "status": "Yellow"
+    },
+    {
+     "code": "E12000006",
+     "name": "East of England",
+     "refreshed": "2026-12-31T11:30:29Z",
+     "status": "Yellow"
+    },
+    {
+     "code": "E12000007",
+     "name": "London",
+     "refreshed": "2026-12-31T11:30:29Z",
+     "status": "Yellow"
+    },
+    {
+     "code": "E12000008",
+     "name": "South East",
+     "refreshed": "2026-12-31T11:30:29Z",
+     "status": "Yellow"
+    },
+    {
+     "code": "E12000009",
+     "name": "South West",
+     "refreshed": "2026-12-31T11:30:29Z",
+     "status": "Yellow"
+    }
+   ],
+   "heat": [
+    {
+     "code": "E12000001",
+     "name": "North East",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000002",
+     "name": "North West",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000003",
+     "name": "Yorkshire and The Humber",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000004",
+     "name": "East Midlands",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000005",
+     "name": "West Midlands",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000006",
+     "name": "East of England",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000007",
+     "name": "London",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000008",
+     "name": "South East",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    },
+    {
+     "code": "E12000009",
+     "name": "South West",
+     "refreshed": "2026-08-18T09:00:00+01:00",
+     "status": "Green"
+    }
+   ]
+  }
+ }
+}

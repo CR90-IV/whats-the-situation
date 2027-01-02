@@ -1,0 +1,743 @@
+{
+ "ea_flood": [
+  {
+   "areas": [
+    "Upper Bristol Avon area",
+    "Gloucestershire, South Gloucestershire, Wiltshire",
+    "Wessex"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.112WAFTUBA",
+   "issuedAt": "2027-01-02T09:37:26Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper Bristol Avon area",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.112WAFTUBA.919f2760e11f.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/112WAFTUBA",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Mole and its tributaries from Kinnersley Manor to South Hersham",
+    "Surrey",
+    "Kent, South London and East Sussex"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.064WAF32MdleMole",
+   "issuedAt": "2027-01-02T09:07:50Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Mole and its tributaries from Kinnersley Manor to South Hersham",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.064WAF32MdleMole.09ede875cdfb.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/064WAF32MdleMole",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Chertsey Bourne",
+    "Bracknell Forest, Surrey, Windsor and Maidenhead",
+    "Thames"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.061WAF29Chertsey",
+   "issuedAt": "2027-01-02T09:55:15Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Chertsey Bourne",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.061WAF29Chertsey.7dec1eeee5de.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/061WAF29Chertsey",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Tributaries on the Upper River Thames above Cricklade",
+    "Gloucestershire, Wiltshire",
+    "Thames"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.061WAF23UpThTrbs",
+   "issuedAt": "2027-01-02T08:15:23Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Tributaries on the Upper River Thames above Cricklade",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.061WAF23UpThTrbs.6d25c72cc5c8.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/061WAF23UpThTrbs",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Cranleigh Waters",
+    "Surrey",
+    "Thames"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.061WAF30Cranlgh",
+   "issuedAt": "2027-01-02T09:57:41Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Cranleigh Waters",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.061WAF30Cranlgh.f3267bad7e64.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/061WAF30Cranlgh",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Rivers Eden and Eden Brook",
+    "Kent, Surrey, West Sussex",
+    "Kent, South London and East Sussex"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.064WAF324",
+   "issuedAt": "2027-01-02T07:46:17Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Rivers Eden and Eden Brook",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.064WAF324.587d438a86e2.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/064WAF324",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Mid Bristol Avon area",
+    "Bath and North East Somerset, Wiltshire",
+    "Wessex"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.112WAFTMBA",
+   "issuedAt": "2027-01-02T09:39:56Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Mid Bristol Avon area",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.112WAFTMBA.1a17c1a21aee.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/112WAFTMBA",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "River Beult from Pluckley and Bethersden to Stilebridge",
+    "Kent",
+    "Kent, South London and East Sussex"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.064WAF8UpBeult",
+   "issuedAt": "2027-01-02T07:20:07Z",
+   "issuer": "Environment Agency",
+   "issuerText": "River Beult from Pluckley and Bethersden to Stilebridge",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.064WAF8UpBeult.e6a32d012c0f.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/064WAF8UpBeult",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "Upper River Stour",
+    "Kent",
+    "Kent, South London and East Sussex"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.064WAF6UpStour",
+   "issuedAt": "2027-01-02T07:41:03Z",
+   "issuer": "Environment Agency",
+   "issuerText": "Upper River Stour",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.064WAF6UpStour.1b0baeda65f9.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/064WAF6UpStour",
+   "type": "Flood warning service"
+  },
+  {
+   "areas": [
+    "The tidal Rivers Bure, Ant and Thurne",
+    "Norfolk",
+    "East Anglia"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "ea.flood.054WATBT1",
+   "issuedAt": "2027-01-02T09:46:17Z",
+   "issuer": "Environment Agency",
+   "issuerText": "The tidal Rivers Bure, Ant and Thurne",
+   "level": "Flood alert",
+   "rawRef": "history/_raw/ea_flood/2027/01/ea.flood.054WATBT1.591a496d4ed7.json",
+   "sourceId": "ea_flood",
+   "sourceUrl": "https://check-for-flooding.service.gov.uk/target-area/054WATBT1",
+   "type": "Flood warning service"
+  }
+ ],
+ "elexon": [],
+ "met_office_warnings": [
+  {
+   "areas": [
+    "South West England",
+    "Bath and North East Somerset",
+    "Bristol",
+    "Gloucestershire",
+    "North Somerset",
+    "Somerset",
+    "South Gloucestershire",
+    "Swindon",
+    "Wiltshire"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.south-west-england",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of ice affecting South West England",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.south-west-england.1bef9459cdc0.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-03&id=47349f88-1ab7-49dc-8ccb-c48df1c1fa60&referrer=rss",
+   "type": "Weather warning: ice"
+  },
+  {
+   "areas": [
+    "Dumfries, Galloway, Lothian & Borders",
+    "Dumfries and Galloway",
+    "East Lothian",
+    "Edinburgh",
+    "Midlothian Council",
+    "Scottish Borders",
+    "West Lothian"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.dumfries-galloway-lothian-borders",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting Dumfries, Galloway, Lothian & Borders",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.dumfries-galloway-lothian-borders.8961855a3b01.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "East of England",
+    "Cambridgeshire",
+    "Norfolk",
+    "Peterborough"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.east-of-england",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of ice affecting East of England",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.east-of-england.8f4c4571d24f.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-03&id=47349f88-1ab7-49dc-8ccb-c48df1c1fa60&referrer=rss",
+   "type": "Weather warning: ice"
+  },
+  {
+   "areas": [
+    "East Midlands",
+    "Derbyshire",
+    "Lincolnshire"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.east-midlands",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting East Midlands",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.east-midlands.fb826a622405.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "East Midlands",
+    "Derby",
+    "Derbyshire",
+    "Leicester",
+    "Leicestershire",
+    "Lincolnshire",
+    "Northamptonshire",
+    "Nottingham",
+    "Nottinghamshire",
+    "Rutland"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.east-midlands",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of ice affecting East Midlands",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.east-midlands.85a94d1ac576.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-03&id=47349f88-1ab7-49dc-8ccb-c48df1c1fa60&referrer=rss",
+   "type": "Weather warning: ice"
+  },
+  {
+   "areas": [
+    "Grampian",
+    "Aberdeen",
+    "Aberdeenshire",
+    "Moray"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.grampian",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting Grampian",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.grampian.25bf52163301.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "Highlands & Eilean Siar",
+    "Na h-Eileanan Siar",
+    "Highland"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.highlands-eilean-siar",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting Highlands & Eilean Siar",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.highlands-eilean-siar.6ed5444c391a.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "North East England",
+    "Darlington",
+    "Durham",
+    "Gateshead",
+    "Hartlepool",
+    "Middlesbrough",
+    "Newcastle upon Tyne",
+    "North Tyneside",
+    "Northumberland",
+    "Redcar and Cleveland",
+    "South Tyneside",
+    "Stockton-on-Tees",
+    "Sunderland"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.north-east-england",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting North East England",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.north-east-england.bcb50703424c.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "North West England",
+    "Blackburn with Darwen",
+    "Cheshire East",
+    "Cheshire West and Chester",
+    "Cumbria",
+    "Greater Manchester",
+    "Lancashire",
+    "Warrington"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.north-west-england",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting North West England",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.north-west-england.3772b05c1df8.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "North West England",
+    "Cheshire East",
+    "Cheshire West and Chester",
+    "Greater Manchester",
+    "Halton",
+    "Lancashire",
+    "Merseyside",
+    "Warrington"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.north-west-england",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of ice affecting North West England",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.north-west-england.dfbaeaf3ec13.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-03&id=47349f88-1ab7-49dc-8ccb-c48df1c1fa60&referrer=rss",
+   "type": "Weather warning: ice"
+  },
+  {
+   "areas": [
+    "Orkney & Shetland",
+    "Orkney Islands"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.orkney-shetland",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting Orkney & Shetland",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.orkney-shetland.1dcd162a67fa.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "London & South East England",
+    "Buckinghamshire",
+    "Oxfordshire"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.london-south-east-england",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of ice affecting London & South East England",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.london-south-east-england.148056080b90.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-03&id=47349f88-1ab7-49dc-8ccb-c48df1c1fa60&referrer=rss",
+   "type": "Weather warning: ice"
+  },
+  {
+   "areas": [
+    "Central, Tayside & Fife",
+    "Angus",
+    "Clackmannanshire",
+    "Dundee",
+    "Falkirk",
+    "Fife",
+    "Perth and Kinross",
+    "Stirling"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.central-tayside-fife",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting Central, Tayside & Fife",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.central-tayside-fife.4db211d5c9aa.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "Wales",
+    "Blaenau Gwent",
+    "Bridgend",
+    "Caerphilly",
+    "Cardiff",
+    "Carmarthenshire",
+    "Ceredigion",
+    "Conwy",
+    "Denbighshire",
+    "Gwynedd",
+    "Merthyr Tydfil",
+    "Monmouthshire",
+    "Neath Port Talbot",
+    "Newport",
+    "Powys",
+    "Rhondda Cynon Taf",
+    "Swansea",
+    "Torfaen",
+    "Vale of Glamorgan",
+    "Wrexham"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.wales",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of ice affecting Wales",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.wales.32a74325ea57.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-03&id=47349f88-1ab7-49dc-8ccb-c48df1c1fa60&referrer=rss",
+   "type": "Weather warning: ice"
+  },
+  {
+   "areas": [
+    "West Midlands",
+    "Staffordshire"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.west-midlands",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting West Midlands",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.west-midlands.e513ed03542a.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "West Midlands",
+    "Herefordshire",
+    "Shropshire",
+    "Staffordshire",
+    "Stoke-on-Trent",
+    "Telford and Wrekin",
+    "Warwickshire",
+    "West Midlands Conurbation",
+    "Worcestershire"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.west-midlands",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of ice affecting West Midlands",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.west-midlands.2c837f896dc2.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-03&id=47349f88-1ab7-49dc-8ccb-c48df1c1fa60&referrer=rss",
+   "type": "Weather warning: ice"
+  },
+  {
+   "areas": [
+    "Yorkshire & Humber",
+    "East Riding of Yorkshire",
+    "Kingston upon Hull",
+    "North East Lincolnshire",
+    "North Lincolnshire",
+    "North Yorkshire",
+    "South Yorkshire",
+    "West Yorkshire"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.yorkshire-humber",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting Yorkshire & Humber",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.yorkshire-humber.74f944b52408.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  },
+  {
+   "areas": [
+    "Yorkshire & Humber",
+    "East Riding of Yorkshire",
+    "Kingston upon Hull",
+    "North East Lincolnshire",
+    "North Lincolnshire",
+    "North Yorkshire",
+    "South Yorkshire",
+    "West Yorkshire",
+    "York"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.yorkshire-humber",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of ice affecting Yorkshire & Humber",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.47349f88-1ab7-49dc-8ccb-c48df1c1fa60.yorkshire-humber.dc34b55a02be.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-03&id=47349f88-1ab7-49dc-8ccb-c48df1c1fa60&referrer=rss",
+   "type": "Weather warning: ice"
+  },
+  {
+   "areas": [
+    "Strathclyde",
+    "Argyll and Bute",
+    "East Ayrshire",
+    "East Dunbartonshire",
+    "East Renfrewshire",
+    "Glasgow",
+    "Inverclyde",
+    "North Ayrshire",
+    "North Lanarkshire",
+    "Renfrewshire",
+    "South Ayrshire",
+    "South Lanarkshire",
+    "West Dunbartonshire"
+   ],
+   "fetchedAt": "2027-01-02T14:49:00Z",
+   "id": "metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.strathclyde",
+   "issuedAt": "2027-01-02T14:49:00Z",
+   "issuer": "Met Office",
+   "issuerText": "Yellow warning of snow, ice affecting Strathclyde",
+   "level": "Yellow",
+   "rawRef": "history/_raw/met_office_warnings/2027/01/metoffice.c6a9491f-a930-48d4-8499-88523576ac8f.strathclyde.f0f1d3b99fd5.xml",
+   "sourceId": "met_office_warnings",
+   "sourceUrl": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-02&id=c6a9491f-a930-48d4-8499-88523576ac8f&referrer=rss",
+   "type": "Weather warning: snow, ice"
+  }
+ ],
+ "national_gas": [],
+ "neso_cmn": [],
+ "ukhsa_weather_health": [
+  {
+   "areas": [
+    "North East"
+   ],
+   "fetchedAt": "2027-01-02T14:19:01Z",
+   "id": "ukhsa.cold.E12000001",
+   "issuedAt": "2026-12-31T11:30:29Z",
+   "issuer": "UKHSA",
+   "issuerText": "Amber cold-health alert for North East. Forecast weather is likely to cause significant impacts across health and social care services, including: <ul><li>a rise in deaths, particularly among those aged 65 and over or with health conditions. We may also see impacts on younger age groups</li><li>a likely increase in demand for health services</li><li>temperatures inside places like hospitals, care ",
+   "level": "Amber",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000001.ffd6bb5d90ff.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-31T12:00:00Z",
+   "validTo": "2027-01-04T08:00:00Z"
+  },
+  {
+   "areas": [
+    "North West"
+   ],
+   "fetchedAt": "2027-01-02T14:19:01Z",
+   "id": "ukhsa.cold.E12000002",
+   "issuedAt": "2026-12-31T11:30:29Z",
+   "issuer": "UKHSA",
+   "issuerText": "Amber cold-health alert for North West. Forecast weather is likely to cause significant impacts across health and social care services, including: <ul><li>a rise in deaths, particularly among those aged 65 and over or with health conditions. We may also see impacts on younger age groups</li><li>a likely increase in demand for health services</li><li>temperatures inside places like hospitals, care ",
+   "level": "Amber",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000002.a03950d90757.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-31T12:00:00Z",
+   "validTo": "2027-01-04T08:00:00Z"
+  },
+  {
+   "areas": [
+    "Yorkshire and The Humber"
+   ],
+   "fetchedAt": "2027-01-02T14:19:01Z",
+   "id": "ukhsa.cold.E12000003",
+   "issuedAt": "2026-12-31T11:30:30Z",
+   "issuer": "UKHSA",
+   "issuerText": "Amber cold-health alert for Yorkshire and The Humber. Forecast weather is likely to cause significant impacts across health and social care services, including: <ul><li>a rise in deaths, particularly among those aged 65 and over or with health conditions. We may also see impacts on younger age groups</li><li>a likely increase in demand for health services</li><li>temperatures inside places like ho",
+   "level": "Amber",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000003.e0a05bd4bcec.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-31T12:00:00Z",
+   "validTo": "2027-01-04T08:00:00Z"
+  },
+  {
+   "areas": [
+    "East Midlands"
+   ],
+   "fetchedAt": "2027-01-02T14:19:01Z",
+   "id": "ukhsa.cold.E12000004",
+   "issuedAt": "2026-12-31T11:30:29Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for East Midlands. There is potential for significant impacts across health and social care services, including: <ul><li>a rise in deaths, particularly among those aged 65 and over or with health conditions. We may also see impacts on younger age groups</li><li>a likely increase in demand for health services</li><li>impacts on the workforce affecting delivery of services</",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000004.f39afb169f5f.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-31T12:00:00Z",
+   "validTo": "2027-01-04T08:00:00Z"
+  },
+  {
+   "areas": [
+    "West Midlands"
+   ],
+   "fetchedAt": "2027-01-02T14:19:01Z",
+   "id": "ukhsa.cold.E12000005",
+   "issuedAt": "2026-12-31T11:30:29Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for West Midlands. There is potential for significant impacts across health and social care services, including: <ul><li>a rise in deaths, particularly among those aged 65 and over or with health conditions. We may also see impacts on younger age groups</li><li>a likely increase in demand for health services</li><li>impacts on the workforce affecting delivery of services</",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000005.15b5d98c95e5.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-31T12:00:00Z",
+   "validTo": "2027-01-04T08:00:00Z"
+  },
+  {
+   "areas": [
+    "East of England"
+   ],
+   "fetchedAt": "2027-01-02T14:19:01Z",
+   "id": "ukhsa.cold.E12000006",
+   "issuedAt": "2026-12-31T11:30:29Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for East of England. Forecast weather is expected to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000006.9a3daf548ae6.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-31T12:00:00Z",
+   "validTo": "2027-01-04T08:00:00Z"
+  },
+  {
+   "areas": [
+    "London"
+   ],
+   "fetchedAt": "2027-01-02T14:19:01Z",
+   "id": "ukhsa.cold.E12000007",
+   "issuedAt": "2026-12-31T11:30:29Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for London. Forecast weather is expected to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000007.79df46231407.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-31T12:00:00Z",
+   "validTo": "2027-01-04T08:00:00Z"
+  },
+  {
+   "areas": [
+    "South East"
+   ],
+   "fetchedAt": "2027-01-02T14:19:01Z",
+   "id": "ukhsa.cold.E12000008",
+   "issuedAt": "2026-12-31T11:30:29Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for South East. Forecast weather is expected to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000008.62cc130baef1.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-31T12:00:00Z",
+   "validTo": "2027-01-04T08:00:00Z"
+  },
+  {
+   "areas": [
+    "South West"
+   ],
+   "fetchedAt": "2027-01-02T14:19:01Z",
+   "id": "ukhsa.cold.E12000009",
+   "issuedAt": "2026-12-31T11:30:29Z",
+   "issuer": "UKHSA",
+   "issuerText": "Yellow cold-health alert for South West. Forecast weather is expected to have minor impacts on health and social care services, including: <ul><li>increased use of healthcare services by vulnerable people</li><li>greater risk to life of vulnerable people</li></ul>",
+   "level": "Yellow",
+   "rawRef": "history/_raw/ukhsa_weather_health/2026/12/ukhsa.cold.E12000009.ee42310a796c.json",
+   "sourceId": "ukhsa_weather_health",
+   "sourceUrl": "https://ukhsa-dashboard.data.gov.uk/weather-health-alerts",
+   "type": "Cold-health alert",
+   "validFrom": "2026-12-31T12:00:00Z",
+   "validTo": "2027-01-04T08:00:00Z"
+  }
+ ]
+}
