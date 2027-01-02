@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/064WAF32MdleMole",
+ "description": "River Mole and its tributaries from Kinnersley Manor to South Hersham",
+ "eaAreaName": "Kent, South London and East Sussex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32MdleMole",
+  "county": "Surrey",
+  "notation": "064WAF32MdleMole",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/064WAF32MdleMole/polygon",
+  "riverOrSea": "River Mole"
+ },
+ "floodAreaID": "064WAF32MdleMole",
+ "isTidal": false,
+ "message": "River levels remain high from the rainfall yesterday.\u00a0\n\nFlooding continues to be possible today, Saturday 02 January.\u00a0\n\nLocations most affected will be low lying land and roads near the River Mole in the Leatherhead and Fetcham area. We expect levels here to remain high throughout today and into tomorrow. Levels in the Sidlow area and Kinnersley Manor are falling but remain high, flooding here is expected to continue this morning and standing water may remain after the river levels have dropped. River levels in Cobham are rising and flooding to low lying land near the river is expected from around 13:00 today, 02 January.\n\nWe are closely monitoring the situation and will update this message as required.\u00a0\n\nTake care and avoid walking, cycling or driving through flood water.\u00a0\n\nThis message will be updated by 9:00PM on Saturday 02 January or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2027-01-02T09:07:00",
+ "timeRaised": "2027-01-02T09:07:50",
+ "timeSeverityChanged": "2027-01-01T18:55:00"
+}
