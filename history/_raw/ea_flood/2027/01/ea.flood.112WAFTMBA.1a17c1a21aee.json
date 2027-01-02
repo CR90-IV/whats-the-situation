@@ -1,0 +1,21 @@
+{
+ "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/112WAFTMBA",
+ "description": "Mid Bristol Avon area",
+ "eaAreaName": "Wessex",
+ "eaRegionName": "No longer used",
+ "floodArea": {
+  "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/112WAFTMBA",
+  "county": "Bath and North East Somerset, Wiltshire",
+  "notation": "112WAFTMBA",
+  "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/112WAFTMBA/polygon",
+  "riverOrSea": "Bristol River Avon"
+ },
+ "floodAreaID": "112WAFTMBA",
+ "isTidal": false,
+ "message": "River levels remain high but are now beginning to fall in most locations.\nFlooding remains possible on Saturday 2nd January but drier conditions are forecast through the weekend, and levels are expected to continue falling.\nFlooding is forecast to affect locations near the Bristol Avon and Semington Brook, with low lying land and roads expected to be most affected, particularly land and roads between Melksham and Bathford. The flood gates at Holt Road may be closed.\nWe are closely monitoring the situation and will issue updates, alerts or warnings as required. \nTake care and avoid walking, cycling or driving through flood water.\nThis message will be updated by 6:00 PM on Saturday 2nd January or as the situation changes.\n",
+ "severity": "Flood alert",
+ "severityLevel": 3,
+ "timeMessageChanged": "2027-01-02T09:39:00",
+ "timeRaised": "2027-01-02T09:39:56",
+ "timeSeverityChanged": "2027-01-01T09:05:00"
+}
